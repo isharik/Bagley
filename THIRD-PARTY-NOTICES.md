@@ -2,17 +2,20 @@
 
 Bagley's product concept, application code, homepage, vector identity, and protocol implementation were developed for this project. Standard cryptography, wallet interfaces, atomic transactions, and intent-based coordination have prior art; no claim of inventing those primitives is made.
 
-| Dependency | Purpose | License/source |
-| --- | --- | --- |
-| React / React DOM | Interface runtime | MIT; [facebook/react](https://github.com/facebook/react) |
-| TypeScript | Static checking | Apache-2.0; [microsoft/TypeScript](https://github.com/microsoft/TypeScript) |
-| Vite | Build and preview | MIT; [vitejs/vite](https://github.com/vitejs/vite) |
-| Vitest | Browser-logic tests | MIT; [vitest-dev/vitest](https://github.com/vitest-dev/vitest) |
-| Lucide | Interface icons | ISC; [lucide-icons/lucide](https://github.com/lucide-icons/lucide) |
-| DM Sans / Manrope | Locally hosted typography | SIL Open Font License; distributed through Fontsource |
-| Fontsource | Font packaging | Package/font notices included in the installed packages; [fontsource/fontsource](https://github.com/fontsource/fontsource) |
-| Prettier | Source formatting | MIT; [prettier/prettier](https://github.com/prettier/prettier) |
-| Gno and GnoVM | Language, chain runtime, test toolchain | [gnolang/gno licensing](https://github.com/gnolang/gno/blob/v1.8.1/LICENSE.md); network interaction terms apply separately |
+| Dependency        | Purpose                                  | License/source                                                                                                                                                                                                                    |
+| ----------------- | ---------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| React / React DOM | Interface runtime                        | MIT; [facebook/react](https://github.com/facebook/react)                                                                                                                                                                          |
+| TypeScript        | Static checking                          | Apache-2.0; [microsoft/TypeScript](https://github.com/microsoft/TypeScript)                                                                                                                                                       |
+| Vite              | Build and preview                        | MIT; [vitejs/vite](https://github.com/vitejs/vite)                                                                                                                                                                                |
+| Vitest            | Browser-logic tests                      | MIT; [vitest-dev/vitest](https://github.com/vitest-dev/vitest)                                                                                                                                                                    |
+| Lucide            | Interface icons                          | ISC; [lucide-icons/lucide](https://github.com/lucide-icons/lucide)                                                                                                                                                                |
+| DM Sans / Manrope | Locally hosted typography                | SIL Open Font License; distributed through Fontsource                                                                                                                                                                             |
+| Fontsource        | Font packaging                           | Package/font notices included in the installed packages; [fontsource/fontsource](https://github.com/fontsource/fontsource)                                                                                                        |
+| Prettier          | Source formatting                        | MIT; [prettier/prettier](https://github.com/prettier/prettier)                                                                                                                                                                    |
+| Gno and GnoVM     | Language, chain runtime, test toolchain  | [gnolang/gno licensing](https://github.com/gnolang/gno/blob/v1.8.1/LICENSE.md); network interaction terms apply separately                                                                                                        |
+| Gno Threads       | External on-chain receipt publication    | [upstream realm source](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0$source); pinned file hashes in [the local test dependency record](docs/evidence/threads-source-hashes.json) |
+| GitHub REST API   | Public issue and pull request metadata   | [GitHub REST API](https://docs.github.com/en/rest)                                                                                                                                                                                |
+| Adena             | Browser wallet connection and signatures | [Adena integrations](https://docs.adena.app/integrations/detect-wallet)                                                                                                                                                           |
 
 Gno standard-library imports execute in the native ecosystem. Test helpers are local to this workspace and are not production imports. The contract runtime's `revive` builtin is used only in tests, following its documented testing semantics. No professional audit material, external product branding, or third-party application code is represented as Bagley's own work.
 

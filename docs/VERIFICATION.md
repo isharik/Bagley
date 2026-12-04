@@ -8,13 +8,13 @@ Observed on 4 December 2026 using Node 24.16.0, Gno v1.8.1, and the configured O
 - The isolated local-node scenario creates three fresh signing identities, broadcasts funding and independent approvals, revokes consent, proves execution rejection, then reapproves and executes successfully.
 - A deliberately under-gassed **broadcast** transaction fails on the local node. The agreement remains unexecuted and funded, the role remains unchanged, and publication remains absent. The subsequent valid execution succeeds. Failed transaction fees are outside the rollback guarantee.
 - The same signed success/revocation/replay scenario passes on **Onyx v3**, agreement 1, execution block **1615366**. Permission and publication are queried after execution.
-- All five production Gno files match the deployed source **byte for byte**. See `evidence/source-verification.json` for hashes and observation height.
+- The five original agreement source files match the deployed source byte for byte. See [agreement source verification](evidence/source-verification.json) and the separate [milestone source and deployment record](evidence/milestone-onyx-submission.json).
 
 Reproduce with `gno test -p 1 -v ./contracts/...`, `npm run test:chain`, and `npm run verify:deployment`. The isolated scenario needs `gno`, `gnokey`, `gnodev`, and `GNOROOT`; it needs no funded external account. Deployment and public testnet replay instructions are in `DEPLOYMENT.md`.
 
 ## Browser and interface
 
-- TypeScript strict checking and 22 browser-logic tests cover exact amounts, canonical hashing against a real Gno fixture, forged manifest rejection, RPC response decoding, wallet account/network changes, and rehearsal lifecycle rules.
+- TypeScript strict checking and 32 tests cover agreement and milestone amounts and hashes, GitHub link validation, evidence revision checks, stale wallet state, Adena reconnect, RPC decoding, and rehearsal lifecycle rules.
 - Production build completes. The homepage and agreement workspace were reviewed in the in-app browser at desktop and mobile breakpoints. The effective narrow viewport was 298 CSS pixels; neither view produced horizontal document overflow.
 - Browser walkthrough: create an agreement, review exact terms, reserve the deposit, switch through the three participants, approve, simulate a failed final effect, verify unchanged readiness, and execute all three effects.
 - Homepage illustration: toggle each independent promise, commit only after all approve, and reset. It is explicitly labeled as an illustration with no transactions.
@@ -29,4 +29,4 @@ Chrome with the Adena extension connected to the public judge preview and import
 
 The lockfile is committed. Production dependency audit reports no known vulnerabilities at the time checked. The judge preview serves the static build over HTTPS. Its host omits the response headers declared in `public/_headers`; use a host that supports those headers for production. No paid service, API key, seed phrase, or private signing key is part of the frontend or source delivery.
 
-The GitHub CI workflow uses pinned action revisions. Entrant submission actions remain open in `SUBMISSION.md`.
+The GitHub release run passed the frontend build, production dependency audit, 12 Gno unit tests, and isolated-node broadcast scenario. See the [release CI run](https://github.com/isharik/Bagley/actions/runs/47308397652). Entrant submission actions are listed in [SUBMISSION.md](SUBMISSION.md).

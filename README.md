@@ -2,24 +2,32 @@
 
 **Independent promises. One shared outcome.**
 
-Bagley is a working Gno-native mutual commitment protocol. A sponsor's payment, a project owner's permission change, and a curator's collaboration record execute in one transaction. Every participant approves exact terms, and each application validates its own authorization again at execution.
+Bagley helps open-source teams fund a public GitHub issue and review the work at an exact pull request commit. One transaction on Gno Onyx pays the contributor and publishes an independently inspectable Gno Threads receipt.
 
-In the contributor workspace, a team can fund a public GitHub issue, review a pull request at an exact commit, and pay the contributor while publishing an independent Gno Threads receipt in the same transaction.
+The Agreements workspace also coordinates three independently authorized changes in one transaction. A sponsor releases funding, a project owner grants a role inside Bagley's Gno realm, and a curator publishes a collaboration record.
 
-This repository contains the homepage, responsive agreement workspace, reusable Gno library, four realms, tests, deployment tools, and recorded chain evidence. It is independent of Gno.land and is not an official Gno.land product.
+Bagley is an independent testnet project.
 
 ## Try it
 
 - **Judge preview:** [Open the settled contributor milestone](https://bagley-judge-preview.gab-evals-pa-8563.chatgpt.site/#/milestones/2)
 - **Contributor milestones:** [Workflow and integrations](docs/MILESTONES.md), [Onyx walkthrough video](docs/milestone-demo.mp4), and [Adena replay evidence](docs/evidence/milestone-adena-2.json)
-- **Public protocol:** [Bagley on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3)
-- **Public source:** [deployed coordinator source](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3$source)
-- **Demo:** [annotated product walkthrough](docs/demo.mp4)
-- **Reproducible evidence:** [deployment transactions](docs/evidence/deployment-transactions.json), [Onyx walkthrough](docs/evidence/onyx-1-demo.json), [local rollback test](docs/evidence/dev-demo.json), [source parity](docs/evidence/source-verification.json)
+- **Live Onyx records:** [Milestone #2](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:2), [Threads receipt #3](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3), and [agreements coordinator](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3)
+- **For developers and judges:** [Architecture](docs/ARCHITECTURE.md), [verification record](docs/VERIFICATION.md), [deployment guide](docs/DEPLOYMENT.md), and [submission links](docs/SUBMISSION.md)
 
 The web interface opens on a dedicated homepage. **Open workspace** reads live Onyx state. **Explore the rehearsal** opens an explicitly labeled local simulation; its identities, sample data, and effects are not blockchain activity. The homepage illustration also sends no transactions.
 
-## What it does
+## Contributor milestones
+
+1. Import a public GitHub issue and select a project space with a nominated reviewer.
+2. The sponsor sets the contributor, deliverable, exact testnet GNOT amount, and deadlines, then reserves the deposit.
+3. The contributor accepts the funded terms and attaches a public pull request. Bagley records the exact commit and a digest for that submission revision.
+4. The reviewer requests changes or approves that revision. The browser refreshes the PR before requesting an approval signature.
+5. Any connected wallet can settle accepted work. The signed transaction pays the pinned recipient and writes the Threads receipt. The milestone exposes the receipt link and settlement block.
+
+Judges can inspect the settled sample without connecting a wallet. To sign your own testnet transactions, install [Adena](https://docs.adena.app/user-guide/download), select Onyx (`onyx-1`), and fund your test account through the [Gno faucet](https://faucet.gno.land/). The contributor needs a separate account from the sponsor and reviewer. See the [milestone guide](docs/MILESTONES.md) for cancellations, refunds, and role details.
+
+## Reciprocal agreements
 
 1. The project owner registers a project in the permissions realm.
 2. The sponsor creates an agreement specifying the contributor, owner, curator, exact native-coin amount, project role, and expiry.
@@ -29,6 +37,8 @@ The web interface opens on a dedicated homepage. **Open workspace** reads live O
 6. The funding transfer, role grant, and publication all commit together, or the transaction aborts. Transaction fees may still be charged on failure.
 
 Approvals can be revoked before execution. Revising an unfunded agreement creates a new hash and clears its approvals. Funded agreements must be cancelled and refunded before replacing terms. After cancellation or expiry, only the sponsor can withdraw the deposit. Expiry withdrawal does not depend on the coordinator remaining available.
+
+[Agreement walkthrough](docs/demo.mp4) · [Signed Onyx agreement record](docs/evidence/onyx-1-demo.json)
 
 ## Run the interface
 
@@ -79,7 +89,7 @@ The driver generates a unique project, uses the dedicated signing accounts, prov
 npm run verify:deployment
 ```
 
-This read-only check confirms the chain ID and compares every production `.gno` source file with `vm/qfile` **byte for byte**. It writes the verified hashes and observation height to `docs/evidence/source-verification.json`. Public RPC availability is required.
+This command reads Onyx and compares the five original agreement package and realm source files with `vm/qfile` byte for byte. It writes the hashes and observation height to `docs/evidence/source-verification.json`. Milestones v1 has its own [deployment and source record](docs/evidence/milestone-onyx-submission.json).
 
 ## Structure
 
@@ -89,23 +99,25 @@ contracts/r/coordinator/       Agreement lifecycle and fixed execution
 contracts/r/escrow/            Exact native deposits and independent refunds
 contracts/r/roles/             Project ownership and authorized role changes
 contracts/r/publications/      Curator approvals and collaboration records
+contracts/r/milestones/        Contributor review, escrow, and Threads settlement
 contracts/testsupport/         Local-only assertions; never deployed
 src/components/HomePage.tsx    Dedicated homepage and interactive illustration
 src/components/               Agreement UI and accessible dialogs
 src/hooks/useWorkspace.ts     Reads, wallet actions, and rehearsal control
 src/client.ts                 RPC decoding, manifest verification, wallet boundary
 src/domain.ts                 Exact amount parsing and lifecycle rules
+src/milestones/               GitHub evidence, contributor workspace, and digest checks
 scripts/                      Deployment, demo, and source verification
 docs/                         Architecture, threat model, integration, submission
 ```
 
-The chain package generation is `v3`; the product release is `0.1.0`. Earlier testnet iterations are not used by the interface. Stored approvals are bound to the exact coordinator path and cannot carry between generations.
+The frontend release is `0.1.0`. The agreements coordinator is `v3`, and the contributor milestones realm is `v1`. Their deposits and consent records are separate. Agreement approvals bind the coordinator path and milestone evidence binds the terms and submission revision.
 
 ## Security and limits
 
 Read [SECURITY.md](SECURITY.md) and the [threat model](docs/THREAT-MODEL.md). This is an independently built, tested **testnet release**, not a claim of a professional security audit or a proof of complete correctness.
 
-Bagley enforces specified **on-chain changes**. It does not prove future work, off-chain delivery, real-world identity, or permanent access. Project owners retain their ordinary management powers after execution. Only the three shipped integrations are supported; arbitrary callbacks, user-supplied executors, and arbitrary target contracts are deliberately absent.
+GitHub provides public issue and commit metadata. The nominated reviewer attests whether the work meets the deliverable. Bagley enforces that signature, the escrow rules, and atomic settlement on-chain. Agreement role changes apply to Bagley's own Gno permissions realm. Project owners retain their ordinary management powers after execution.
 
 Build and test costs are zero using the local node, public testnet, and faucet. Mainnet deployment and use would require real GNOT and an additional security review. Retention prizes and future adoption thresholds are not represented as achieved.
 

@@ -21,12 +21,20 @@ For a potential vulnerability, use GitHub's private vulnerability reporting for 
 - The connected wallet's account and chain are rechecked before each signing request. The app never asks for seed phrases or private keys.
 - No analytics, third-party fonts, advertising scripts, or server signing keys are included.
 
+## Milestone settlement
+
+- Only the sponsor can reserve or recover a deposit. Funding requires the exact `ugnot` envelope from the direct signer.
+- The contributor accepts the funded terms and submits a revision. The nominated reviewer authorizes the exact evidence digest. The browser re-fetches the PR head before asking the reviewer to sign an acceptance.
+- GitHub supplies public metadata. The nominated reviewer's signature authorizes settlement on-chain. Registering a project space makes no claim of GitHub ownership.
+- Settlement pays the pinned recipient and writes to the fixed Threads realm in one transaction. A failing publication reverts the payment and settlement state. The receipt ID stored by Bagley identifies its publication among other messages users can post on Threads.
+- Cancellation and refunds follow the [milestone deadlines and consent rules](docs/MILESTONES.md). Agreement and milestone balances are held separately.
+
 ## Important limits
 
 Native fees and storage deposits are separate from agreement deposits. Failed transactions may still consume fees. Public RPC service can be unavailable or censor requests. Manifest verification detects fabricated display terms; it does not replace a light client or authenticate every state claim from an RPC.
 
 An owner can change a granted role later. A curator's record does not certify that external work happened. Frontend previews are observations, not reservations. Global project IDs are first-registered names in this permissions realm, not legal identities or official namespace grants.
 
-Unsolicited coin transfers are not attributed as agreement deposits. No general rescue function or administrator withdrawal exists. Never send funds directly to realm addresses; use the exact `Deposit` call.
+Use `Deposit` for agreements and `Fund` for milestones. Direct transfers to the realm create no credited deposit. The contracts provide no general rescue function or administrator withdrawal.
 
-`public/_headers` declares security headers for hosts that support that format. Validate actual response headers on your hosting provider; the file's presence alone is not proof of enforcement.
+`public/_headers` declares security headers for hosts that support that format. The judge preview host omits those headers. Verify enforcement and wallet behavior on any production host.

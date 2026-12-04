@@ -22,9 +22,13 @@ Names and public addresses default to the dedicated demo identities documented i
 
 For local testing, leave `BAGLEY_CHAIN_ID` and `BAGLEY_RPC` unset; they default to `dev` and `http://127.0.0.1:26657`. Start `gnodev ./contracts` with three `-add-account <address>=1000000000000ugnot` flags so the independent signers have funds. A fresh node is recommended for reproducible evidence. `-no-watch` prevents an editor save from replaying the chain during a scenario.
 
-## Publish your own copy
+## Verify the published release
 
-Choose unused immutable module paths before deploying. `node scripts/configure-namespace.mjs <your-address>` rewrites Bagley's package paths to your address namespace while retaining the package generation. It updates the interface configuration. Verify all changes before signing. Existing deployed code cannot be overwritten by this script.
+Use the [public frontend](https://bagley-judge-preview.gab-evals-pa-8563.chatgpt.site/#/milestones/2), the [milestone realm on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1), and the [agreement coordinator on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3). The [verification record](VERIFICATION.md) links the deployed source checks, browser replay, and transaction evidence.
+
+## Publish a new agreement deployment
+
+Choose unused immutable module paths before deploying. In a separate checkout, run `node scripts/configure-namespace.mjs <your-address>` to rewrite Bagley package references under your namespace. Set `public/deployment.json` field `realm` to the exact module path declared in `contracts/r/coordinator/gnomod.toml`. The namespace helper seeds a `v1` frontend path, so check this against your selected generation. Review all paths before signing.
 
 ```text
 BAGLEY_CHAIN_ID=onyx-1
@@ -43,12 +47,20 @@ npm run build
 
 The deployment tool publishes the pure package first, then escrow, roles, publications, and coordinator. It records each successful deployment before proceeding. Do not blindly retry a partially successful deployment: inspect its transaction evidence and the chain first. If a package already exists, choose a new generation or deploy only missing packages after reviewing the state.
 
-`500000000` deployment gas is a limit, not a prediction of gas consumed. Simulation must pass. Native gas fees and storage deposits use faucet funds on Onyx. The scenario reserves 1 testnet GNOT.
+`500000000` is the deployment gas limit. Review the estimate before broadcasting. Native gas fees and storage deposits use faucet funds on Onyx. The agreement scenario reserves 1 testnet GNOT.
+
+## Deploy a new milestones realm
+
+The agreement deployment helper publishes the terms library and four agreement realms. The milestone realm is deployed separately.
+
+1. Select an unused milestone module path and make its `gnomod.toml` and `Path` constant agree. Ensure its terms library import is deployed. Confirm the pinned Threads realm exists on the target testnet.
+2. Publish `contracts/r/milestones` with the official `gnokey maketx addpkg` command on Onyx. Use a funded testnet key and inspect the transaction result and realm source before proceeding.
+3. Point `src/milestones/model.ts` and any CLI scenario you run at your deployed module. Build the frontend and verify a complete funding, review, and settlement run against the new path.
+
+For local reproduction, the [milestone guide](MILESTONES.md) explains how to stage the hash-pinned external Threads dependencies. The [deployed milestone evidence](evidence/milestone-onyx-submission.json) includes the live release's transaction and source hash.
 
 ## Static hosting
 
-The interface builds to `dist/` and requires no server. It can run on a free static host. The bundled Sites deployment is an owner-private preview unless access is explicitly changed. The protocol and its source are publicly accessible through Onyx gnoweb independently of that frontend host.
+Run `npm run build` and host `dist/` on an HTTPS static host. Set `deployment.json` to revalidate so a changed chain target reaches clients. Confirm the homepage loads without cookies, hashed JS and CSS assets resolve, the public Onyx RPC permits JSON POST requests from the hosted origin, and `#/milestones/2` opens the expected state.
 
-For a Cloudflare Pages deployment, use `npm run build`, output directory `dist`, and the free `pages.dev` hostname. Free limits observed during research were 500 builds/month, 20,000 files, and 25 MiB per file; verify current provider limits before moving hosts. No custom domain is required.
-
-The `_headers` file applies on supporting hosts. Check the actual deployment headers. `deployment.json` should not be cached permanently. Mainnet operation is outside this deployment procedure and would require new review, configuration, and real GNOT.
+The current judge preview is public. Its host omits the headers declared in `public/_headers`. For production, use a host that honors those rules and verify the actual response headers and Adena behavior at the deployed origin.

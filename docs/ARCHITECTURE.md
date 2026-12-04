@@ -1,6 +1,25 @@
 # Architecture
 
-Bagley separates agreement consent from application authority. The sponsor, project owner, and curator are distinct accounts; the contributor receiving funds and access may be one of them.
+Bagley has two independent workflows on Onyx. Contributor milestones combine GitHub evidence, reviewer approval, native escrow, and Gno Threads publication. Reciprocal agreements coordinate funding, project roles, and collaboration records across Bagley's own realms.
+
+## Contributor milestones
+
+```mermaid
+flowchart LR
+  G["GitHub public issue and PR"] --> W["Browser imports evidence"]
+  W --> A["Adena signs wallet requests"]
+  A --> M["Milestones realm"]
+  M -->|Settle| F["Pay exact reserved amount"]
+  M -->|Settle| T["Publish to external Gno Threads realm"]
+```
+
+Each project space stores the repository's stable GitHub ID, display name, and nominated reviewer. The terms digest binds the project, participants, deliverable, amount, and deadlines. The evidence digest binds the terms digest, PR number, exact commit, and submission revision. The browser recomputes both digests on reads and checks the current GitHub head before offering reviewer approval.
+
+The sponsor and contributor control the funding and acceptance steps, and the reviewer controls acceptance of the revision. The realm holds the deposit, checks current terms and evidence when settlement is called, then transfers funds and calls the pinned Threads realm. Gno rolls back the payout and publication together if either effect aborts. The returned receipt ID and block height are stored on the milestone. For the full state transitions, see the [milestone guide](MILESTONES.md).
+
+## Reciprocal agreements
+
+Agreement consent and application authority are separate. The sponsor, project owner, and curator are distinct accounts. The contributor receiving funds and access may be one of them.
 
 ```mermaid
 flowchart TD
@@ -28,9 +47,9 @@ Creation snapshots the project version and curator epoch. Revision is allowed on
 
 Native amounts use bounded `int64` micro-units. An agreement always has three distinct approvers and exactly three effects. String sizes, roles, project IDs, and lifetime are bounded. List reads have a maximum page size of 20 and do not scan the entire registry. State grows with created agreements and projects; this release provides no general pruning mechanism. Testnet storage deposits are therefore part of operation.
 
-## Application integrations
+## Agreement application integrations
 
-The role and publication realms are functioning reference applications, not adapters to third-party projects. An external application must expose a comparable authorization boundary and needs a reviewed coordinator generation. There is no claim of existing adoption by Memba, Zenao, or any other external project.
+The agreement role and publication effects target Bagley's own reference realms. The milestone workflow calls the independently deployed Gno Threads realm through a fixed import. A new agreement integration would require an explicit authorization boundary and a reviewed coordinator generation.
 
 ## Frontend
 

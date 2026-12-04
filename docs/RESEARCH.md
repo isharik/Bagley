@@ -22,7 +22,7 @@ Bagley makes those precise on-chain changes conditional on the same versioned ag
 
 The hackathon explicitly accepts a useful realm, tool, or complete demo and weights technical quality most heavily. Three working integrations give judges a concrete outcome to inspect. Fixed dispatch keeps the attack surface understandable; arbitrary user code and callbacks would add risk without proving the central use case.
 
-The reusable terms package and documented realm interfaces offer an adoption path. An independent project could build an adapter or interface after reviewing the trust boundary. The shipped permission realm is Bagley's own project-role registry; it does not grant GitHub permissions or imply a live third-party integration.
+The reusable terms package and documented realm interfaces offer an adoption path. The agreement permission effect updates Bagley's own Gno project-role registry. The newer milestone workflow uses GitHub public metadata to anchor the work and Gno Threads to keep an external, inspectable settlement record. The [milestone evidence](MILESTONES.md) records the live tests and the role of each integration.
 
 ## Inferences and validation still needed
 

@@ -4,7 +4,7 @@ Bagley links a public GitHub issue to a funded contribution. A contributor accep
 
 ## Use the workspace
 
-1. Open `#/milestones` and connect an Onyx wallet. The **Agreements** tab opens the original product.
+1. Open the [public workspace](https://bagley-judge-preview.gab-evals-pa-8563.chatgpt.site/#/milestones) and connect Adena on Onyx (`onyx-1`) to sign. The **Agreements** tab opens the reciprocal agreement workspace. Visitors can read milestone details without a wallet.
 2. Import a public issue, then choose a project space for its GitHub repository. The reviewer registers a space using their wallet. Each space names its own reviewer and links the stable GitHub repository ID. Check the reviewer address with the people you are working with.
 3. The sponsor creates the milestone with a contributor address, deliverable, exact amount and four ordered deadlines, then reserves the deposit. The reviewer can also act as the sponsor. The contributor uses a separate account.
 4. The contributor accepts the funded terms, then submits their public PR before the submission deadline. The workspace binds the exact PR and commit to a versioned evidence hash.
@@ -19,6 +19,7 @@ Before acceptance the sponsor can cancel. After acceptance, cancellation require
 - [Live Onyx proof](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/proof/v1) and [broadcast evidence](evidence/threads-onyx-proof.json). The external Threads realm rejected an empty receipt after Bagley attempted to transfer funds. The rejected transaction left the recipient balance, escrow state and receipt count unchanged. The successful retry transferred 100,000 ugnot and wrote one receipt.
 - [Milestone realm on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1). The activated source was matched byte for byte against the review checkout. [Source submission](evidence/milestone-onyx-submission.json).
 - [Complete signed Onyx workflow](evidence/milestone-onyx-1-demo.json). Three testnet accounts funded, accepted, submitted, returned, resubmitted, and approved a contribution using public GitHub records as sample evidence. Settlement at block 1616133 increased the recipient’s balance by 100,000 ugnot and published one external Threads receipt.
+- [Adena replay](evidence/milestone-adena-2.json). Chrome and Adena signed creation, funding, and settlement. Separate CLI test accounts signed contributor and reviewer actions. Settlement paid 10,000 ugnot at block 1616475 and produced [Threads receipt #3](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3).
 - The complete contribution flow runs on a real local Gno node with the upstream Threads sources. The [local run](evidence/milestone-dev-demo.json) proves stale evidence rejection, payment and replay protection. The isolated test also checks unauthorized funding and review, incorrect payment, and mutual cancellation and refund.
 
 ## Trust boundaries
@@ -28,6 +29,12 @@ GitHub supplies public evidence. It does not authorize payouts. An explicitly no
 Anyone can post to a page in the external Threads application. Bagley displays the receipt ID emitted and stored by the settlement contract. Treat that ID and its chain transaction as authoritative. Browsing other messages on the same page cannot prove a payout.
 
 Only the named sponsor can fund or withdraw. The funding entry point checks the exact `ugnot` envelope from the direct signer; rejected settlement reverts custody state and payment with the publication call. Network fees can still apply. The original v3 agreement realm and its escrow remain separate. No funds are migrated.
+
+## Wallet troubleshooting
+
+- Select Onyx (`onyx-1`) in Adena before connecting or signing.
+- Fund a fresh testnet account before its first transaction. An address absent on Onyx may show `/std.InvalidPubKeyError` during Adena simulation. The [Gno faucet](https://faucet.gno.land/) provides testnet funds for deposits, fees, and storage.
+- After a reload, click **Connect wallet** again to read the currently selected account. Bagley accepts Adena's already-connected response and still checks the chain and address.
 
 ## Reproduce
 

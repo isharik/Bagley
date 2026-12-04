@@ -9,7 +9,7 @@ Bagley lets open-source teams fund a public GitHub issue, accept a contribution 
 - [Judge preview](https://bagley-judge-preview.gab-evals-pa-8563.chatgpt.site/#/milestones/2). Anyone can inspect the settled milestone without an account.
 - [Onyx milestone](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:2) and [external Threads receipt](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3).
 - [Public GitHub repository](https://github.com/isharik/Bagley).
-- [Annotated Onyx walkthrough](milestone-demo.mp4).
+- [Annotated Onyx walkthrough](milestone-demo.mp4) and [Adena replay transaction evidence](evidence/milestone-adena-2.json).
 - [Workflow, design boundaries, and reproducible evidence](MILESTONES.md).
 
 ## What is original
@@ -31,6 +31,6 @@ Atomic execution, multisig approval, roles, and conditional trading intents are 
 
 Submit before **18 December 2026, 01:00 UTC / 06:30 IST**, subject to organizer changes. Verify the official listing before submission. Bagley does not use the prohibited Gno prefix and does not imply official endorsement.
 
-Include the public repository, judge preview, Onyx deployment, and walkthrough links when submitting.
+The [DoraHacks listing](https://dorahacks.io/hackathon/gnome-tavern/detail) accepts a direct MP4 or a hosted video link. The annotated MP4 is included in the repository. Include the public repository, judge preview, Onyx deployment, and video when submitting.
 
 Eligibility, organizer KYC, legal acceptance, DoraHacks submission, and subsequent retention checkpoints are actions or future outcomes for the entrant, not completed software features. No users, external integrations, followers, or retention metrics are fabricated.

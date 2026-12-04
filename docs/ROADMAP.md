@@ -1,11 +1,11 @@
 # After the hackathon
 
-The immediate product is a bounded testnet release with three working reference integrations. Mainnet requires an independent review, network compatibility checks, a funded deployment plan, and real user validation.
+The current testnet release supports GitHub-backed contribution milestones, Adena signing, atomic Gno Threads settlement, and reciprocal agreements. See the [live evidence](MILESTONES.md). Mainnet requires an independent review, network compatibility checks, a funded deployment plan, and user validation.
 
 ## Adoption work
 
 - Validate the coordination workflow with contributor collectives and project operators.
-- Integrate one independent application's actual authorization model, rather than counting the reference realms as external adoption.
+- Pilot the contributor workflow with independent maintainers and measure whether teams reuse it after their first completed milestone.
 - Improve agreement discovery and paginated history from real feedback.
 - Measure unique addresses, direct coordinator calls, repeat participation, completed agreements, and abandoned/refunded agreements. Keep seeded/demo accounts separate.
 
