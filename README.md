@@ -121,6 +121,10 @@ GitHub provides public issue and commit metadata. The nominated reviewer attests
 
 Build and test costs are zero using the local node, public testnet, and faucet. Mainnet deployment and use would require real GNOT and an additional security review. Retention prizes and future adoption thresholds are not represented as achieved.
 
+## Contributors
+
+[@isharik](https://github.com/isharik)
+
 ## License and attribution
 
 Original Bagley code and identity: MIT. React, Vite, TypeScript, Lucide, and Fontsource retain their respective licenses. DM Sans and Manrope are self-hosted under their font licenses. Gno is a separate project with its own licensing and network interaction terms. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
