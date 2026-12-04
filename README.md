@@ -10,7 +10,7 @@ Bagley is an independent testnet project.
 
 ## Try it
 
-- **Judge preview:** [Open the settled contributor milestone](https://bagley-judge-preview.gab-evals-pa-8563.chatgpt.site/#/milestones/2)
+- **Judge preview:** [Open the settled contributor milestone](https://isharik.github.io/Bagley/#/milestones/2)
 - **Contributor milestones:** [Workflow and integrations](docs/MILESTONES.md), [Onyx walkthrough video](docs/milestone-demo.mp4), and [Adena replay evidence](docs/evidence/milestone-adena-2.json)
 - **Live Onyx records:** [Milestone #2](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:2), [Threads receipt #3](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3), and [agreements coordinator](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3)
 - **For developers and judges:** [Architecture](docs/ARCHITECTURE.md), [verification record](docs/VERIFICATION.md), [deployment guide](docs/DEPLOYMENT.md), and [submission links](docs/SUBMISSION.md)

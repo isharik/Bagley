@@ -6,7 +6,7 @@ Bagley lets open-source teams fund a public GitHub issue, accept a contribution 
 
 ## Links
 
-- [Judge preview](https://bagley-judge-preview.gab-evals-pa-8563.chatgpt.site/#/milestones/2). Anyone can inspect the settled milestone without an account.
+- [Judge preview](https://isharik.github.io/Bagley/#/milestones/2). Anyone can inspect the settled milestone without an account.
 - [Onyx milestone](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:2) and [external Threads receipt](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3).
 - [Public GitHub repository](https://github.com/isharik/Bagley).
 - [Annotated Onyx walkthrough](milestone-demo.mp4) and [Adena replay transaction evidence](evidence/milestone-adena-2.json).

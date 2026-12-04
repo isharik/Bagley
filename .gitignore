@@ -7,7 +7,5 @@ coverage/
 playwright-report/
 test-results/
 *.log
-.openai/*.local.*
-.openai/.hosting-*/
 .bagley/
 *.tsbuildinfo

@@ -24,7 +24,7 @@ For local testing, leave `BAGLEY_CHAIN_ID` and `BAGLEY_RPC` unset; they default 
 
 ## Verify the published release
 
-Use the [public frontend](https://bagley-judge-preview.gab-evals-pa-8563.chatgpt.site/#/milestones/2), the [milestone realm on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1), and the [agreement coordinator on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3). The [verification record](VERIFICATION.md) links the deployed source checks, browser replay, and transaction evidence.
+Use the [public frontend](https://isharik.github.io/Bagley/#/milestones/2), the [milestone realm on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1), and the [agreement coordinator on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3). The [verification record](VERIFICATION.md) links the deployed source checks, browser replay, and transaction evidence.
 
 ## Publish a new agreement deployment
 

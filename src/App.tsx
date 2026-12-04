@@ -25,7 +25,7 @@ export default function App() {
   const [page, setPage] = useState<Route>(route);
   useEffect(() => {
     const controller = new AbortController();
-    fetch('/deployment.json', { signal: controller.signal })
+    fetch(`${import.meta.env.BASE_URL}deployment.json`, { signal: controller.signal })
       .then((r) => {
         if (!r.ok) throw new Error('Missing deployment configuration');
         return r.json();

@@ -115,7 +115,7 @@
         "funded": true,
         "executed": false
       },
-      "failure": "Error: Enter password.\n--= Error =--\nData: out of gas error\nMsg Traces:\n    0  C:/Users/shari/Documents/Codex/2026-12-04/imagine-you-re-a-senior-software/work/toolchains/gno-1.8.1/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:gas used (9865264) exceeds tx's gas wanted (9800000) during operation: DepthSet; simulate with consensus maximum (10000000000) to get real transaction usage\n--= /Error =--\n\n\nGAS WANTED: 9800000\nGAS USED:   9865264\nHEIGHT:     23\nEVENTS:     []\nINFO:       \nTX HASH:    IlgFQ63kZQCKtq9KSNide8VYfBTiWQO0gciGhZx4yVY=\n"
+      "failure": "Error: Enter password.\n--= Error =--\nData: out of gas error\nMsg Traces:\n    0  gno-1.8.1/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:gas used (9865264) exceeds tx's gas wanted (9800000) during operation: DepthSet; simulate with consensus maximum (10000000000) to get real transaction usage\n--= /Error =--\n\n\nGAS WANTED: 9800000\nGAS USED:   9865264\nHEIGHT:     23\nEVENTS:     []\nINFO:       \nTX HASH:    IlgFQ63kZQCKtq9KSNide8VYfBTiWQO0gciGhZx4yVY=\n"
     },
     {
       "step": "Execute",

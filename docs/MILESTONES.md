@@ -4,7 +4,7 @@ Bagley links a public GitHub issue to a funded contribution. A contributor accep
 
 ## Use the workspace
 
-1. Open the [public workspace](https://bagley-judge-preview.gab-evals-pa-8563.chatgpt.site/#/milestones) and connect Adena on Onyx (`onyx-1`) to sign. The **Agreements** tab opens the reciprocal agreement workspace. Visitors can read milestone details without a wallet.
+1. Open the [public workspace](https://isharik.github.io/Bagley/#/milestones) and connect Adena on Onyx (`onyx-1`) to sign. The **Agreements** tab opens the reciprocal agreement workspace. Visitors can read milestone details without a wallet.
 2. Import a public issue, then choose a project space for its GitHub repository. The reviewer registers a space using their wallet. Each space names its own reviewer and links the stable GitHub repository ID. Check the reviewer address with the people you are working with.
 3. The sponsor creates the milestone with a contributor address, deliverable, exact amount and four ordered deadlines, then reserves the deposit. The reviewer can also act as the sponsor. The contributor uses a separate account.
 4. The contributor accepts the funded terms, then submits their public PR before the submission deadline. The workspace binds the exact PR and commit to a versioned evidence hash.
