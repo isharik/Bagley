@@ -16,7 +16,6 @@ Before acceptance the sponsor can cancel. After acceptance, cancellation require
 
 ## What the proof establishes
 
-- [Annotated walkthrough](milestone-demo.mp4) presents the recorded Onyx transactions and resulting balances.
 - [Live Onyx proof](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/proof/v1) and [broadcast evidence](evidence/threads-onyx-proof.json). The external Threads realm rejected an empty receipt after Bagley attempted to transfer funds. The rejected transaction left the recipient balance, escrow state and receipt count unchanged. The successful retry transferred 100,000 ugnot and wrote one receipt.
 - [Milestone realm on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1). The activated source was matched byte for byte against the review checkout. [Source submission](evidence/milestone-onyx-submission.json).
 - [Complete signed Onyx workflow](evidence/milestone-onyx-1-demo.json). Three testnet accounts funded, accepted, submitted, returned, resubmitted, and approved a contribution using public GitHub records as sample evidence. Settlement at block 1616133 increased the recipient’s balance by 100,000 ugnot and published one external Threads receipt.

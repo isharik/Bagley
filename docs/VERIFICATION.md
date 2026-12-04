@@ -21,7 +21,7 @@ Reproduce with `gno test -p 1 -v ./contracts/...`, `npm run test:chain`, and `np
 - The live workspace reads Onyx agreement 1, verifies its displayed manifest hash, and shows the confirmed execution block. No browser console warnings or errors were observed in that walkthrough.
 - Dialog controls are named, keyboard focus enters the native modal, and mobile navigation and layouts remain usable. Reduced-motion styles are included. This is manual accessibility review, not a full assistive-technology certification.
 
-Screenshots are in `images/`. The annotated video uses actual captured product states; it distinguishes the local rehearsal from the confirmed Onyx record.
+Static screenshots are in `images/`.
 
 ## Security and delivery limits
 

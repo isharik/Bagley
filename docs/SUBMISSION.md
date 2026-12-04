@@ -9,7 +9,7 @@ Bagley lets open-source teams fund a public GitHub issue, accept a contribution 
 - [Judge preview](https://isharik.github.io/Bagley/#/milestones/2). Anyone can inspect the settled milestone without an account.
 - [Onyx milestone](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:2) and [external Threads receipt](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3).
 - [Public GitHub repository](https://github.com/isharik/Bagley).
-- [Annotated Onyx walkthrough](milestone-demo.mp4) and [Adena replay transaction evidence](evidence/milestone-adena-2.json).
+- [Adena replay transaction evidence](evidence/milestone-adena-2.json).
 - [Workflow, design boundaries, and reproducible evidence](MILESTONES.md).
 
 ## What is original
@@ -25,12 +25,12 @@ Atomic execution, multisig approval, roles, and conditional trading intents are 
 | Technical quality, 40% | Signed Onyx workflow, external publication, balance-based rollback proof, commit-bound review, duplicate settlement rejection, and exact deployed source |
 | User appeal, 20%       | Issue import, role-aware dashboard, visible review and settlement state, and shareable receipts                                                          |
 | Creativity, 20%        | A contribution becomes both a verified payout and a record in an external Gno application                                                                |
-| Docs and demo, 20%     | Reproducible local test, workflow guide, annotated Onyx walkthrough, and raw transaction evidence                                                        |
+| Docs and demo, 20%     | Reproducible local test, workflow guide, public milestone and receipt, and raw transaction evidence                                                      |
 
 ## Submission notes
 
 Submit before **18 December 2026, 01:00 UTC / 06:30 IST**, subject to organizer changes. Verify the official listing before submission. Bagley does not use the prohibited Gno prefix and does not imply official endorsement.
 
-The [DoraHacks listing](https://dorahacks.io/hackathon/gnome-tavern/detail) accepts a direct MP4 or a hosted video link. The annotated MP4 is included in the repository. Include the public repository, judge preview, Onyx deployment, and video when submitting.
+The [DoraHacks listing](https://dorahacks.io/hackathon/gnome-tavern/detail) requires a public repository, a working Onyx deployment, and a demo video. Add the new video to the submission form before submitting.
 
 Eligibility, organizer KYC, legal acceptance, DoraHacks submission, and subsequent retention checkpoints are actions or future outcomes for the entrant, not completed software features. No users, external integrations, followers, or retention metrics are fabricated.
