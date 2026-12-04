@@ -6,8 +6,9 @@ Bagley lets open-source teams fund a public GitHub issue, accept a contribution 
 
 ## Links
 
-- [Public milestone](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:1) and [external Threads receipt](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/2).
-- [GitHub](https://github.com/isharik/Bagley) contains the initial release. The contributor upgrade awaits review before the repository push.
+- [Judge preview](https://bagley-judge-preview.gab-evals-pa-8563.chatgpt.site/#/milestones/2). Anyone can inspect the settled milestone without an account.
+- [Onyx milestone](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:2) and [external Threads receipt](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3).
+- [Public GitHub repository](https://github.com/isharik/Bagley).
 - [Annotated Onyx walkthrough](milestone-demo.mp4).
 - [Workflow, design boundaries, and reproducible evidence](MILESTONES.md).
 
@@ -30,6 +31,6 @@ Atomic execution, multisig approval, roles, and conditional trading intents are 
 
 Submit before **18 December 2026, 01:00 UTC / 06:30 IST**, subject to organizer changes. Verify the official listing before submission. Bagley does not use the prohibited Gno prefix and does not imply official endorsement.
 
-The source repository must be public and populated before submitting. The owner-private Sites preview is not a public judging URL; the protocol's gnoweb URL is public. If the dedicated frontend is included in judging, grant the intended audience access or deploy the static build on a public free host.
+Include the public repository, judge preview, Onyx deployment, and walkthrough links when submitting.
 
 Eligibility, organizer KYC, legal acceptance, DoraHacks submission, and subsequent retention checkpoints are actions or future outcomes for the entrant, not completed software features. No users, external integrations, followers, or retention metrics are fabricated.

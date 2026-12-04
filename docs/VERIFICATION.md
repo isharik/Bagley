@@ -25,8 +25,8 @@ Screenshots are in `images/`. The annotated video uses actual captured product s
 
 ## Security and delivery limits
 
-The Adena API boundary is checked against its documented interface and tested for account/network changes. An actual Adena extension signing flow was **not** exercised in this browser; the full signing scenario uses native `gnokey` instead. Public RPC reads do not provide light-client verification of every state claim.
+Chrome with the Adena extension connected to the public judge preview and imported a GitHub issue. Adena signed milestone 2 creation, the exact 0.01 testnet GNOT deposit, and settlement. Separate dedicated `gnokey` accounts signed contributor acceptance, submission, a requested change, resubmission, and reviewer approval. A reload exposed Adena's documented `ALREADY_CONNECTED` response, and the patched preview reconnected and settled after a hard refresh. RPC checks confirmed a 10,000 ugnot recipient balance increase and one external Threads receipt. [Browser replay transaction evidence](evidence/milestone-adena-2.json).
 
-The lockfile is committed. Production dependency audit reports no known vulnerabilities at the time checked. Host-specific `_headers` enforcement must be verified when hosting changes. No paid service, API key, seed phrase, or private signing key is part of the frontend or source delivery.
+The lockfile is committed. Production dependency audit reports no known vulnerabilities at the time checked. The judge preview serves the static build over HTTPS. Its host omits the response headers declared in `public/_headers`; use a host that supports those headers for production. No paid service, API key, seed phrase, or private signing key is part of the frontend or source delivery.
 
-The GitHub CI workflow is included with pinned action revisions. It has not run on GitHub because the user deferred the repository push. Public repository publication and entrant submission actions remain open in `REQUIREMENTS.md`.
+The GitHub CI workflow uses pinned action revisions. Entrant submission actions remain open in `SUBMISSION.md`.

@@ -4,11 +4,14 @@
 
 Bagley is a working Gno-native mutual commitment protocol. A sponsor's payment, a project owner's permission change, and a curator's collaboration record execute in one transaction. Every participant approves exact terms, and each application validates its own authorization again at execution.
 
+In the contributor workspace, a team can fund a public GitHub issue, review a pull request at an exact commit, and pay the contributor while publishing an independent Gno Threads receipt in the same transaction.
+
 This repository contains the homepage, responsive agreement workspace, reusable Gno library, four realms, tests, deployment tools, and recorded chain evidence. It is independent of Gno.land and is not an official Gno.land product.
 
 ## Try it
 
-- **Contributor milestones:** [Workflow, integrations, and review evidence](docs/MILESTONES.md)
+- **Judge preview:** [Open the settled contributor milestone](https://bagley-judge-preview.gab-evals-pa-8563.chatgpt.site/#/milestones/2)
+- **Contributor milestones:** [Workflow and integrations](docs/MILESTONES.md), [Onyx walkthrough video](docs/milestone-demo.mp4), and [Adena replay evidence](docs/evidence/milestone-adena-2.json)
 - **Public protocol:** [Bagley on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3)
 - **Public source:** [deployed coordinator source](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3$source)
 - **Demo:** [annotated product walkthrough](docs/demo.mp4)

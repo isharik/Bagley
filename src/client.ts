@@ -14,6 +14,7 @@ export interface Call {
 }
 interface AdenaResult<T> {
   status: string;
+  type?: string;
   message?: string;
   data?: T;
 }
@@ -151,7 +152,7 @@ export async function connectWallet(config: NetworkConfig) {
       'Install the Adena browser extension to sign on Onyx. You can explore Rehearsal without a wallet.',
     );
   const establish = await window.adena.AddEstablish('Bagley');
-  if (establish.status !== 'success')
+  if (establish.status !== 'success' && establish.type !== 'ALREADY_CONNECTED')
     throw new Error(establish.message ?? 'Wallet connection declined.');
   const network = await window.adena.GetNetwork();
   if (network.status !== 'success' || network.data?.chainId !== config.chainId)

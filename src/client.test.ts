@@ -1,8 +1,23 @@
 import { it, expect, vi, afterEach } from 'vitest';
-import { decodeQuery, approvalCalls, verifyAgreement, transact } from './client';
+import { decodeQuery, approvalCalls, connectWallet, verifyAgreement, transact } from './client';
 import evidence from '../docs/evidence/dev-demo.json';
 import type { ChainAgreement } from './client';
 afterEach(() => vi.unstubAllGlobals());
+it('reconnects an authorized Adena origin and still checks the network', async () => {
+  const address = evidence.agreement.sponsor;
+  const GetNetwork = vi.fn(async () => ({ status: 'success', data: { chainId: 'onyx-1' } }));
+  vi.stubGlobal('window', {
+    adena: {
+      AddEstablish: async () => ({ status: 'failure', type: 'ALREADY_CONNECTED', code: 4001 }),
+      GetAccount: async () => ({ status: 'success', data: { address } }),
+      GetNetwork,
+    },
+  });
+  const config = { chainId: 'onyx-1', realm: 'realm', rpc: 'rpc', web: '', deployed: true };
+  await expect(connectWallet(config)).resolves.toBe(address);
+  GetNetwork.mockResolvedValueOnce({ status: 'success', data: { chainId: 'gnoland-1' } });
+  await expect(connectWallet(config)).rejects.toThrow('Switch Adena to onyx-1');
+});
 it.each(['account', 'network'])('blocks signing after a wallet %s change', async (changed) => {
   const send = vi.fn();
   vi.stubGlobal('window', {

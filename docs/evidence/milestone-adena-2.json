@@ -1,0 +1,68 @@
+{
+  "chainId": "onyx-1",
+  "milestone": 2,
+  "depositUgnot": "10000",
+  "recipientBeforeUgnot": "47646200",
+  "recipientAfterUgnot": "47656200",
+  "payoutUgnot": "10000",
+  "githubIssue": "https://github.com/gnolang/gno/issues/6570",
+  "githubPullRequest": "https://github.com/gnolang/gno/pull/6569",
+  "evidenceCommit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+  "revision": 2,
+  "thread": "https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3",
+  "transactions": [
+    {
+      "fn": "Create",
+      "hash": "26521fc04ebca210eefd06eed714f84fe2c134347e54e3beeeb8bd404f3dbd69",
+      "height": "1616383",
+      "wallet": "Adena"
+    },
+    {
+      "fn": "Fund",
+      "hash": "d6fb0b7b00d94f006c679024195ef3c7019f2865d0e77d4838641f4666aef769",
+      "height": "1616393",
+      "wallet": "Adena"
+    },
+    {
+      "fn": "Accept",
+      "hash": "EcpkItneKAwZ+cSI7je0rbIEOvZls+uNMF9jay+ZuhU=",
+      "height": "1616403",
+      "gasUsed": "3081672",
+      "wallet": "gnokey"
+    },
+    {
+      "fn": "Submit",
+      "hash": "PsJE8xJ5+WlfYZyvfZwuSq1gM+sOgLT0jWrWO41DBko=",
+      "height": "1616404",
+      "gasUsed": "4509153",
+      "wallet": "gnokey"
+    },
+    {
+      "fn": "Review",
+      "hash": "WEGKd9JxSTt82LbGxldi2W6n8LBDxpToTNUUqguybh4=",
+      "height": "1616406",
+      "gasUsed": "3809139",
+      "wallet": "gnokey"
+    },
+    {
+      "fn": "Submit",
+      "hash": "+TMBsPqCefEF+OCQXSLrErKiuJQu9pqG3nkOQtg6JrA=",
+      "height": "1616407",
+      "gasUsed": "4514453",
+      "wallet": "gnokey"
+    },
+    {
+      "fn": "Review",
+      "hash": "9lZBfG6mDcN0STVHZ4WGY3FmOtmA/qgUL7Sx6hwY8Z4=",
+      "height": "1616409",
+      "gasUsed": "3641649",
+      "wallet": "gnokey"
+    },
+    {
+      "fn": "Settle",
+      "hash": "bc17ce43df134a6e1d56371f4c4ca47aea576ae2a186c9f1694385eefe7893e1",
+      "height": "1616475",
+      "wallet": "Adena"
+    }
+  ]
+}
