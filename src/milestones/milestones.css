@@ -367,6 +367,14 @@
   font-size: 0.875rem;
   font-weight: 600;
 }
+.mile-issue-picker {
+  border-bottom: 1px solid #dce3ec;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+.mile-issue-picker [role='status']:empty {
+  display: none;
+}
 .mile-form input,
 .mile-form select,
 .mile-form textarea {

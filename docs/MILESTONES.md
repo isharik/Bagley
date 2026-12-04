@@ -5,11 +5,12 @@ Bagley links a public GitHub issue to a funded contribution. A contributor accep
 ## Use the workspace
 
 1. Open the [public workspace](https://isharik.github.io/Bagley/#/milestones) and connect Adena on Onyx (`onyx-1`) to sign. The **Agreements** tab opens the reciprocal agreement workspace. Visitors can read milestone details without a wallet.
-2. Import a public issue, then choose a project space for its GitHub repository. The reviewer registers a space using their wallet. Each space names its own reviewer and links the stable GitHub repository ID. Check the reviewer address with the people you are working with.
-3. The sponsor creates the milestone with a contributor address, deliverable, exact amount and four ordered deadlines, then reserves the deposit. The reviewer can also act as the sponsor. The contributor uses a separate account.
-4. The contributor accepts the funded terms, then submits their public PR before the submission deadline. The workspace binds the exact PR and commit to a versioned evidence hash.
-5. The reviewer opens the commit. They can request changes with a note or approve that revision. Bagley refreshes GitHub before offering a browser acceptance signature and requires a new submission if the head changed.
-6. Any connected wallet can settle accepted work before the settlement deadline. Bagley pays the pinned recipient and writes a Threads receipt. Open the milestone permalink or follow the external receipt link.
+2. Open **New milestone** and pick a recently updated open issue from the list. To look in another public repository, enter its GitHub URL or `owner/repo` and click **Browse open issues**. You can also paste a direct issue URL. Importing reads GitHub metadata. Creating and funding the milestone are separate Onyx wallet actions.
+3. Choose a project space for the issue's repository. The reviewer registers a space using their wallet. Each space names its own reviewer and links the stable GitHub repository ID. Check the reviewer address with the people you are working with.
+4. The sponsor creates the milestone with a contributor address, deliverable, exact amount and four ordered deadlines, then reserves the deposit. The reviewer can also act as the sponsor. The contributor uses a separate account.
+5. The contributor accepts the funded terms, then submits their public PR before the submission deadline. The workspace binds the exact PR and commit to a versioned evidence hash.
+6. The reviewer opens the commit. They can request changes with a note or approve that revision. Bagley refreshes GitHub before offering a browser acceptance signature and requires a new submission if the head changed.
+7. Any connected wallet can settle accepted work before the settlement deadline. Bagley pays the pinned recipient and writes a Threads receipt. Open the milestone permalink or follow the external receipt link.
 
 Before acceptance the sponsor can cancel. After acceptance, cancellation requires consent from both sponsor and contributor. Each party can withdraw their own cancellation request while it is pending. The sponsor can recover an unspent deposit after mutual cancellation, missed acceptance, a missed first submission, unapproved work at the review deadline, or the settlement deadline. Approved work has until the settlement deadline to execute.
 

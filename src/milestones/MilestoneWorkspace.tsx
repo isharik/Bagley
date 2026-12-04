@@ -16,6 +16,7 @@ import { formatGnot, parseGnot, shortAddress, validAddress, type NetworkConfig }
 import { Logo } from '../components/Logo';
 import { Modal } from '../components/ui';
 import { fetchEvidence, type GitHubEvidence } from './github';
+import { IssuePicker } from './IssuePicker';
 import {
   MILESTONE_REALM,
   THREADS_REALM,
@@ -84,6 +85,7 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
   const [more, setMore] = useState(false);
   const [modal, setModal] = useState<'create' | 'submit' | 'review' | 'confirm'>();
   const [imported, setImported] = useState<GitHubEvidence>();
+  const [issueUrl, setIssueUrl] = useState('');
   const [confirmation, setConfirmation] = useState<{ title: string; detail: string; call: Call }>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -257,7 +259,12 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
   function open(next: typeof modal) {
     setError('');
     setImported(undefined);
+    setIssueUrl('');
     setModal(next);
+  }
+  function importIssue(url: string) {
+    setIssueUrl(url);
+    void run(async () => setImported(await fetchEvidence(url, 'issues')));
   }
   function choose(id: number) {
     location.hash = id ? `/milestones/${id}` : '/milestones';
@@ -706,32 +713,40 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
       </main>
       {modal === 'create' && (
         <Modal title="New milestone" error={error} onClose={close}>
+          {!imported && (
+            <IssuePicker
+              repositories={[
+                ...new Set(['gnolang/gno', ...Object.values(projects).map((p) => p.Repository)]),
+              ]}
+              initialRepository={
+                Object.values(projects).find((p) => p.Reviewer === actor)?.Repository ??
+                'gnolang/gno'
+              }
+              busy={busy}
+              onChoose={importIssue}
+            />
+          )}
           <form className="mile-form" onSubmit={create}>
             <label>
-              Public GitHub issue
+              Public GitHub issue URL
               <input
                 type="url"
                 name="issue"
                 required
                 placeholder="https://github.com/owner/repo/issues/123"
-                defaultValue={
-                  imported
-                    ? `https://github.com/${imported.repository}/issues/${imported.number}`
-                    : ''
-                }
-                onChange={() => setImported(undefined)}
+                value={issueUrl}
+                disabled={busy}
+                onChange={(event) => {
+                  setIssueUrl(event.target.value);
+                  setImported(undefined);
+                }}
               />
             </label>
             <button
               className="mile-button outline"
               type="button"
               disabled={busy}
-              onClick={(e) => {
-                const form = new FormData(e.currentTarget.form!);
-                void run(async () =>
-                  setImported(await fetchEvidence(content(form, 'issue'), 'issues')),
-                );
-              }}
+              onClick={() => importIssue(issueUrl)}
             >
               Import issue
             </button>
