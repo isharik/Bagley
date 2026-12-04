@@ -1,0 +1,9 @@
+{
+  "deployed": true,
+  "chainId": "onyx-1",
+  "rpc": "https://rpc.onyx.testnets.gno.land:443",
+  "web": "https://onyx.testnets.gno.land",
+  "realm": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3",
+  "deployedAt": "2026-12-04T08:16:10.681Z",
+  "toolchain": "v1.8.1"
+}

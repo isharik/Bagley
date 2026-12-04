@@ -1,0 +1,131 @@
+{
+  "network": "dev",
+  "at": "2026-12-04T08:25:26.729Z",
+  "realm": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3",
+  "project": "commons-mx8pxo4m",
+  "agreement": {
+    "id": "1",
+    "title": "A shared home for open-source builders",
+    "description": "Release funding, grant maintainer access, and publish the collaboration together.",
+    "sponsor": "g1a4u6duej8pc3y9469s2cvcd273x3hfpju9mvjz",
+    "contributor": "g1vqql074zl394tagm7eqle5wxg8ml6a2vf4vrys",
+    "projectOwner": "g1vqql074zl394tagm7eqle5wxg8ml6a2vf4vrys",
+    "curator": "g16696n32yq45xu8exklzwfra7tztxymq66lnmnu",
+    "project": "commons-mx8pxo4m",
+    "role": "maintainer",
+    "amount": "1000000",
+    "deadline": 1796977517926,
+    "version": 1,
+    "digest": "f9cfcaa0c4a6af71ac828925c1122c5fb1aa13d6cf498b3e2075e8c94e9ea0a6",
+    "createdAt": 1796372718000,
+    "approvals": [
+      "g1a4u6duej8pc3y9469s2cvcd273x3hfpju9mvjz",
+      "g1vqql074zl394tagm7eqle5wxg8ml6a2vf4vrys",
+      "g16696n32yq45xu8exklzwfra7tztxymq66lnmnu"
+    ],
+    "funded": false,
+    "executed": true,
+    "cancelled": false,
+    "withdrawn": false,
+    "receiptHeight": 25,
+    "projectVersion": 1,
+    "curatorEpoch": 0,
+    "roleAuthorized": false,
+    "publicationAuthorized": false,
+    "ready": false
+  },
+  "effects": {
+    "permission": "maintainer",
+    "publication": true
+  },
+  "events": [
+    {
+      "step": "RegisterProject",
+      "hash": "1u8yTcOUh6T5OJVzNc67K3GUN60T+beSmnGyG2hrvj0=",
+      "height": "3",
+      "gasUsed": "2693334"
+    },
+    {
+      "step": "Create",
+      "hash": "b754IOQfOrfcjuQY5ytXiPkxxi8q5sG+PxfIJsPa4og=",
+      "height": "5",
+      "gasUsed": "21386698"
+    },
+    {
+      "step": "Deposit",
+      "hash": "gy9lzx4ESw6F31AmEQz3BIGrBdGexcafzoi4wmoM2e4=",
+      "height": "7",
+      "gasUsed": "8695403"
+    },
+    {
+      "step": "Approve",
+      "hash": "hXEse7YJ3jbElNjYRMij+NkKOra4OwmmJgu/OACjQ9I=",
+      "height": "9",
+      "gasUsed": "3259762"
+    },
+    {
+      "step": "Approve",
+      "hash": "aC2JzloJSSiZ+wDQXTHoKUfAl0SRuxKSylwPiIva3cw=",
+      "height": "11",
+      "gasUsed": "3266805"
+    },
+    {
+      "step": "Approve",
+      "hash": "E864XBKWLdud2QwNDeZksRJ5+Eprd3325aJbFGikWYY=",
+      "height": "13",
+      "gasUsed": "3272616"
+    },
+    {
+      "step": "Authorize",
+      "hash": "+KPFNHrNNsEfrymGyxTshtnnEA/I4lZX2d5k/ndfrjw=",
+      "height": "15",
+      "gasUsed": "8312727"
+    },
+    {
+      "step": "Authorize",
+      "hash": "q7RFidunT7qYm1jR+l7IbJ2M8UjYMbGWgwYUycPaB2s=",
+      "height": "17",
+      "gasUsed": "3028750"
+    },
+    {
+      "step": "Revoke",
+      "hash": "GafL9tauTB9Sw1irh0YcoZ4TBUMLlrIoE6DGB76hGQ4=",
+      "height": "19",
+      "gasUsed": "2931987"
+    },
+    {
+      "step": "revocation-blocks-execution",
+      "passed": true
+    },
+    {
+      "step": "Approve",
+      "hash": "jLZnABJ7MT+m4WPUQyzRVboYml0IGsQzrEEsjeT940s=",
+      "height": "21",
+      "gasUsed": "2941643"
+    },
+    {
+      "step": "broadcast-out-of-gas-rolls-back",
+      "passed": true,
+      "gasWanted": 9800000,
+      "before": {
+        "funded": true,
+        "executed": false
+      },
+      "after": {
+        "funded": true,
+        "executed": false
+      },
+      "failure": "Error: Enter password.\n--= Error =--\nData: out of gas error\nMsg Traces:\n    0  C:/Users/shari/Documents/Codex/2026-12-04/imagine-you-re-a-senior-software/work/toolchains/gno-1.8.1/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:gas used (9865264) exceeds tx's gas wanted (9800000) during operation: DepthSet; simulate with consensus maximum (10000000000) to get real transaction usage\n--= /Error =--\n\n\nGAS WANTED: 9800000\nGAS USED:   9865264\nHEIGHT:     23\nEVENTS:     []\nINFO:       \nTX HASH:    IlgFQ63kZQCKtq9KSNide8VYfBTiWQO0gciGhZx4yVY=\n"
+    },
+    {
+      "step": "Execute",
+      "hash": "J9Vfg4SppomWui2vl6LH4jtngKlhjcirb9kzQqA+Dv0=",
+      "height": "25",
+      "gasUsed": "10200668"
+    },
+    {
+      "step": "execution-replay-rejected",
+      "passed": true
+    }
+  ]
+}

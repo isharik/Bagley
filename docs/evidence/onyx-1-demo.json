@@ -1,0 +1,117 @@
+{
+  "network": "onyx-1",
+  "at": "2026-12-04T08:26:21.414Z",
+  "realm": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3",
+  "project": "commons-mx8pxt1k",
+  "agreement": {
+    "id": "1",
+    "title": "A shared home for open-source builders",
+    "description": "Release funding, grant maintainer access, and publish the collaboration together.",
+    "sponsor": "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+    "contributor": "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp",
+    "projectOwner": "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp",
+    "curator": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+    "project": "commons-mx8pxt1k",
+    "role": "maintainer",
+    "amount": "1000000",
+    "deadline": 1796977524296,
+    "version": 1,
+    "digest": "789c588d94902a8d7eef254fed9a745d9befa8693293c42bbf37f807509f04af",
+    "createdAt": 1796372726000,
+    "approvals": [
+      "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+      "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp",
+      "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq"
+    ],
+    "funded": false,
+    "executed": true,
+    "cancelled": false,
+    "withdrawn": false,
+    "receiptHeight": 1615366,
+    "projectVersion": 1,
+    "curatorEpoch": 0,
+    "roleAuthorized": false,
+    "publicationAuthorized": false,
+    "ready": false
+  },
+  "effects": {
+    "permission": "maintainer",
+    "publication": true
+  },
+  "events": [
+    {
+      "step": "RegisterProject",
+      "hash": "M6e76LzhWl3snhDiu1XT1KbXzwKEzR9cvh7R3vVgGwM=",
+      "height": "1615353",
+      "gasUsed": "2694495"
+    },
+    {
+      "step": "Create",
+      "hash": "ENKIfAjx5bgdzS/zvAJn3Tjbw4j5O3kO4ovd6J5RSaE=",
+      "height": "1615354",
+      "gasUsed": "20936655"
+    },
+    {
+      "step": "Deposit",
+      "hash": "0cho9uAZ9rdAQKzkD+W3m86LRi2HMcmxPm+wIL3mO1M=",
+      "height": "1615356",
+      "gasUsed": "8443658"
+    },
+    {
+      "step": "Approve",
+      "hash": "Dvx0391YmwQZdqjYBzD7/QOospplauU/GBJzGOC2BoQ=",
+      "height": "1615357",
+      "gasUsed": "3259824"
+    },
+    {
+      "step": "Approve",
+      "hash": "BaYIzfVFbfdajpAnjwl6gxx3+1jDNrF2h1PgZ/4zeWU=",
+      "height": "1615358",
+      "gasUsed": "3266929"
+    },
+    {
+      "step": "Approve",
+      "hash": "20ECppngd2aPxtICXu62h+0H0ckh5JKmB8b+/nEH9MY=",
+      "height": "1615359",
+      "gasUsed": "3273715"
+    },
+    {
+      "step": "Authorize",
+      "hash": "RiHRw+WGdWAp18qiWCUL6/nYC6WWBsr2/L5WXHhCkqs=",
+      "height": "1615360",
+      "gasUsed": "8060999"
+    },
+    {
+      "step": "Authorize",
+      "hash": "isL/G/uSREWNh/QLNF7d3q5F4fyi/zgTi6MGak5SjSs=",
+      "height": "1615361",
+      "gasUsed": "3028812"
+    },
+    {
+      "step": "Revoke",
+      "hash": "1TYwcm+ckjJ0jesY2XBARinfkm8csyo6wipWGSQT8Ws=",
+      "height": "1615363",
+      "gasUsed": "2932018"
+    },
+    {
+      "step": "revocation-blocks-execution",
+      "passed": true
+    },
+    {
+      "step": "Approve",
+      "hash": "gK0r2rmAG++kFzqQHSsdo5UsWqRYxKc5ww27P3djFSg=",
+      "height": "1615365",
+      "gasUsed": "2941674"
+    },
+    {
+      "step": "Execute",
+      "hash": "1WO1ssmBEOTn8AMqRAmoXrIDuiaMqyiP1xMdDivXaxY=",
+      "height": "1615366",
+      "gasUsed": "10200778"
+    },
+    {
+      "step": "execution-replay-rejected",
+      "passed": true
+    }
+  ]
+}

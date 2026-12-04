@@ -1,0 +1,32 @@
+# Security policy
+
+Bagley is testnet-only. Do not deposit mainnet funds or use this release for valuable rights without an independent review.
+
+## Reporting
+
+For a potential vulnerability, use GitHub's private vulnerability reporting for this repository if enabled, or contact the repository owner privately through an established channel. Do not publish an exploit affecting another application. No bug bounty or response-time guarantee is offered.
+
+## Security boundaries
+
+- Every state-mutating entry point verifies the live `cur realm` frame.
+- User authorization derives from `cur.Previous()`, never a caller-supplied address or transaction-origin identity.
+- Native payment acceptance requires a direct `MsgCall` EOA and exactly one `ugnot` envelope with the exact amount. `unsafe.OriginSend()` appears only behind that guard.
+- The coordinator dispatches only to fixed, shipped application realms. It accepts no function, interface, banker, or arbitrary executor from a caller.
+- Application consents bind the digest, exact effect arguments, deadline, owner/curator, and the coordinator generation. Permissions additionally bind the project's state version.
+- The funding realm keys deposits by sponsor plus digest, preventing unrelated accounts from preempting another sponsor's deposit slot.
+- Cancellation creates a funding tombstone even before a deposit exists. Expiry refunds can be requested directly from escrow.
+- State and bankers are private. Public read methods return strings, numbers, booleans, or addresses, not live mutable references.
+- Execution consumes the agreement and application consents inside the same chain transaction. A cross-realm abort propagates rather than being recovered.
+- The frontend recomputes the domain-separated manifest digest from displayed terms before using returned agreements. Tampering with an amount, participant, network, or coordinator fails that integrity check.
+- The connected wallet's account and chain are rechecked before each signing request. The app never asks for seed phrases or private keys.
+- No analytics, third-party fonts, advertising scripts, or server signing keys are included.
+
+## Important limits
+
+Native fees and storage deposits are separate from agreement deposits. Failed transactions may still consume fees. Public RPC service can be unavailable or censor requests. Manifest verification detects fabricated display terms; it does not replace a light client or authenticate every state claim from an RPC.
+
+An owner can change a granted role later. A curator's record does not certify that external work happened. Frontend previews are observations, not reservations. Global project IDs are first-registered names in this permissions realm, not legal identities or official namespace grants.
+
+Unsolicited coin transfers are not attributed as agreement deposits. No general rescue function or administrator withdrawal exists. Never send funds directly to realm addresses; use the exact `Deposit` call.
+
+`public/_headers` declares security headers for hosts that support that format. Validate actual response headers on your hosting provider; the file's presence alone is not proof of enforcement.

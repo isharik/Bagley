@@ -1,0 +1,34 @@
+{
+  "verifiedAt": "2026-12-04T08:19:43.321Z",
+  "chainId": "onyx-1",
+  "block": "1615261",
+  "toolchain": "v1.8.1-rc.1",
+  "allSourcesMatch": true,
+  "files": [
+    {
+      "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/terms/v3/terms.gno",
+      "sha256": "6073b2983eb1729f3f521c73e29ad655e050c615c058fbbaa160fd5b8ebaf962",
+      "bytes": 1856
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/escrow/v3/escrow.gno",
+      "sha256": "1eaa195f242d190d40415c20f2140a2944fd4d4e117dbd4b68fcb4de7ba45afd",
+      "bytes": 4279
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/roles/v3/roles.gno",
+      "sha256": "0673fcfa57f76a4d75fd20a3420620cb19a5226011fa0f229d4be6017751cc07",
+      "bytes": 3798
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/publications/v3/publications.gno",
+      "sha256": "0592fdc89cd2e176218292e97958dcb81fc0543cd4acb1801d46a595658fb29d",
+      "bytes": 2853
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3/coordinator.gno",
+      "sha256": "5b37ce3a7f84c9e18de42077a8e558ccdf0c39a396ee4dc816e127e07c81623f",
+      "bytes": 9237
+    }
+  ]
+}

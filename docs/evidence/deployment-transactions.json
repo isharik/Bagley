@@ -1,0 +1,36 @@
+{
+  "network": "onyx-1",
+  "at": "2026-12-04T08:16:10.680Z",
+  "transactions": [
+    {
+      "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/terms/v3",
+      "hash": "BP915k0kfHSyxz+qZhn34dY5E2xrAvhyg+0NJFGkINA=",
+      "height": "1615199",
+      "gasUsed": "6167097"
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/escrow/v3",
+      "hash": "hk7QJjU17LvykwOreM2neZUGhePmlBiWEC7JnaGy22Q=",
+      "height": "1615200",
+      "gasUsed": "12650534"
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/roles/v3",
+      "hash": "Q+cIy077h+tNT4Bg1npJLX9aR+ES++MLT051VaeT9/I=",
+      "height": "1615201",
+      "gasUsed": "8921586"
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/publications/v3",
+      "hash": "h3jnSFALR74QDv1qghk2lsrtILwURq//SJk+FaGIhb0=",
+      "height": "1615202",
+      "gasUsed": "7364402"
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3",
+      "hash": "RkoNAOyPeeI63MFnyG6JMIOYuFXHaUtY5jpSfF+LGzY=",
+      "height": "1615203",
+      "gasUsed": "16884329"
+    }
+  ]
+}
