@@ -63,4 +63,6 @@ For local reproduction, the [milestone guide](MILESTONES.md) explains how to sta
 
 Run `npm run build` and host `dist/` on an HTTPS static host. Set `deployment.json` to revalidate so a changed chain target reaches clients. Confirm the homepage loads without cookies, hashed JS and CSS assets resolve, the public Onyx RPC permits JSON POST requests from the hosted origin, and `#/milestones/2` opens the expected state.
 
-The current judge preview is public. Its host omits the headers declared in `public/_headers`. For production, use a host that honors those rules and verify the actual response headers and Adena behavior at the deployed origin.
+The public judge preview is built and deployed to GitHub Pages by `.github/workflows/pages.yml` when changes land on `main`. Relative asset and configuration URLs let the static build load under the `/Bagley/` project path. Adena treats the new host as a separate origin, so connect the wallet there before signing.
+
+GitHub Pages omits the headers declared in `public/_headers`. For production, use a host that honors those rules and verify the actual response headers and Adena behavior at the deployed origin.
