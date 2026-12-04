@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useState } from 'react';
 import HomePage from './components/HomePage';
 import type { NetworkConfig } from './domain';
 const Workspace = lazy(() => import('./Workspace'));
+const MilestoneWorkspace = lazy(() => import('./milestones/MilestoneWorkspace'));
 const fallback: NetworkConfig = {
   chainId: 'onyx-1',
   rpc: 'https://rpc.onyx.testnets.gno.land:443',
@@ -9,9 +10,10 @@ const fallback: NetworkConfig = {
   realm: '',
   deployed: false,
 };
-type Route = 'home' | 'live' | 'rehearsal';
+type Route = 'home' | 'live' | 'rehearsal' | 'milestones';
 function route(): Route {
-  return location.hash === '#/workspace'
+  if (/^#\/milestones(?:\/[1-9]\d{0,14})?$/.test(location.hash)) return 'milestones';
+  return ['#/agreements', '#/workspace'].includes(location.hash)
     ? 'live'
     : location.hash === '#/rehearsal'
       ? 'rehearsal'
@@ -50,7 +52,7 @@ export default function App() {
     return () => window.removeEventListener('hashchange', navigate);
   }, []);
   function open(next: 'live' | 'rehearsal') {
-    location.hash = next === 'live' ? '/workspace' : '/rehearsal';
+    location.hash = next === 'live' ? '/milestones' : '/rehearsal';
   }
   if (page === 'home') return <HomePage config={config} onOpen={open} />;
   if (!loaded)
@@ -67,14 +69,18 @@ export default function App() {
         </div>
       }
     >
-      <Workspace
-        key={page}
-        config={config}
-        initialMode={page}
-        onHome={() => {
-          location.hash = '/';
-        }}
-      />
+      {page === 'milestones' ? (
+        <MilestoneWorkspace config={config} />
+      ) : (
+        <Workspace
+          key={page}
+          config={config}
+          initialMode={page}
+          onHome={() => {
+            location.hash = '/';
+          }}
+        />
+      )}
     </Suspense>
   );
 }

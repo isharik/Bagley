@@ -2,7 +2,7 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
-  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://rpc.onyx.testnets.gno.land https://rpc.onyx.testnets.gno.land:443; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://rpc.onyx.testnets.gno.land https://rpc.onyx.testnets.gno.land:443 https://api.github.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
 
 /deployment.json
   Cache-Control: no-cache, no-store, must-revalidate

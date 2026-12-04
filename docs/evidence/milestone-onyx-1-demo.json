@@ -1,0 +1,114 @@
+{
+  "chainId": "onyx-1",
+  "realm": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1",
+  "project": {
+    "RepositoryID": "334215717",
+    "Repository": "gnolang/gno",
+    "Reviewer": "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp"
+  },
+  "issue": "https://github.com/gnolang/gno/issues/6570",
+  "pull": "https://github.com/gnolang/gno/pull/6569",
+  "commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+  "before": "48010300",
+  "after": "48110300",
+  "milestone": {
+    "ID": 1,
+    "Project": 1,
+    "Issue": 6570,
+    "Title": "Documentation review walkthrough",
+    "Deliverable": "Testnet walkthrough using real public GitHub records as sample evidence. No repository affiliation or assignment is implied.",
+    "Sponsor": "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+    "Contributor": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+    "Amount": "100000",
+    "AcceptBy": 1796461968774,
+    "SubmitBy": 1796548368774,
+    "ReviewBy": 1796634768774,
+    "SettleBy": 1796721168774,
+    "Digest": "651a212a6305882b3d0e48404ac3a3c481a259ff528c2e33059a79acc9e8ebe9",
+    "Funded": true,
+    "Accepted": true,
+    "PR": 6569,
+    "Commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+    "Evidence": "a054bbace65d3d3eb2ae7d4dbba087466a6360ecae0fcbba28d0bff5b614ebf8",
+    "Revision": 2,
+    "Review": "accepted",
+    "ReviewNote": "Accepted for this testnet walkthrough.",
+    "SponsorCancel": false,
+    "ContributorCancel": false,
+    "Cancelled": false,
+    "Refunded": false,
+    "Receipt": 2,
+    "ReceiptHeight": 1616133
+  },
+  "events": [
+    {
+      "fn": "RegisterProject",
+      "hash": "+AH2qY3cxkhg+7NmZggDXSK3fn7ITdkcWpg7n7qDF9E=",
+      "height": "1616122",
+      "gasUsed": "3332826"
+    },
+    {
+      "fn": "Create",
+      "hash": "mNrwmS1aQvdc97Pw+zeU7iW1oQtUDRxjNtJTMMCer9I=",
+      "height": "1616123",
+      "gasUsed": "10409778"
+    },
+    {
+      "check": "Fund rejected: funding is unavailable"
+    },
+    {
+      "check": "Fund rejected: send the exact deposit"
+    },
+    {
+      "fn": "Fund",
+      "hash": "auQ78dlOfgNEPjs93cKcXhqzqmVPrERxPclCqtchg+A=",
+      "height": "1616126",
+      "gasUsed": "4314771"
+    },
+    {
+      "fn": "Accept",
+      "hash": "xKkCmO9dnlyZ220Gu1V5tFjhlxY9kVSg+Q1ne/SmY7o=",
+      "height": "1616127",
+      "gasUsed": "3069764"
+    },
+    {
+      "fn": "Submit",
+      "hash": "hSsQixXgoHsde1QNFV03xeEXpBQpIoow/IeUjTlNiE0=",
+      "height": "1616128",
+      "gasUsed": "4497245"
+    },
+    {
+      "check": "Review rejected: review is unavailable"
+    },
+    {
+      "fn": "Review",
+      "hash": "YiwYeFtSttqsufSL9Y4wTvz9FS2bIgkgolVeKaJ1YCI=",
+      "height": "1616130",
+      "gasUsed": "3797068"
+    },
+    {
+      "fn": "Submit",
+      "hash": "iGHlxpooFKz3GLm9Rj1dIQWJj4AySyt4M5WNu7YrQ2w=",
+      "height": "1616131",
+      "gasUsed": "4502425"
+    },
+    {
+      "check": "stale evidence rejected"
+    },
+    {
+      "fn": "Review",
+      "hash": "zpn6eTQsKdrEGk8PLzw3TfsJxz0vqqbG6QrPPIfn100=",
+      "height": "1616132",
+      "gasUsed": "3629039"
+    },
+    {
+      "fn": "Settle",
+      "hash": "jcBp1nd7IyeVFE7HF5acti50KsNlCTBMxQPl+c641KU=",
+      "height": "1616133",
+      "gasUsed": "12171326"
+    },
+    {
+      "check": "replay rejected"
+    }
+  ]
+}

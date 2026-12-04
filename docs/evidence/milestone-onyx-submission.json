@@ -1,0 +1,10 @@
+{
+  "chainId": "onyx-1",
+  "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1",
+  "submission": {
+    "hash": "us5FoJWTu0l2BTXPDhWQlyjIf5/7aezDma3C4VL3uZQ=",
+    "height": "1616103",
+    "gasUsed": "17252797"
+  },
+  "sourceSHA256": "aad2c6e80dd1759bbd3a9ed698c992b5a592ccc80baf51463fe537974bbe5fba"
+}

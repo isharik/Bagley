@@ -146,8 +146,10 @@ const report = {
   effects: { permission: role, publication: published },
   events,
 };
-await mkdir('docs/evidence', { recursive: true });
-await writeFile(`docs/evidence/${chainId}-demo.json`, JSON.stringify(report, null, 2) + '\n');
+if (process.env.BAGLEY_DEMO_NO_WRITE !== '1') {
+  await mkdir('docs/evidence', { recursive: true });
+  await writeFile(`docs/evidence/${chainId}-demo.json`, JSON.stringify(report, null, 2) + '\n');
+}
 console.log(
   'Verified funding, permission, publication, consent revocation, and replay protection.',
 );

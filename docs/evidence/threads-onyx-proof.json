@@ -1,0 +1,38 @@
+{
+  "chainId": "onyx-1",
+  "proof": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/proof/v1",
+  "external": "gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0",
+  "deposit": {
+    "hash": "VFHNLCVFlJvwSEk5wVIISUj/fPq5eKMJvrPfWyXPUV8=",
+    "height": "1615901",
+    "gasUsed": "2520514"
+  },
+  "rejected": {
+    "hash": "T0z72r2FPyFZhsMdat+Vl4yhl1SxeUimotIQXxNIRkw=",
+    "height": "1615902",
+    "gasUsed": "6207249"
+  },
+  "settlement": {
+    "hash": "ixa+vSYvjLKJhZBwex/n1UTXrnnDIbVvWEcXruA/tow=",
+    "height": "1615904",
+    "gasUsed": "9937822"
+  },
+  "before": {
+    "Balance": "50444600",
+    "Funded": "true",
+    "Receipt": "0",
+    "Count": "0"
+  },
+  "afterFailure": {
+    "Balance": "50444600",
+    "Funded": "true",
+    "Receipt": "0",
+    "Count": "0"
+  },
+  "afterSuccess": {
+    "Balance": "50544600",
+    "Funded": "false",
+    "Receipt": "1",
+    "Count": "1"
+  }
+}

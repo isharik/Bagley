@@ -80,7 +80,7 @@ export default function HomePage({ config, onOpen }: Props) {
             Onyx testnet
           </span>
           <button className="home-button dark compact" onClick={() => onOpen('live')}>
-            Open workspace
+            Open contributor workspace
           </button>
           <button
             className="home-menu"
@@ -109,12 +109,13 @@ export default function HomePage({ config, onOpen }: Props) {
               </span>
             </h1>
             <p>
-              Bring funding, access, and publication into one agreement.
-              <br className="hero-break" /> Every promise happens together—or none of them do.
+              Fund a GitHub issue and review the exact contribution.
+              <br className="hero-break" /> Pay accepted work and publish the receipt in one
+              transaction.
             </p>
             <div className="hero-actions">
               <button className="home-button blue" onClick={() => onOpen('live')}>
-                Make an agreement
+                Open contributor workspace
                 <Plus size={16} />
               </button>
               <button className="home-button plain" onClick={() => onOpen('rehearsal')}>

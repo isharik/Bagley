@@ -1,8 +1,8 @@
 /** Isolated real-node test: three fresh identities, no external service or funds. */
 import { spawn, execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { mkdir, mkdtemp, realpath, rm } from 'node:fs/promises';
-import { resolve, join, sep } from 'node:path';
+import { cp, mkdir, mkdtemp, realpath, rm, writeFile } from 'node:fs/promises';
+import { basename, resolve, join, sep } from 'node:path';
 import { randomBytes } from 'node:crypto';
 const exec = promisify(execFile);
 const artifactRoot = resolve(process.env.BAGLEY_TEST_ARTIFACT_ROOT ?? '.bagley');
@@ -49,6 +49,11 @@ try {
     env[`BAGLEY_${role.toUpperCase()}`] = name;
     env[`BAGLEY_${role.toUpperCase()}_ADDRESS`] = address;
   }
+  await cp(resolve('contracts'), join(temporary, 'contracts'), {
+    recursive: true,
+    filter: (source) => basename(source) !== 'gnowork.toml',
+  });
+  await writeFile(join(temporary, 'gnowork.toml'), '# Isolated test workspace\n');
   const args = [
     'local',
     '-no-watch',
@@ -60,7 +65,12 @@ try {
   ];
   for (const address of addresses) args.push('-add-account', address + '=1000000000000ugnot');
   args.push('./contracts');
-  node = spawn(nodeBin, args, { stdio: ['ignore', 'pipe', 'pipe'], windowsHide: true, env });
+  node = spawn(nodeBin, args, {
+    stdio: ['ignore', 'pipe', 'pipe'],
+    cwd: temporary,
+    windowsHide: true,
+    env,
+  });
   let log = '';
   node.stdout.on('data', (b) => (log += b));
   node.stderr.on('data', (b) => (log += b));
@@ -80,11 +90,17 @@ try {
   if (!ready) throw new Error('Local node did not become ready: ' + log.slice(-2000));
   console.log('Isolated local chain ready. Running signed multi-party scenario.');
   const result = await exec(process.execPath, ['scripts/demo.mjs'], {
-    env,
+    env: { ...env, BAGLEY_DEMO_NO_WRITE: '1' },
     windowsHide: true,
     maxBuffer: 1024 * 1024,
   });
   console.log(result.stdout);
+  const milestone = await exec(process.execPath, ['scripts/milestone-demo.mjs'], {
+    env: { ...env, BAGLEY_DEMO_USE_SNAPSHOT: '1', BAGLEY_DEMO_NO_WRITE: '1' },
+    windowsHide: true,
+    maxBuffer: 1024 * 1024,
+  });
+  console.log(milestone.stdout);
 } finally {
   node?.kill();
   // Only remove the fresh child directory after verifying its resolved boundary.

@@ -8,6 +8,7 @@ This repository contains the homepage, responsive agreement workspace, reusable 
 
 ## Try it
 
+- **Contributor milestones:** [Workflow, integrations, and review evidence](docs/MILESTONES.md)
 - **Public protocol:** [Bagley on Onyx](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3)
 - **Public source:** [deployed coordinator source](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3$source)
 - **Demo:** [annotated product walkthrough](docs/demo.mp4)
@@ -54,12 +55,12 @@ Production code was built and deployed against Gno **v1.8.1**, matching the code
 Install the official toolchain using the [Gno installation guide](https://docs.gno.land/builders/install/). Keep `GNOROOT` pointed at the same source version as the binaries. All test helpers are included in this workspace; unit tests do not download third-party on-chain packages.
 
 ```sh
-gno test -p 1 -v ./contracts/...
+gno test -p 1 -v ./contracts/p/... ./contracts/r/coordinator ./contracts/r/escrow ./contracts/r/publications ./contracts/r/roles
 ```
 
 The suite covers manifest boundary separation, JSON escaping, address checksums, changed terms, foreign approval attempts, exact payment envelopes, phantom payments, deposit preemption, cancellation, refund replay, project state changes, curator revocation, and curator epochs. Unit tests use the Gno test VM. The separate real-node scenario broadcasts transactions, including an intentionally under-gassed execution, and checks that failed execution did not commit its application effects.
 
-For a fully isolated local test with fresh identities, run `npm run test:chain` after installing `gnokey` and `gnodev` alongside `gno`. Set `GNOROOT` to the pinned source. The test creates and cleans up its own encrypted keys and local node.
+For a fully isolated local test with fresh identities, install `gnokey` and `gnodev` alongside `gno` and set `GNOROOT` to the pinned source. Run `node scripts/stage-threads.mjs`, then `npm run test:chain`. The test creates and cleans up its own encrypted keys and local node.
 
 For manual local chain testing, start `gnodev ./contracts` in one terminal with three dedicated accounts funded using its `-add-account` flags. In another terminal, set the variables listed in [deployment and demo instructions](docs/DEPLOYMENT.md), then run:
 

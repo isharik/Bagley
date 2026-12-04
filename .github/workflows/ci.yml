@@ -45,7 +45,9 @@ jobs:
           CGO_ENABLED=0 go build -o "$RUNNER_TEMP/gno-bin/gnodev" .
           echo "$RUNNER_TEMP/gno-bin" >> "$GITHUB_PATH"
           echo "GNOROOT=$RUNNER_TEMP/gno" >> "$GITHUB_ENV"
+      - name: Stage verified Threads sources for the local node
+        run: node scripts/stage-threads.mjs
       - name: Contract unit tests
-        run: gno test -p 1 -v ./contracts/...
+        run: gno test -p 1 -v ./contracts/p/... ./contracts/r/coordinator ./contracts/r/escrow ./contracts/r/publications ./contracts/r/roles
       - name: Broadcast scenario on an isolated local node
         run: node scripts/test-chain.mjs

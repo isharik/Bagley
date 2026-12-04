@@ -1,0 +1,105 @@
+{
+  "chainId": "dev",
+  "realm": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1",
+  "project": {
+    "RepositoryID": "334215717",
+    "Repository": "gnolang/gno",
+    "Reviewer": "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp"
+  },
+  "issue": "https://github.com/gnolang/gno/issues/6570",
+  "pull": "https://github.com/gnolang/gno/pull/6569",
+  "commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+  "before": "999535300",
+  "after": "999635300",
+  "milestone": {
+    "ID": 1,
+    "Project": 1,
+    "Issue": 6570,
+    "Title": "Onyx demo: documentation review",
+    "Deliverable": "Testnet walkthrough using real public GitHub records as sample evidence. No repository affiliation or assignment is implied.",
+    "Sponsor": "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+    "Contributor": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+    "Amount": "100000",
+    "AcceptBy": 1796461640890,
+    "SubmitBy": 1796548040890,
+    "ReviewBy": 1796634440890,
+    "SettleBy": 1796720840890,
+    "Digest": "f7f910a7aa59f342c9343deeab23b125bb1290dfea032bf6aaaa740cb2dd364b",
+    "Funded": true,
+    "Accepted": true,
+    "PR": 6569,
+    "Commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+    "Evidence": "54bbb75c720807e645e6a18cb53ef220802149170a88fdd6917494a70eb311bc",
+    "Revision": 2,
+    "Review": "accepted",
+    "ReviewNote": "Accepted for the Onyx walkthrough.",
+    "SponsorCancel": false,
+    "ContributorCancel": false,
+    "Cancelled": false,
+    "Refunded": false,
+    "Receipt": 1,
+    "ReceiptHeight": 19
+  },
+  "events": [
+    {
+      "fn": "RegisterProject",
+      "hash": "rJG7WfFqN+mmvVv+fxmz9oDwCpZRlqFd8Pv3h9WrEi8=",
+      "height": "3",
+      "gasUsed": "3331665"
+    },
+    {
+      "fn": "Create",
+      "hash": "IAC1gTPGecq2WJ4CHeRJAWC93rF9cHjz26Ynf+utiF0=",
+      "height": "5",
+      "gasUsed": "10407754"
+    },
+    {
+      "fn": "Fund",
+      "hash": "zWCcqDlYzuyEBhyDoJp4xliEtZf1wGd/JSZVQJXemvE=",
+      "height": "7",
+      "gasUsed": "4314503"
+    },
+    {
+      "fn": "Accept",
+      "hash": "gdvyGgV/2Kud+HI9wvKG1zkAcjnVYdXhJrf2v95CTwY=",
+      "height": "9",
+      "gasUsed": "3068597"
+    },
+    {
+      "fn": "Submit",
+      "hash": "dNNCfw1G5KViLF+yAWeyOC9XahtX3AzWEKSk4maNLls=",
+      "height": "11",
+      "gasUsed": "4497084"
+    },
+    {
+      "fn": "Review",
+      "hash": "rYxweMZ4OC/l12JBlBdAkzidEu17NEA4iMsNi7hnWFQ=",
+      "height": "13",
+      "gasUsed": "3796907"
+    },
+    {
+      "fn": "Submit",
+      "hash": "ZRlsynBxc+RjoVmArTw1BnRnmlAS0ZFis/joUBcWzfk=",
+      "height": "15",
+      "gasUsed": "4502264"
+    },
+    {
+      "check": "stale evidence rejected"
+    },
+    {
+      "fn": "Review",
+      "hash": "jFahvpYlIKz2U/v7NF3/EwoVRa3MIOXCPyL5JFReFoQ=",
+      "height": "17",
+      "gasUsed": "3628770"
+    },
+    {
+      "fn": "Settle",
+      "hash": "DNlX5+UxYrvo1x27B6B8LU14xUxIO0UngTK0JgnXJUA=",
+      "height": "19",
+      "gasUsed": "11912730"
+    },
+    {
+      "check": "replay rejected"
+    }
+  ]
+}

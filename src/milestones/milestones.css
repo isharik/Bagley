@@ -1,0 +1,449 @@
+.milestone-app {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #17283a;
+  font-family: 'DM Sans Variable', sans-serif;
+}
+
+.milestone-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 76px;
+  padding: 0.75rem max(1.25rem, calc((100% - 1150px) / 2));
+  background: white;
+  border-bottom: 1px solid #dce3ec;
+}
+
+.milestone-header nav,
+.milestone-header-right,
+.mile-footer,
+.mile-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.milestone-header nav a {
+  padding: 0.65rem 0.8rem;
+  font-size: 0.875rem;
+  color: #435569;
+  border-radius: 7px;
+}
+
+.milestone-header nav a[aria-current] {
+  background: #ecf0ff;
+  color: #2241bb;
+  font-weight: 650;
+}
+
+.milestone-main {
+  width: min(1150px, calc(100% - 2.5rem));
+  margin: auto;
+  padding: 3rem 0 1.5rem;
+}
+
+.milestone-intro,
+.mile-queue-top,
+.mile-detail-head,
+.mile-message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.milestone-intro {
+  margin-bottom: 1.65rem;
+}
+.milestone-intro h1,
+.mile-detail-head h2 {
+  font:
+    760 clamp(2rem, 5vw, 3.6rem)/1.06 'Manrope Variable',
+    sans-serif;
+  letter-spacing: -0.055em;
+  margin: 0.4rem 0 0.7rem;
+}
+
+.milestone-intro p,
+.mile-panel p,
+.mile-message p,
+.mile-empty p {
+  color: #495c70;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.mile-kicker,
+.network-tag {
+  font-size: 0.8125rem;
+  font-weight: 650;
+  color: #4a5d75;
+}
+.mile-button {
+  min-height: 44px;
+  padding: 0.65rem 0.95rem;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font:
+    650 0.875rem/1.25 'DM Sans Variable',
+    sans-serif;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition:
+    background-color 150ms ease,
+    transform 140ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.mile-button.primary {
+  background: #244bd8;
+  border-color: #244bd8;
+  color: white;
+}
+.mile-button.outline {
+  background: white;
+  border-color: #dce3ed;
+  color: #273e55;
+}
+.mile-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.mile-button:not(:disabled):active {
+  transform: scale(0.98);
+}
+@media (hover: hover) and (pointer: fine) {
+  .mile-button.primary:not(:disabled):hover {
+    background: #183bbd;
+  }
+  .mile-button.outline:not(:disabled):hover {
+    background: #ecf1fa;
+  }
+  .mile-list button:hover {
+    background: #f8faff;
+  }
+}
+
+.mile-message {
+  border: 1px solid #cbd7f4;
+  background: #edf2ff;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.2rem;
+  color: #233e77;
+  overflow-wrap: anywhere;
+}
+.mile-message.error {
+  background: #fff3f2;
+  color: #872820;
+  border-color: #f4c5c1;
+}
+.mile-message p {
+  margin-top: 0.3rem;
+}
+.milestone-app a:not(.skip-link) {
+  text-underline-offset: 3px;
+}
+.mile-message a,
+.mile-panel a,
+.mile-form a,
+.mile-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #2143bb;
+  font-weight: 600;
+}
+
+.mile-stats {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 0.85rem;
+  margin-bottom: 1.2rem;
+}
+.mile-stats > div,
+.mile-panel,
+.mile-queue {
+  background: white;
+  border: 1px solid #dce3ec;
+  border-radius: 12px;
+}
+.mile-stats > div {
+  padding: 1.15rem;
+  display: grid;
+  gap: 0.55rem;
+}
+.mile-stats > div:first-child {
+  background: #172a3b;
+  border-color: #172a3b;
+  color: white;
+}
+.mile-stats svg {
+  color: #244bd8;
+}
+.mile-stats > div:first-child svg,
+.mile-stats > div:first-child span {
+  color: #c9d9ff;
+}
+.mile-stats strong {
+  font-size: 2rem;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+}
+.mile-stats small,
+.mile-fund strong small {
+  font-size: 0.9rem;
+  letter-spacing: 0;
+}
+.mile-stats span {
+  color: #4a5e73;
+  font-size: 0.875rem;
+}
+.mile-queue {
+  padding: 1.2rem;
+}
+.mile-queue h2,
+.mile-panel h3 {
+  margin: 0;
+  font-family: 'Manrope Variable', sans-serif;
+}
+.mile-filters {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+.mile-list-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  justify-content: space-between;
+  margin: 0.75rem 0;
+}
+.mile-list-controls .mile-filters {
+  margin: 0;
+}
+.mile-search {
+  min-height: 40px;
+  padding: 0.45rem 0.7rem;
+  background: white;
+  color: #273e55;
+  border: 1px solid #dce3ec;
+  border-radius: 7px;
+  max-width: 100%;
+}
+.mile-filters button {
+  min-height: 40px;
+  padding: 0.45rem 0.75rem;
+  border-radius: 7px;
+  background: white;
+  border: 1px solid #dce3ec;
+  color: #364b61;
+  font-size: 0.875rem;
+}
+.mile-filters button[aria-pressed='true'] {
+  background: #edf1ff;
+  border-color: #aebef4;
+  color: #2241ad;
+  font-weight: 650;
+}
+.mile-list {
+  padding: 0;
+  margin: 0 0 1rem;
+  list-style: none;
+}
+.mile-list button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 1rem;
+  align-items: center;
+  width: 100%;
+  padding: 1rem 0.5rem;
+  border: 0;
+  border-top: 1px solid #e3e9f0;
+  background: white;
+  color: #17283a;
+  text-align: left;
+}
+.mile-list small {
+  display: block;
+  margin-top: 0.3rem;
+  color: #53667d;
+}
+.mile-state {
+  display: inline-block;
+  padding: 0.3rem 0.6rem;
+  background: #eaf0fb;
+  color: #234b84;
+  border-radius: 6px;
+  width: fit-content;
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+.mile-empty {
+  padding: 2rem 1rem;
+  text-align: center;
+  border: 1px dashed #dce3ec;
+  border-radius: 8px;
+}
+.mile-empty svg {
+  color: #56709f;
+}
+.mile-empty h3 {
+  margin: 0.45rem 0;
+}
+.mile-footer {
+  justify-content: space-between;
+  margin-top: 1.6rem;
+  font-size: 0.875rem;
+  color: #4d6179;
+}
+.mile-footer span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.mile-detail-head {
+  margin: 1rem 0;
+}
+.mile-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 1rem;
+}
+.mile-panel {
+  padding: 1.1rem;
+  margin-bottom: 0.75rem;
+  display: grid;
+  gap: 0.7rem;
+}
+.mile-panel code,
+.mile-form code {
+  overflow-wrap: anywhere;
+  background: #eef2f7;
+  border-radius: 6px;
+  padding: 0.55rem;
+  font-size: 0.82rem;
+}
+.mile-panel dl {
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.mile-panel dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+.mile-panel dd {
+  margin: 0;
+  text-align: right;
+}
+.mile-deliverable {
+  white-space: pre-wrap;
+}
+.mile-fund > strong {
+  font-size: 2rem;
+}
+.mile-form {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0 1.3rem 1.3rem;
+  color: #253e54;
+}
+.mile-form p {
+  margin: 0;
+  line-height: 1.55;
+}
+.mile-form label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.mile-form input,
+.mile-form select,
+.mile-form textarea {
+  min-width: 0;
+  width: 100%;
+  min-height: 42px;
+  padding: 0.55rem;
+  color: #17283a;
+  background: white;
+  border: 1px solid #c9d4e3;
+  border-radius: 6px;
+}
+.mile-form-dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+.mile-evidence {
+  display: grid;
+  gap: 0.3rem;
+  border: 1px solid #dce3ec;
+  padding: 0.75rem;
+  border-radius: 6px;
+}
+.mile-evidence span {
+  color: #495c70;
+  font-size: 0.875rem;
+}
+@media (max-width: 700px) {
+  .milestone-header {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .milestone-header nav {
+    order: 2;
+    width: 100%;
+  }
+  .milestone-main {
+    padding-top: 1.6rem;
+  }
+  .milestone-intro,
+  .mile-message,
+  .mile-detail-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .mile-stats,
+  .mile-detail-grid {
+    grid-template-columns: 1fr;
+  }
+  .mile-list button {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.5rem;
+  }
+  .mile-list button b {
+    grid-column: 1;
+  }
+}
+@media (max-width: 390px) {
+  .network-tag {
+    display: none;
+  }
+  .milestone-header {
+    padding-inline: 0.75rem;
+  }
+  .milestone-main {
+    width: calc(100% - 1.5rem);
+  }
+  .mile-form-dates {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mile-button {
+    transition: none;
+  }
+  .mile-button:not(:disabled):active {
+    transform: none;
+  }
+}
