@@ -172,7 +172,7 @@ export async function transact(config: NetworkConfig, caller: string, calls: Cal
   if (network.status !== 'success' || network.data?.chainId !== config.chainId)
     throw new Error(`Switch Adena to ${config.chainId}.`);
   const result = await window.adena.DoContract({
-    memo: 'Bagley · agreement authorization',
+    memo: ('Bagley · ' + calls.map((c) => c.func).join(' + ')).slice(0, 160),
     networkInfo: { chainId: config.chainId, rpcUrl: config.rpc },
     messages: calls.map((c) => ({
       type: '/vm.m_call',

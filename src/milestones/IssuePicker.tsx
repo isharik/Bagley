@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useState } from 'react';
 import { listOpenIssues } from './github';
 
 export function IssuePicker({
@@ -37,13 +37,12 @@ export function IssuePicker({
     return () => controller.abort();
   }, [request]);
 
-  function browse(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
+  function browse() {
     setRequest({ repository: repository.trim() });
   }
 
   return (
-    <form className="mile-form mile-issue-picker" onSubmit={browse}>
+    <section className="mile-form mile-issue-picker" aria-label="Live GitHub issue discovery">
       <label>
         Public GitHub repository
         <input
@@ -51,6 +50,12 @@ export function IssuePicker({
           placeholder="owner/repo"
           value={repository}
           onChange={(event) => setRepository(event.target.value)}
+          onKeyDown={(event) => {
+            if (event.key === 'Enter') {
+              event.preventDefault();
+              browse();
+            }
+          }}
           disabled={busy}
           required
         />
@@ -60,7 +65,7 @@ export function IssuePicker({
           <option key={name} value={name} />
         ))}
       </datalist>
-      <button className="mile-button outline" disabled={busy}>
+      <button className="mile-button outline" type="button" onClick={browse} disabled={busy}>
         Browse open issues
       </button>
       <div role="status">
@@ -83,6 +88,6 @@ export function IssuePicker({
           </select>
         </label>
       )}
-    </form>
+    </section>
   );
 }
