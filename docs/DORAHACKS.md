@@ -39,11 +39,11 @@ GitHub's current PR state is a separate observation. Later changes cannot silent
 
 ### Screenshots from the working release
 
-![Settlement Passport: the real completed Onyx milestone, export controls and public-record verification](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/passport-chrome-overview.png)
+![Settlement Passport: the real completed Onyx milestone, export controls and public-record verification](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/passport-chrome-overview.jpg)
 
 _Captured in Chrome from the production build running on localhost against public Onyx records. Download and re-import were exercised in the browser._
 
-![Atomic settlement checks: exact payment, external Threads publication and settlement evidence](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/passport-chrome-checks.png)
+![Atomic settlement checks: exact payment, external Threads publication and settlement evidence](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/passport-chrome-checks.jpg)
 
 ![An altered passport is rejected instead of receiving verified status](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/settlement-tamper-rejected.jpg)
 
