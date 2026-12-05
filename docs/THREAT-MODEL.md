@@ -1,5 +1,18 @@
 # Threat model
 
+## Work v1 additions
+
+- Caller authority is derived from the crossing frame; arbitrary intermediaries cannot invent a depositor. Fund requires an exact native origin-send envelope. All other mutations reject attached coins.
+- Native session credentials are accepted only by Fund within the fixed cumulative project/session cap. Privileged calls require a direct master account. A new session is a separate budget, not an aggregate owner cap.
+- Applications bind fixed terms; the worker cannot be owner, reviewer, arbiter or backer. Arbiters are separate from owner/reviewers and cannot fund their disputes. Owner/reviewer overlap remains permitted and visible.
+- Review votes bind the exact revision and are cleared on resubmission. Duplicate council votes, stale digests, premature settlement, unauthorized resolution and replay are rejected.
+- Arbitration needs matching allocation votes; failure to reach a quorum cannot extend funds beyond the resolution deadline. Reviewer/arbiter judgments are trusted and may be biased or collusive. Test identities are controlled by the maintainer and do not demonstrate independent governance.
+- Each backing's allocated payout plus its refundable remainder equals its original amount, including integer rounding. Refunds return only to the credited backer and cannot be replayed.
+- State is set before the pinned external publication, and Gno rolls application effects back on abort. Failed gas fees may remain charged. No arbitrary callback target is accepted.
+- Passports exclude mutable ratings, refund claims and project task lists. Strict import validation and live comparison precede historical reference reads. Public RPC is a trust dependency; file fingerprints are not signatures. GitHub metadata is a client check and an attestation input, not an on-chain oracle or proof of identity.
+- Agent plans never execute, read keys or accept a caller-selected RPC/realm. User notes remain literal argument data. Browser signing independently rechecks the active account and network.
+- Bounded arrays/pages protect individual operations. Persistent state and profile counters still grow, and no general storage pruning or external audit is claimed.
+
 ## Protected assets
 
 Agreement and milestone deposits, role and publication authority, participant consent, accepted contribution evidence, and receipt provenance.

@@ -1,6 +1,6 @@
 {
   "name": "bagley",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,11 +9,13 @@
     "preview": "vite preview --configLoader native --host 127.0.0.1",
     "test": "vitest run --configLoader native",
     "test:watch": "vitest --configLoader native",
-    "check": "tsc -b && vitest run --configLoader native",
+    "check": "tsc -b && vitest run --configLoader native && node --test scripts/agent-tools.check.mjs",
     "verify:deployment": "node scripts/verify-deployment.mjs",
     "format": "prettier --write src scripts docs *.json *.ts index.html",
     "format:check": "prettier --check src scripts docs *.json *.ts index.html",
-    "test:chain": "node scripts/test-chain.mjs"
+    "test:chain": "node scripts/test-chain.mjs",
+    "agent": "node scripts/work-agent.mjs",
+    "test:agent": "node --test scripts/agent-tools.check.mjs"
   },
   "dependencies": {
     "react": "^19.2.0",

@@ -47,6 +47,7 @@ export async function call(path, func, args, signer, options = {}) {
     '-insecure-password-stdin',
   ];
   if (options.skipSimulation) flags.push('-simulate', 'skip');
+  if (options.master) flags.push('-master', options.master);
   for (const arg of args) flags.push('-args', String(arg));
   if (options.send) flags.push('-send', options.send);
   flags.push(signer);

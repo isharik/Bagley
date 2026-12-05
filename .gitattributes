@@ -1,0 +1,3 @@
+# Preserve deployed source bytes across platform checkouts.
+*.gno text eol=lf
+*.toml text eol=lf

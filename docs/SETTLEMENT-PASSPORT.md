@@ -1,5 +1,11 @@
 # Settlement Passport
 
+## Complete work passports (v0.3)
+
+The primary workspace now uses **bagley/work-passport/v1** at [work milestone #1](https://bagley-ebon.vercel.app/#/work/tasks/1) and [the work verifier](https://bagley-ebon.vercel.app/#/work/verify). It binds immutable project policy, co-funding shares, exact submitted revision, reviewer or arbiter quorum and completed allocation. Mutable ratings, running refunds and later project task lists are excluded so later activity cannot invalidate a settled passport. See [the complete schema and lifecycle](WORKSPACE.md#evidence-that-survives-subsequent-activity), [implementation](../src/work/proof.ts) and [browser-exported example](evidence/work-passport-1.json).
+
+Both schemas use the same bounded, wallet-free public-record verification principles. Work passports must be imported in the work verifier. The following sections document the earlier single-contributor schema and routes, which remain supported independently.
+
 Bagley's main workflow funds GitHub issues, records reviewer acceptance at an exact commit, and settles contributor payment with an external Gno Threads post. A **Settlement Passport** makes the completed record portable and checkable after leaving the dashboard.
 
 ## Try the real record

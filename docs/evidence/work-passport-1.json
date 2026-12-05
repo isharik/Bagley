@@ -1,0 +1,74 @@
+{
+  "schema": "bagley/work-passport/v1",
+  "chainId": "onyx-1",
+  "realm": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1",
+  "threadsRealm": "gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0",
+  "project": {
+    "ID": 1,
+    "Owner": "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+    "RepositoryID": "334215717",
+    "Repository": "gnolang/gno",
+    "Title": "Bagley protocol verification",
+    "Digest": "7b642429e73c9feaaea617c239a64f7472f5a8951baabe65c9491e1ce2108577",
+    "Reviewers": [
+      "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp",
+      "g1cvkzs85uy56e0mccsp9dz5ef5u594wnx2m4vqp"
+    ],
+    "Quorum": 2,
+    "Arbiters": [
+      "g13r540nse9tv3peg9wr24h48q3atlwswe20yhay",
+      "g1pn4egf6g0vwpnjm96ts0fervvxc5my26ht2rfq"
+    ],
+    "ArbiterQuorum": 2,
+    "SessionCap": "10000"
+  },
+  "settlement": {
+    "ID": 1,
+    "Project": 1,
+    "Issue": 6570,
+    "Title": "Two-backer milestone with revision review",
+    "Deliverable": "Implement the agreed change and submit a relevant public PR. This record is a controlled protocol verification, not independent adoption.",
+    "Digest": "419659e7206203f2dc7bd65be7fa054c791a216d9e7ceaac1475af91e7e3939d",
+    "Target": "100000",
+    "Funded": "100000",
+    "WorkBy": 1796546115819,
+    "ReviewBy": 1796632515819,
+    "ResolveBy": 1796718915819,
+    "Worker": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+    "State": "settled",
+    "PR": 6569,
+    "Revision": 2,
+    "Commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+    "Evidence": "8c4fb696c02db382dba0dd18c245a900b56569102c4be66b4dbfb5a519558cc3",
+    "Dispute": "",
+    "Resolution": "",
+    "BasisPoints": 10000,
+    "Paid": "100000",
+    "Receipt": 4,
+    "ReceiptHeight": 1638921,
+    "Votes": [
+      {
+        "Who": "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp",
+        "Accept": true,
+        "Note": "Accepted the exact revision."
+      },
+      {
+        "Who": "g1cvkzs85uy56e0mccsp9dz5ef5u594wnx2m4vqp",
+        "Accept": true,
+        "Note": "Second review accepted."
+      }
+    ],
+    "Decisions": [],
+    "Backers": [
+      {
+        "Who": "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+        "Amount": "60000"
+      },
+      {
+        "Who": "g1c7l8clq5uf0v0g006r2a9lv4ep7anaf62jk2xa",
+        "Amount": "40000"
+      }
+    ]
+  },
+  "fingerprint": "6b82700da3743306f5fb85a245632ddc55f9110149277808e55867d5b6403790"
+}

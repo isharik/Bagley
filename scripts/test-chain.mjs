@@ -34,6 +34,9 @@ async function createKey(name) {
     child.on('error', reject);
     child.on('exit', (code) => {
       const address = output.match(/addr:\s*(g1[a-z0-9]+)/)?.[1];
+      const publicKey = output.match(/pub:\s*(gpub[a-z0-9]+)/)?.[1];
+      if (publicKey)
+        env['BAGLEY_' + name.replace('bagley-', '').toUpperCase() + '_PUBKEY'] = publicKey;
       if (code || !address) reject(new Error(errors));
       else done(address);
     });
@@ -42,10 +45,18 @@ async function createKey(name) {
 }
 let node;
 try {
-  for (const role of ['sponsor', 'owner', 'curator']) {
+  for (const role of [
+    'sponsor',
+    'owner',
+    'curator',
+    'reviewer2',
+    'arbiter',
+    'arbiter2',
+    'backer2',
+  ]) {
     const name = `bagley-${role}`;
     const address = await createKey(name);
-    addresses.push(address);
+    if (role !== 'session') addresses.push(address);
     env[`BAGLEY_${role.toUpperCase()}`] = name;
     env[`BAGLEY_${role.toUpperCase()}_ADDRESS`] = address;
   }
@@ -88,19 +99,35 @@ try {
     await new Promise((r) => setTimeout(r, 500));
   }
   if (!ready) throw new Error('Local node did not become ready: ' + log.slice(-2000));
+  env.BAGLEY_SESSION = 'bagley-session';
+  env.BAGLEY_SESSION_ADDRESS = await createKey('bagley-session');
   console.log('Isolated local chain ready. Running signed multi-party scenario.');
-  const result = await exec(process.execPath, ['scripts/demo.mjs'], {
-    env: { ...env, BAGLEY_DEMO_NO_WRITE: '1' },
-    windowsHide: true,
-    maxBuffer: 1024 * 1024,
-  });
-  console.log(result.stdout);
-  const milestone = await exec(process.execPath, ['scripts/milestone-demo.mjs'], {
-    env: { ...env, BAGLEY_DEMO_USE_SNAPSHOT: '1', BAGLEY_DEMO_NO_WRITE: '1' },
-    windowsHide: true,
-    maxBuffer: 1024 * 1024,
-  });
-  console.log(milestone.stdout);
+  if (process.env.BAGLEY_WORK_ONLY !== '1') {
+    const result = await exec(process.execPath, ['scripts/demo.mjs'], {
+      env: { ...env, BAGLEY_DEMO_NO_WRITE: '1' },
+      windowsHide: true,
+      maxBuffer: 1024 * 1024,
+    });
+    console.log(result.stdout);
+    const milestone = await exec(process.execPath, ['scripts/milestone-demo.mjs'], {
+      env: { ...env, BAGLEY_DEMO_USE_SNAPSHOT: '1', BAGLEY_DEMO_NO_WRITE: '1' },
+      windowsHide: true,
+      maxBuffer: 1024 * 1024,
+    });
+    console.log(milestone.stdout);
+  }
+  let work;
+  try {
+    work = await exec(process.execPath, ['scripts/work-demo.mjs'], {
+      env: { ...env, BAGLEY_DEMO_NO_WRITE: process.env.BAGLEY_CAPTURE_WORK === '1' ? '0' : '1' },
+      windowsHide: true,
+      maxBuffer: 1024 * 1024,
+    });
+  } catch (e) {
+    console.error(log.slice(-12000));
+    throw e;
+  }
+  console.log(work.stdout);
 } finally {
   node?.kill();
   // Only remove the fresh child directory after verifying its resolved boundary.

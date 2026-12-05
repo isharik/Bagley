@@ -5,8 +5,9 @@ if (!config.deployed) throw new Error('Deployment is not configured.');
 async function rpc(method, params) {
   const r = await fetch(config.rpc, {
     method: 'POST',
+    cache: 'no-store',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }),
+    body: JSON.stringify({ jsonrpc: '2.0', id: Date.now(), method, params }),
     signal: AbortSignal.timeout(20000),
   });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
@@ -17,7 +18,16 @@ async function rpc(method, params) {
 const status = await rpc('status', {});
 if (status.node_info.network !== config.chainId) throw new Error('Chain ID mismatch');
 const files = [];
-for (const dir of ['p/terms', 'r/escrow', 'r/roles', 'r/publications', 'r/coordinator']) {
+for (const dir of [
+  'p/terms',
+  'r/escrow',
+  'r/roles',
+  'r/publications',
+  'r/coordinator',
+  'r/milestones',
+  'p/workrules',
+  'r/work',
+]) {
   const mod = await readFile(`contracts/${dir}/gnomod.toml`, 'utf8');
   const path = mod.match(/module\s*=\s*"([^"]+)"/)[1];
   for (const file of await readdir(`contracts/${dir}`)) {

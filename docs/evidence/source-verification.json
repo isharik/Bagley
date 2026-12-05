@@ -1,7 +1,7 @@
 {
-  "verifiedAt": "2026-12-04T08:19:43.321Z",
+  "verifiedAt": "2026-12-05T08:46:18.666Z",
   "chainId": "onyx-1",
-  "block": "1615261",
+  "block": "1639082",
   "toolchain": "v1.8.1-rc.1",
   "allSourcesMatch": true,
   "files": [
@@ -29,6 +29,21 @@
       "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3/coordinator.gno",
       "sha256": "5b37ce3a7f84c9e18de42077a8e558ccdf0c39a396ee4dc816e127e07c81623f",
       "bytes": 9237
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1/milestones.gno",
+      "sha256": "aad2c6e80dd1759bbd3a9ed698c992b5a592ccc80baf51463fe537974bbe5fba",
+      "bytes": 11348
+    },
+    {
+      "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/workrules/v1/rules.gno",
+      "sha256": "ae929c6abac0c662b972cb92db33ba2aaad22bfc23220792e2bc43b1c1340e2c",
+      "bytes": 918
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1/work.gno",
+      "sha256": "7d585631cee7fcdf3f1b66d732f4814b016aed81e4ec164e190aa67b27e72d64",
+      "bytes": 22015
     }
   ]
 }

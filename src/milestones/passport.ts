@@ -39,7 +39,7 @@ export interface Verification {
   checks: PassportCheck[];
 }
 
-function canonical(value: unknown): string {
+export function canonical(value: unknown): string {
   if (value === null || typeof value !== 'object') return JSON.stringify(value);
   if (Array.isArray(value)) return '[' + value.map(canonical).join(',') + ']';
   const object = value as Record<string, unknown>;
@@ -52,7 +52,7 @@ function canonical(value: unknown): string {
     '}'
   );
 }
-async function fingerprint(value: unknown) {
+export async function fingerprint(value: unknown) {
   const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(canonical(value)));
   return Array.from(new Uint8Array(hash), (n) => n.toString(16).padStart(2, '0')).join('');
 }

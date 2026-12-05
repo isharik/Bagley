@@ -48,6 +48,6 @@ jobs:
       - name: Stage verified Threads sources for the local node
         run: node scripts/stage-threads.mjs
       - name: Contract unit tests
-        run: gno test -p 1 -v ./contracts/p/... ./contracts/r/coordinator ./contracts/r/escrow ./contracts/r/publications ./contracts/r/roles
+        run: gno test -p 1 -v ./contracts/p/terms ./contracts/p/workrules ./contracts/r/coordinator ./contracts/r/escrow ./contracts/r/publications ./contracts/r/roles
       - name: Broadcast scenario on an isolated local node
         run: node scripts/test-chain.mjs

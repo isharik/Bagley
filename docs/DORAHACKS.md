@@ -1,97 +1,95 @@
 # Bagley
 
-**Exact-commit payments. Independently verifiable receipts.**
+![Bagley — Commit together](https://cdn.dorahacks.io/static/files/1a240cedabc88881b5e0bb343a7b15a3.png)
 
-Bagley turns a funded GitHub contribution into a record that can travel with the contributor. It connects the agreed work, the exact revision accepted by a reviewer, the native GNOT payment and a public receipt in an independently deployed Gno Threads realm.
+**Back the work. Review the exact revision. Carry the proof.**
 
-The core product is a **verifiable contribution settlement**. Escrow and review establish the agreement; atomic settlement completes it; a **Settlement Passport** lets someone inspect that outcome after leaving the original dashboard.
+Bagley is a contribution workspace on Gno Onyx. It brings shared funding, signed contributor selection, council review and dispute resolution into one path from a public GitHub issue to an inspectable paid outcome.
+
+Its highlight is the **Settlement Passport**: a portable record connecting the fixed project policy, backing shares, exact code revision, decision quorum, payment and original external Gno Threads receipt. The evidence can be downloaded, shared and checked again without a wallet or account.
 
 ---
 
-## Inspect a real settlement — no wallet required
+## Inspect the working product
 
-**Milestone #2 · 0.01 testnet GNOT · Onyx block 1,616,475 · Threads receipt #3**
+- [Open the contribution workspace](https://bagley-ebon.vercel.app/#/work)
+- [Completed two-reviewer settlement and passport](https://bagley-ebon.vercel.app/#/work/tasks/1)
+- [Completed arbitration allocation and exact refunds](https://bagley-ebon.vercel.app/#/work/tasks/2)
+- [Open shared funding](https://bagley-ebon.vercel.app/#/work/tasks/4) · [Pending review](https://bagley-ebon.vercel.app/#/work/tasks/5) · [Pending arbitration](https://bagley-ebon.vercel.app/#/work/tasks/6)
+- [Onyx work realm](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1) · [Reusable allocation and validation package](https://onyx.testnets.gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/workrules/v1)
 
-- [Verify the Settlement Passport](https://bagley-ebon.vercel.app/#/passport/2)
-- [Open the contributor milestone](https://bagley-ebon.vercel.app/#/milestones/2)
-- [Inspect the Onyx realm record](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:2)
-- [Read the independent Threads receipt](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3)
+These are real signed **testnet verification records** with maintainer-controlled roles. Public GitHub metadata exercises the integration; the examples do not claim independent adoption or a commissioned contribution to that repository.
 
-## How the complete workflow works
+![Bagley in Chrome: live project policy, shared funding and milestone states](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-overview-chrome.jpg)
 
-1. **Scope and fund.** A sponsor imports a public GitHub issue, defines the deliverable, names the contributor and reviewer, and reserves the exact testnet amount.
-2. **Submit a revision.** The contributor accepts the terms and submits a pull request. Bagley binds the submission to its exact commit and revision digest.
-3. **Review that code.** The nominated reviewer requests changes or accepts the recorded revision. The browser refreshes the PR before requesting an approval signature.
-4. **Settle together.** One Onyx transaction pays the contributor and publishes the external Threads receipt. A failed publication aborts the settlement effects.
-5. **Take the evidence.** The settled milestone opens a downloadable Settlement Passport. Anyone can import it, recheck the public records and share the live verification link without connecting a wallet.
+## How it works
 
-## The highlight: a receipt that can be checked again
+1. **Agree on the policy.** Register a repository space with fixed reviewer and separate arbiter councils, their quorums and an optional delegated-funding budget.
+2. **Scope and back the work.** Fetch a live GitHub issue, define acceptance criteria and deadlines, and pool native GNOT funding from multiple backers. Contributors sign applications accepting those fixed terms.
+3. **Select and submit.** After full funding, the owner selects an applicant. The contributor submits a PR; Bagley binds its exact commit to a submission revision. A new revision clears earlier review votes.
+4. **Decide together.** Named reviewers accept or request changes. A dispute freezes ordinary review until the separate arbitration quorum agrees on the same contributor allocation. Each backer retains their unallocated share.
+5. **Settle with evidence.** One Onyx transaction pays the contributor and publishes the original receipt in the independently deployed Threads realm. A failed publication aborts the application effects. Backers claim any remainder separately.
+6. **Carry the outcome.** Export a Settlement Passport. Anyone can import it, compare public records and inspect the exact transaction. Later ratings, refund claims and new project milestones leave the historical evidence intact.
 
-The passport is more than a saved dashboard view. Its verifier checks:
+![Exact-commit review: one of two approvals, signed selection and the fixed policy](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-review-chrome.jpg)
 
-- **Funded terms:** repository identity, participants, deliverable, amount and deadlines against the validated chain record.
-- **Accepted code:** the approved submission revision and exact commit.
-- **Completed settlement:** recipient, amount, block and receipt references against the live milestone.
-- **One successful transaction:** the exact ugnot transfer, independent Threads Post and Bagley settlement event must appear together, with matching realm origins and identifiers.
-- **The original external post:** the receipt must name the expected repository, pull request and commit. A matching reply cannot substitute for the original post.
+## The difference is in the complete evidence trail
 
-GitHub's current PR state is a separate observation. Later changes cannot silently replace the historical accepted revision. A changed file fails validation; unavailable RPC or historical data is visibly unavailable, never treated as verified.
+Funding does not end at a release button. A Bagley settlement remains inspectable after leaving the dashboard. Five checks connect **funded terms → revision and quorum → completed allocation → atomic payout/publication → original external receipt**. A forged file fails validation; missing services are marked unavailable. Current GitHub status is reported separately from the historical decision.
 
-### Screenshots from the working release
+![The new Settlement Passport checks the actual Onyx outcome](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-passport-chrome.jpg)
 
-![Settlement Passport: the real completed Onyx milestone, export controls and public-record verification](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/passport-chrome-overview.jpg)
+### Supporting capabilities that belong to the same workflow
 
-_Captured in Chrome from the production build running on localhost against public Onyx records. Download and re-import were exercised in the browser._
+- **Shared backing and milestone planning:** up to 20 milestones per project, 16 backers and 16 signed applicants per milestone.
+- **Configurable councils:** up to five reviewers and five separate arbiters, with explicit quorum thresholds and matching allocation votes.
+- **Exact dispute recovery:** contributor shares from 0–100%, integer rounding retained by backers, single-use refunds, cancellation and deadline recovery.
+- **Contribution-backed profiles:** wallet-owned metadata, on-chain earnings and paid-work counts, owner feedback, scoped contributor standings and linked recent work.
+- **An action inbox:** role-aware next steps from loaded work, refreshed every minute while visible.
+- **Agent access without custody:** a free CLI and MCP server read public records and prepare unsigned plans. They never open keys, sign or broadcast.
+- **Native session limits:** delegated credentials can only fund within a fixed project/session budget. Contributor selection, review, arbitration, settlement and other privileged actions require the master account.
+- **Reciprocal Agreements:** the original funding, Bagley role grant and publication flow remains available alongside its explicitly local rehearsal.
 
-![Atomic settlement checks: exact payment, external Threads publication and settlement evidence](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/passport-chrome-checks.jpg)
+![Arbitration: two matching 33.33% decisions and a verified settlement](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-arbitration-chrome.jpg)
 
-![An altered passport is rejected instead of receiving verified status](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/settlement-tamper-rejected.jpg)
+![Wallet-owned contributor profile: earnings, owner feedback and linked work history](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-profile-chrome.jpg)
 
 ## Architecture
 
 ```text
-GitHub issue + exact PR revision
-                |
-      Bagley browser + Adena
-                |
-     Onyx milestone realm
-     [terms / escrow / review]
-                |
-      ONE successful settlement
-        |                   |
+Public GitHub issue + exact PR revision
+                 |
+       Browser workspace / Adena
+       CLI + MCP: unsigned plans
+                 |
+       Onyx work realm + rules
+  policy / backing / selection / councils
+                 |
+       ONE settlement transaction
+          |                  |
   Contributor payment   External Threads post
-        |                   |
-        +---------+---------+
-                  |
+          |                  |
+          +--------+---------+
+                   |
        Portable Settlement Passport
-                  |
-   Wallet-free public-record verification
+                   |
+      Wallet-free public-record checks
+
+  Backers separately claim unallocated funds
 ```
 
-Gno realms hold funds and enforce authorization. React and TypeScript provide the interface, Adena signs transactions, public GitHub metadata identifies the submitted revision, and the independent Threads realm stores the publication. The passport adds read-only verification over these existing records; it does not require a new trusted backend or another signature.
+Gno enforces caller roles, fixed terms, escrow conservation, vote quorums, session budgets and deadline transitions. React and TypeScript provide the interface; public GitHub metadata anchors the code revision; the independent Threads deployment supplies the external publication. There is no paid backend, database or API key.
 
-## Supporting capabilities, embedded in the workflow
+## Verification and honest boundaries
 
-| Capability                                 | Why it matters                                                                |
-| ------------------------------------------ | ----------------------------------------------------------------------------- |
-| Exact-revision approval                    | Know which code the reviewer accepted                                         |
-| Atomic payment and external publication    | Keep the payout and its public record together                                |
-| Portable Settlement Passport               | Carry inspectable evidence of a paid contribution                             |
-| Independent record checks                  | Recheck the result without a wallet or account                                |
-| Explicit mismatches and unavailable states | Avoid mistaking a missing service for a successful check                      |
-| Reciprocal agreements                      | Coordinate separately authorized funding, a Bagley role grant and publication |
-| Agreements rehearsal                       | Explore consent and rollback in a clearly labeled local simulation            |
+The upgrade passed **44 signed Onyx checks**, **65 isolated local-node work checks**, **68 application tests**, **six agent tests** and **16 Gno unit tests**. Signed scenarios cover co-funding, selection, revision changes, quorum enforcement, arbitration splits, exact refunds, replay protection and cancellation. Local checks additionally exercise a real native session cap, privileged-action rejection, deadline recovery and failed-settlement rollback. Eight source files across current and earlier modules match Onyx byte for byte.
 
-## Verification and boundaries
+Chrome opened the production build on localhost, verified the new completed settlements, and successfully downloaded and re-imported a work passport. Screenshots above are captures of that working interface against public Onyx state.
 
-The frontend suite includes tampered imports, changed recipients and commits, wrong networks, missing events, failed transactions and attempts to combine events from separate transactions. A live integration check validates the existing Onyx settlement and external receipt. The repository also contains the deployed contract source, local-node rollback tests and earlier wallet transaction evidence.
-
-Bagley is an independent **testnet** project. Passport checks rely on the configured public RPC rather than a consensus light client. The file fingerprint detects changes but is not a signature. Reviewers attest acceptance of work; Bagley does not claim to prove code quality or a GitHub identity's ownership of a wallet. Public-service rate limits and unavailable historical data are shown explicitly.
-
-No API key, backend database, paid subscription or wallet is needed to inspect a passport. Signing milestone transactions requires Adena on Onyx and testnet GNOT. The existing recorded workflow remains valid; passport verification is an additional read-only step available directly from the live submission.
+Bagley is an independent testnet project, not an independently audited production escrow. Named councils are trusted decision-makers; ratings are owner opinions and profiles do not attest GitHub identity. Verification trusts the pinned public RPC rather than a consensus light client. GitHub checks are client-side observations, not an on-chain oracle. A file fingerprint detects changes but is not a signature. Native session enforcement was verified on the pinned local Gno toolchain. Testnet gas/storage use faucet GNOT; inspecting public records needs no wallet.
 
 ---
 
 ## More on GitHub
 
-[Source, README and setup](https://github.com/isharik/Bagley) · [Passport specification](https://github.com/isharik/Bagley/blob/main/docs/SETTLEMENT-PASSPORT.md) · [Architecture](https://github.com/isharik/Bagley/blob/main/docs/ARCHITECTURE.md) · [Verification record](https://github.com/isharik/Bagley/blob/main/docs/VERIFICATION.md)
+[Source and README](https://github.com/isharik/Bagley) · [Complete workflow](https://github.com/isharik/Bagley/blob/main/docs/WORKSPACE.md) · [Agent interface](https://github.com/isharik/Bagley/blob/main/docs/AGENT.md) · [Architecture](https://github.com/isharik/Bagley/blob/main/docs/ARCHITECTURE.md) · [Verification evidence](https://github.com/isharik/Bagley/blob/main/docs/VERIFICATION.md)

@@ -1,6 +1,6 @@
 # After the hackathon
 
-The current testnet release supports GitHub-backed contribution milestones, Adena signing, atomic Gno Threads settlement, and reciprocal agreements. See the [live evidence](MILESTONES.md). Mainnet requires an independent review, network compatibility checks, a funded deployment plan, and user validation.
+The current testnet release supports project spaces, shared funding, signed applications, exact-revision review councils, separate arbitration with split payouts/refunds, profiles and scoped standings, action inboxes, unsigned CLI/MCP plans, capped native session funding, portable settlement evidence, Adena signing and reciprocal agreements. See the [live evidence](MILESTONES.md). Mainnet requires an independent review, network compatibility checks, a funded deployment plan, and user validation.
 
 ## Adoption work
 

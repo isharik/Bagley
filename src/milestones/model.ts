@@ -62,7 +62,7 @@ export function projectFrom(value: unknown): Project {
   return p;
 }
 
-async function digest(fields: (string | number)[]) {
+export async function digest(fields: (string | number)[]) {
   const utf8 = new TextEncoder();
   const canonical = fields
     .map(String)

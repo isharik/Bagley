@@ -101,20 +101,19 @@ export default function HomePage({ config, onOpen }: Props) {
           <div className="hero-intro">
             <a className="release-tag" href="#the-protocol">
               <span className="release-badge">MEET BAGLEY</span>
-              Independent promises. Shared outcomes.
+              Open-source work. Accountable outcomes.
             </a>
             <h1>
-              Good agreements.
+              Good work.
               <br />
-              Zero leaps{' '}
+              Clear terms.{' '}
               <span className="hero-last-line">
-                of faith<span className="period-block">.</span>
+                Proof included<span className="period-block">.</span>
               </span>
             </h1>
             <p>
-              Fund a GitHub issue and review the exact contribution.
-              <br className="hero-break" /> Pay accepted work and publish the receipt in one
-              transaction.
+              Back GitHub milestones together. Select contributors and review an exact revision.
+              <br className="hero-break" /> Settle the outcome with evidence anyone can inspect.
             </p>
             <div className="hero-actions">
               <button className="home-button blue" onClick={() => onOpen('live')}>
@@ -283,26 +282,59 @@ export default function HomePage({ config, onOpen }: Props) {
               passport checks them against public Onyx records—even the transfer and publication in
               the same transaction. No wallet required.
             </p>
-            <a className="home-button blue" href="#/passport/2">
+            <a className="home-button blue" href="#/work/tasks/1">
               Verify a real settlement <ExternalLink size={15} />
             </a>
           </div>
           <div className="home-passport-record">
-            <span>ONYX MILESTONE 02 · PUBLIC EVIDENCE</span>
+            <span>CONTRIBUTION WORKSPACE · PUBLIC EVIDENCE</span>
             <strong>Accepted code. Accountable payment.</strong>
             <ol>
               <li>
-                <Code2 size={17} /> Exact commit and reviewer approval
+                <Code2 size={17} /> Exact revision and reviewer quorum
               </li>
               <li>
-                <Coins size={17} /> 0.01 testnet GNOT · block 1,616,475
+                <Coins size={17} /> Shared backing and exact payout accounting
               </li>
               <li>
-                <FileText size={17} /> Independent Threads receipt #3
+                <FileText size={17} /> Independent Threads receipt and portable passport
               </li>
             </ol>
             <p>Inspect the live checks before trusting the evidence.</p>
           </div>
+        </section>
+        <section className="home-work-capabilities" aria-label="A complete contribution workflow">
+          {[
+            [
+              'Back a project',
+              'Organize multiple milestones and let backers fund a specific scope together.',
+            ],
+            [
+              'Choose the contributor',
+              'Collect signed applications and select someone who accepted the published terms.',
+            ],
+            [
+              'Review the exact code',
+              'Use a named reviewer quorum. New revisions clear earlier approvals.',
+            ],
+            [
+              'Resolve disagreements',
+              'Agree on an arbitration council in advance, with exact allocations and backer refunds.',
+            ],
+            [
+              'Build a work record',
+              'Contributor profiles connect recorded payments, owner feedback and inspectable receipts.',
+            ],
+            [
+              'Keep the next step clear',
+              'A live action inbox and read-only agent tools help people and software follow the same workflow.',
+            ],
+          ].map(([title, copy]) => (
+            <article key={title}>
+              <h3>{title}</h3>
+              <p>{copy}</p>
+            </article>
+          ))}
         </section>
         <section id="how-it-works" className="home-idea">
           <div className="section-label">

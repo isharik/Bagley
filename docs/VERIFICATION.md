@@ -1,5 +1,18 @@
 # Verification record
 
+## Complete contribution workflow · 5 December 2026
+
+- Strict TypeScript, **68 frontend/domain tests** and **six Node agent tests** pass. One opt-in historical integration test is skipped in the offline default; live verification was separately exercised in Chrome.
+- **44 signed Onyx checks** pass: two backers, signed applicant consent and assignment, change request and resubmission, stale/duplicate/foreign decision rejection, 2-of-2 review settlement, 2-of-2 arbitration with a 33.33% contributor share, exact backer refunds, cancellation and replay rejection. [Public evidence](evidence/work-onyx-1-demo.json).
+- The completed public test run deposited **212,348 ugnot**, paid **133,330**, refunded **79,018** and ended at **zero outstanding liability**. Later open inspection examples deliberately hold their backed testnet amounts; the dashboard displays current totals rather than this historical snapshot.
+- The full isolated signed-node scenario also checks native session funding: 6,000 + 4,000 ugnot succeeds at a 10,000 cap, the next ugnot fails, and delegated profile mutation fails. Master cancellation/refund recovers funds. Block-time expiry and an intentionally under-gassed settlement broadcast are checked. Failed settlement preserves escrow, approval and absence of a receipt. [Local evidence](evidence/work-dev-demo.json).
+- Work realm and rules source match Onyx byte for byte. [Deployment/source hashes](evidence/work-deployment.json). No old deployment is overwritten.
+- Chrome opened the production build on localhost and read the real new Onyx records. The settled milestone's five historical checks passed; downloading and importing the resulting JSON passed again. [Actual browser export](evidence/work-passport-1.json). The record is still valid after its owner rating and after additional milestones are created.
+- The final isolated replay passed all **65 work checks** plus the original agreement and milestone scenarios. All **16 Gno unit tests** pass with explicit package paths (avoiding recursive workspace/dependency discovery on Windows).
+- The new workspace and settled passport were tested at an effective narrow viewport of **286 CSS pixels** with no horizontal document overflow and no captured browser warnings/errors. Chrome search, project/record navigation and profile history were checked; route changes clear filters and stale actions. Five Chrome screenshots are included in images/work-*.jpg.
+- Adena displayed its locked-wallet prompt during the new browser connection check. It was closed without entering credentials. A fresh new-workspace Adena signing replay remains dependent on locally unlocking the wallet; the CLI signatures below are not represented as browser signatures.
+- Dedicated test accounts sign the new protocol replay through gnokey. The prior Adena browser replay below remains separate evidence; this report does not label CLI signatures as Adena signatures. Public examples and all roles are maintainer-controlled verification, not independent adoption.
+
 ## Settlement Passport · 5 December 2026
 
 - The release adds passport export/import and read-only record verification without changing deployed contracts or the signing workflow.
@@ -22,7 +35,7 @@ Observed on 4 December 2026 using Node 24.16.0, Gno v1.8.1, and the configured O
 - The same signed success/revocation/replay scenario passes on **Onyx v3**, agreement 1, execution block **1615366**. Permission and publication are queried after execution.
 - The five original agreement source files match the deployed source byte for byte. See [agreement source verification](evidence/source-verification.json) and the separate [milestone source and deployment record](evidence/milestone-onyx-submission.json).
 
-Reproduce with `gno test -p 1 -v ./contracts/...`, `npm run test:chain`, and `npm run verify:deployment`. The isolated scenario needs `gno`, `gnokey`, `gnodev`, and `GNOROOT`; it needs no funded external account. Deployment and public testnet replay instructions are in `DEPLOYMENT.md`.
+Reproduce with `gno test -p 1 -v ./contracts/p/terms ./contracts/p/workrules ./contracts/r/coordinator ./contracts/r/escrow ./contracts/r/publications ./contracts/r/roles`, `npm run test:chain`, and `npm run verify:deployment`. The isolated scenario needs `gno`, `gnokey`, `gnodev`, and `GNOROOT`; it needs no funded external account. Deployment and public testnet replay instructions are in `DEPLOYMENT.md`.
 
 ## Browser and interface
 

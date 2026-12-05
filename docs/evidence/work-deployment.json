@@ -1,0 +1,27 @@
+{
+  "chainId": "onyx-1",
+  "at": "2026-12-05T08:44:54.612Z",
+  "modules": [
+    {
+      "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/workrules/v1",
+      "files": [
+        {
+          "name": "rules.gno",
+          "sha256": "ae929c6abac0c662b972cb92db33ba2aaad22bfc23220792e2bc43b1c1340e2c"
+        }
+      ]
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1",
+      "hash": "+hgLXQ5fYE8hFn/uIiY9U3vbvkOZzbv6MP8QvlHkgiM=",
+      "height": "1638887",
+      "gasUsed": "30656812",
+      "files": [
+        {
+          "name": "work.gno",
+          "sha256": "7d585631cee7fcdf3f1b66d732f4814b016aed81e4ec164e190aa67b27e72d64"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "chainId": "onyx-1",
+  "controlled": true,
+  "events": [
+    {
+      "fn": "Dispute",
+      "hash": "m69txNU1c+nh0OYrko4c+58ynBJ47mXbuW8PVH2SrbU=",
+      "height": "1639065",
+      "gasUsed": "5937633"
+    },
+    {
+      "fn": "Resolve",
+      "hash": "ujx66uO6moglbQIOJcupu8ncg181aQMGlqyjKLHdv3M=",
+      "height": "1639066",
+      "gasUsed": "4981222"
+    }
+  ],
+  "tasks": [
+    {
+      "ID": 4,
+      "Project": 1,
+      "Issue": 6570,
+      "Title": "Open funding · protocol verification",
+      "Deliverable": "Controlled testnet workflow example using public GitHub metadata. These are protocol verification records, not a commissioned GitHub task or independent adoption.",
+      "Digest": "18bcc377697d06d49c2f844d3f89c72e7be694bf7766cfcc755b4009a9f38071",
+      "Target": "100000",
+      "Funded": "60000",
+      "WorkBy": 1799051943751,
+      "ReviewBy": 1799483943751,
+      "ResolveBy": 1799915943751,
+      "Worker": "",
+      "Applications": [
+        {
+          "Who": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+          "Pitch": "Controlled verification: I consent to the published fixed policy and criteria."
+        }
+      ],
+      "Backers": [
+        {
+          "Who": "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+          "Amount": "60000",
+          "Claimed": false
+        }
+      ],
+      "Votes": [],
+      "Decisions": [],
+      "Rating": 0,
+      "RatingNote": "",
+      "State": "open",
+      "PR": 0,
+      "Revision": 0,
+      "Commit": "",
+      "Evidence": "",
+      "Dispute": "",
+      "Resolution": "",
+      "BasisPoints": 0,
+      "Paid": "0",
+      "Refunded": "0",
+      "Receipt": 0,
+      "ReceiptHeight": 0,
+      "OwnerCancel": false,
+      "WorkerCancel": false
+    },
+    {
+      "ID": 5,
+      "Project": 1,
+      "Issue": 6570,
+      "Title": "Review pending · exact-commit verification",
+      "Deliverable": "Controlled testnet workflow example using public GitHub metadata. These are protocol verification records, not a commissioned GitHub task or independent adoption.",
+      "Digest": "0161b71000bab437567e4c169382a05bdaf03025d1d3e8c7982cc0db0b25ce7e",
+      "Target": "100000",
+      "Funded": "100000",
+      "WorkBy": 1799051943751,
+      "ReviewBy": 1799483943751,
+      "ResolveBy": 1799915943751,
+      "Worker": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+      "Applications": [
+        {
+          "Who": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+          "Pitch": "Controlled verification: I consent to the published fixed policy and criteria."
+        }
+      ],
+      "Backers": [
+        {
+          "Who": "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+          "Amount": "60000",
+          "Claimed": false
+        },
+        {
+          "Who": "g1c7l8clq5uf0v0g006r2a9lv4ep7anaf62jk2xa",
+          "Amount": "40000",
+          "Claimed": false
+        }
+      ],
+      "Votes": [
+        {
+          "Who": "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp",
+          "Accept": true,
+          "Note": "First of two required reviewer decisions."
+        }
+      ],
+      "Decisions": [],
+      "Rating": 0,
+      "RatingNote": "",
+      "State": "submitted",
+      "PR": 6569,
+      "Revision": 1,
+      "Commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+      "Evidence": "ee5ecf78f527b7c96333c8ef1c250b1c86018660f6d157e35a9b39d794540701",
+      "Dispute": "",
+      "Resolution": "",
+      "BasisPoints": 0,
+      "Paid": "0",
+      "Refunded": "0",
+      "Receipt": 0,
+      "ReceiptHeight": 0,
+      "OwnerCancel": false,
+      "WorkerCancel": false
+    },
+    {
+      "ID": 6,
+      "Project": 1,
+      "Issue": 6570,
+      "Title": "Arbitration pending · split-allocation verification",
+      "Deliverable": "Controlled testnet workflow example using public GitHub metadata. These are protocol verification records, not a commissioned GitHub task or independent adoption.",
+      "Digest": "ff8fa680fa243b5ee3a6aa54edbbf17b0e9cb506a27c6f67d611fc28d15159ca",
+      "Target": "100000",
+      "Funded": "100000",
+      "WorkBy": 1799051943751,
+      "ReviewBy": 1799483943751,
+      "ResolveBy": 1799915943751,
+      "Worker": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+      "Applications": [
+        {
+          "Who": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+          "Pitch": "Controlled verification: I consent to the published fixed policy and criteria."
+        }
+      ],
+      "Backers": [
+        {
+          "Who": "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+          "Amount": "60000",
+          "Claimed": false
+        },
+        {
+          "Who": "g1c7l8clq5uf0v0g006r2a9lv4ep7anaf62jk2xa",
+          "Amount": "40000",
+          "Claimed": false
+        }
+      ],
+      "Votes": [],
+      "Decisions": [
+        {
+          "Who": "g13r540nse9tv3peg9wr24h48q3atlwswe20yhay",
+          "BasisPoints": 5000,
+          "Note": "Controlled 50% proposed allocation; another matching vote is required."
+        }
+      ],
+      "Rating": 0,
+      "RatingNote": "",
+      "State": "disputed",
+      "PR": 6569,
+      "Revision": 1,
+      "Commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+      "Evidence": "5d315a9bf890bfff73333bed7db18cda5caa418b5c8296702a2ce7d8de0afc65",
+      "Dispute": "Controlled partial-delivery dispute; waiting for matching council votes.",
+      "Resolution": "",
+      "BasisPoints": 0,
+      "Paid": "0",
+      "Refunded": "0",
+      "Receipt": 0,
+      "ReceiptHeight": 0,
+      "OwnerCancel": false,
+      "WorkerCancel": false
+    }
+  ],
+  "accounting": {
+    "Deposited": "472348",
+    "Paid": "133330",
+    "Refunded": "79018",
+    "Liability": "260000"
+  }
+}

@@ -1,5 +1,27 @@
 # Architecture
 
+## Complete work upgrade · 5 December 2026
+
+The primary workspace is now `#/work`, backed by a new immutable work v1 realm and pure workrules v1 package. [Workflow specification](WORKSPACE.md). The previous deployments below remain compatible.
+
+```mermaid
+flowchart TD
+  P[Fixed project policy] --> M[Independent milestone terms]
+  M --> F[Shared backers + signed applicants]
+  F --> A[Owner assignment after full funding]
+  A --> S[Exact commit + revision digest]
+  S --> Q[Reviewer quorum]
+  S --> D[Dispute: separate arbiter quorum]
+  Q --> X[Atomic payout + external Threads post]
+  D --> X
+  X --> R[Backer remainder claims]
+  X --> V[Immutable portable evidence]
+```
+
+The realm owns authorization, integer money, deadline transitions, bounded councils/applicants/backers, per-session funding budgets and profile counters. The browser recomputes domain-separated project, terms and evidence digests. Pure allocation rules prevent rounding loss: each backer's allocated share is floored separately and the rest belongs to that backer. Deposited = paid + refunded + outstanding liability.
+
+WorkPage handles routing, public reads and transaction coordination; WorkForms isolates form presentation; model validates chain records; proof validates immutable passport imports and transaction evidence; WorkReceipt presents separate trust checks; Contributors derives scoped standings from on-chain profiles. The public CLI/MCP module produces unsigned fixed-destination plans only. Browser signing reuses the existing Adena boundary and rechecks account/network at signing time.
+
 ## Portable contribution evidence
 
 The frontend adds a read-only Settlement Passport flow at `#/passport` and `#/passport/:id`. It uses the existing milestones v1 and external Threads deployments; contract permissions and signing flows are unchanged. A completed milestone exports its project and milestone JSON with a deterministic SHA-256 fingerprint. Imported data is bounded and validated locally, then compared with live chain records. Historical block events must place the exact payout, external Post and settlement in the same successful transaction result.

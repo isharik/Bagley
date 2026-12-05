@@ -1,5 +1,15 @@
 # Deployment and repeatable demo
 
+## Complete work release
+
+Work v1 is deployed at gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1 with its pure workrules v1 package. [Source/deployment record](evidence/work-deployment.json). The static frontend requires no environment variables or API keys: Vercel preset **Vite**, root **./**, build **npm run build**, output **dist**. Node 24.16+ in the Node 24 line is recommended. New GitHub main pushes rebuild the connected Vercel project. Confirm its deployment status independently after a push.
+
+Run **npm run check**, **npm run build**, **npm run verify:deployment** and the isolated **npm run test:chain** before release. Set GNOROOT to pinned Gno v1.8.1 and place gno, gnokey and gnodev on PATH for contract checks. The local driver creates seven funded direct test roles plus a separately created native session key; it cleans up its encrypted temporary keybase.
+
+For a new public testnet deployment use **node scripts/deploy-work.mjs** with the dedicated environment below. It only accepts the pinned Onyx chain/RPC, deploys rules before work, persists transaction metadata and compares source bytes. Never replace existing immutable paths: a source change requires a new version and matching frontend digest domains.
+
+The work replay additionally requires BAGLEY_REVIEWER2, BAGLEY_ARBITER, BAGLEY_ARBITER2, BAGLEY_BACKER2 and each corresponding _ADDRESS variable. Work-demo maps SPONSOR to project owner, OWNER to reviewer one, and CURATOR to contributor. Public testnet replay spends faucet GNOT for gas/storage. The recorded showcase driver is deliberately restricted to the maintainer-controlled baseline; it is not a general data seeding command.
+
 ## Dedicated keys
 
 Use dedicated local/testnet keys only. Never reuse a mainnet key, commit a keybase, or paste a seed phrase into the application. The demo driver accepts only `dev` and `onyx-1`.

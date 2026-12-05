@@ -5,6 +5,34 @@
   overflow: hidden;
   font-family: 'DM Sans Variable', sans-serif;
 }
+.home-work-capabilities {
+  max-width: 1180px;
+  position: relative;
+  margin: 2rem auto 3rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  padding: 0 1rem;
+}
+.home-work-capabilities article {
+  padding: 1.2rem 1rem;
+  border-top: 1px solid #dfe5ed;
+}
+.home-work-capabilities h3 {
+  font-size: 0.95rem;
+  letter-spacing: -0.025em;
+}
+.home-work-capabilities p {
+  font-size: 0.82rem;
+  line-height: 1.8;
+  color: #526478;
+}
+@media (max-width: 760px) {
+  .home-work-capabilities {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
 .home-passport {
   position: relative;
   display: grid;

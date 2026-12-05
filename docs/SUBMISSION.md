@@ -2,13 +2,19 @@
 
 ## Short description
 
-**Bagley — Verifiable contribution settlements.**
+**Bagley — Back the work. Carry the proof.**
 
-Fund GitHub work, approve an exact commit, and settle payment with an external receipt. Export a Settlement Passport and verify the transfer, publication and approval against public Onyx records.
+Pool funding for GitHub work, select contributors and review exact commits with configurable councils. Resolve disputes into exact payouts and backer refunds. Carry the outcome in a verifiable Settlement Passport.
 
 The [full submission description](DORAHACKS.md) leads with the complete contribution-to-evidence workflow, not escrow alone. It includes architecture, the real settlement, supporting features and explicit verification boundaries.
 
-## Links
+## Current release
+
+[Contribution workspace](https://bagley-ebon.vercel.app/#/work) · [Project policy](https://bagley-ebon.vercel.app/#/work/projects/1) · [Two-reviewer settlement](https://bagley-ebon.vercel.app/#/work/tasks/1) · [Arbitration settlement](https://bagley-ebon.vercel.app/#/work/tasks/2) · [Onyx work realm](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1)
+
+The earlier links below remain compatible. Controlled testnet records are protocol verification, not independent adoption.
+
+## Earlier links
 
 - [Settlement Passport](https://bagley-ebon.vercel.app/#/passport/2) and [judge preview](https://bagley-ebon.vercel.app/#/milestones/2). Anyone can inspect the checks and settled milestone without an account.
 - [Onyx milestone](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:2) and [external Threads receipt](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3).

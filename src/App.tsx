@@ -4,6 +4,7 @@ import type { NetworkConfig } from './domain';
 const Workspace = lazy(() => import('./Workspace'));
 const MilestoneWorkspace = lazy(() => import('./milestones/MilestoneWorkspace'));
 const PassportPage = lazy(() => import('./milestones/PassportPage'));
+const WorkPage = lazy(() => import('./work/WorkPage'));
 const fallback: NetworkConfig = {
   chainId: 'onyx-1',
   rpc: 'https://rpc.onyx.testnets.gno.land:443',
@@ -11,8 +12,14 @@ const fallback: NetworkConfig = {
   realm: '',
   deployed: false,
 };
-type Route = 'home' | 'live' | 'rehearsal' | 'milestones' | 'passport';
+type Route = 'home' | 'live' | 'rehearsal' | 'milestones' | 'passport' | 'work';
 function route(): Route {
+  if (
+    /^#\/work(?:\/(?:projects|tasks)\/[1-9]\d{0,14}|\/people\/g1[a-z0-9]{38}|\/verify)?$/.test(
+      location.hash,
+    )
+  )
+    return 'work';
   if (/^#\/passport(?:\/[1-9]\d{0,14})?$/.test(location.hash)) return 'passport';
   if (/^#\/milestones(?:\/[1-9]\d{0,14})?$/.test(location.hash)) return 'milestones';
   return ['#/agreements', '#/workspace'].includes(location.hash)
@@ -54,7 +61,7 @@ export default function App() {
     return () => window.removeEventListener('hashchange', navigate);
   }, []);
   function open(next: 'live' | 'rehearsal') {
-    location.hash = next === 'live' ? '/milestones' : '/rehearsal';
+    location.hash = next === 'live' ? '/work' : '/rehearsal';
   }
   if (page === 'home') return <HomePage config={config} onOpen={open} />;
   if (!loaded)
@@ -71,7 +78,9 @@ export default function App() {
         </div>
       }
     >
-      {page === 'passport' ? (
+      {page === 'work' ? (
+        <WorkPage />
+      ) : page === 'passport' ? (
         <PassportPage />
       ) : page === 'milestones' ? (
         <MilestoneWorkspace config={config} />
