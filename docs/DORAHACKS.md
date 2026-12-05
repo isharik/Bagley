@@ -1,6 +1,6 @@
 # Bagley
 
-![Bagley — Commit together](https://cdn.dorahacks.io/static/files/1a240cedabc88881b5e0bb343a7b15a3.png)
+<p align="center"><img src="https://cdn.dorahacks.io/static/files/1a240cedabc88881b5e0bb343a7b15a3.png" alt="Bagley — Commit together" width="440" /></p>
 
 **Back the work. Review the exact revision. Carry the proof.**
 
@@ -21,8 +21,6 @@ Its highlight is the **Settlement Passport**: a portable record connecting the f
 
 These are real signed **testnet verification records** with maintainer-controlled roles. Public GitHub metadata exercises the integration; the examples do not claim independent adoption or a commissioned contribution to that repository.
 
-![Bagley in Chrome: live project policy, shared funding and milestone states](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-overview-chrome.jpg)
-
 ## How it works
 
 1. **Agree on the policy.** Register a repository space with fixed reviewer and separate arbiter councils, their quorums and an optional delegated-funding budget.
@@ -32,28 +30,137 @@ These are real signed **testnet verification records** with maintainer-controlle
 5. **Settle with evidence.** One Onyx transaction pays the contributor and publishes the original receipt in the independently deployed Threads realm. A failed publication aborts the application effects. Backers claim any remainder separately.
 6. **Carry the outcome.** Export a Settlement Passport. Anyone can import it, compare public records and inspect the exact transaction. Later ratings, refund claims and new project milestones leave the historical evidence intact.
 
-![Exact-commit review: one of two approvals, signed selection and the fixed policy](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-review-chrome.jpg)
+## Development timeline
 
-## The difference is in the complete evidence trail
+**Started 28 November 2026.** Bagley developed from a focused contributor workflow into a shared-funding workspace with portable settlement evidence over the following week. All times are **Asia/Kolkata · IST (UTC+05:30)**.
 
-Funding does not end at a release button. A Bagley settlement remains inspectable after leaving the dashboard. Five checks connect **funded terms → revision and quorum → completed allocation → atomic payout/publication → original external receipt**. A forged file fails validation; missing services are marked unavailable. Current GitHub status is reported separately from the historical decision.
+- **28 November 2026 · Project started.** Development began, as recorded by the maintainer.
+- **4 December 2026 · 14:48 IST · Contributor workflow release.** GitHub-linked milestones, contribution review, escrow settlement and the external Threads receipt.
+- **5 December 2026 · 13:03 IST · Settlement Passport release.** Downloadable evidence and wallet-free public-record verification.
+- **5 December 2026 · 14:22 IST · Complete workflow upgrade.** Shared backing, signed applications, configurable review and separate arbitration councils, exact refund allocation, profiles and agent access.
+- **5 December 2026 · 15:08 IST · Browser verification recorded.** Adena owner-flow settlement and passport re-import evidence, alongside wallet recovery fixes.
 
-![The new Settlement Passport checks the actual Onyx outcome](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-passport-chrome.jpg)
+**Release discipline:** deployment commits followed the relevant implementation tests and verification checks. The timeline uses recorded release commits; it does not imply that each feature was first written at its commit time. Screenshot captions below identify the recorded interface separately.
 
-### Supporting capabilities that belong to the same workflow
+---
 
-- **Shared backing and milestone planning:** up to 20 milestones per project, 16 backers and 16 signed applicants per milestone.
-- **Configurable councils:** up to five reviewers and five separate arbiters, with explicit quorum thresholds and matching allocation votes.
-- **Exact dispute recovery:** contributor shares from 0–100%, integer rounding retained by backers, single-use refunds, cancellation and deadline recovery.
-- **Contribution-backed profiles:** wallet-owned metadata, on-chain earnings and paid-work counts, owner feedback, scoped contributor standings and linked recent work.
-- **An action inbox:** role-aware next steps from loaded work, refreshed every minute while visible.
-- **Agent access without custody:** a free CLI and MCP server read public records and prepare unsigned plans. They never open keys, sign or broadcast.
-- **Native session limits:** delegated credentials can only fund within a fixed project/session budget. Contributor selection, review, arbitration, settlement and other privileged actions require the master account.
-- **Reciprocal Agreements:** the original funding, Bagley role grant and publication flow remains available alongside its explicitly local rehearsal.
+## Product tour · from the original workflow to portable proof
 
-![Arbitration: two matching 33.33% decisions and a verified settlement](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-arbitration-chrome.jpg)
+The original contributor workflow remains available. The current workspace extends that foundation with shared backing, signed applications, fixed councils and a Settlement Passport that carries the complete decision and payment evidence.
 
-![Wallet-owned contributor profile: earnings, owner feedback and linked work history](https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-profile-chrome.jpg)
+All dates below use **Asia/Kolkata · IST (UTC+05:30)**. Screenshot dates identify the recorded screen, not an inferred feature start date. The original contribution release is recorded on **4 December 2026**; the upgraded council workspace and passport are recorded on **5 December 2026**.
+
+### 01 · The original contribution flow
+
+A sponsor scopes a GitHub-linked milestone, a contributor submits a PR revision, and a reviewer decides before settlement. The earlier single-contributor workflow and its records are preserved; the captures below show its simpler funding and review screens before the shared-funding council workspace and upgraded passport.
+
+[Inspect the earlier settled contribution](https://bagley-ebon.vercel.app/#/milestones/2) · [Open its original passport](https://bagley-ebon.vercel.app/#/passport/2)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-funded.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-funded.jpg" alt="Original contributor workspace: a funded milestone awaiting its contributor" width="440" /></a>
+</p>
+
+_Original contributor workspace: a funded milestone awaiting its contributor. Select the image to inspect it at full size._
+
+---
+
+### 02 · Shared backing and contributor selection
+
+The upgraded workspace brings repository projects, independently funded milestones and signed applications together. Multiple backers fund the exact target; the owner selects a contributor who has accepted the fixed terms.
+
+[Explore the current workspace](https://bagley-ebon.vercel.app/#/work) · [Inspect open funding](https://bagley-ebon.vercel.app/#/work/tasks/4)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-overview-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-overview-chrome.jpg" alt="Current workspace: shared funding, project policy and visible milestone states" width="440" /></a>
+</p>
+
+_Current workspace: shared funding, project policy and visible milestone states. Select the image to inspect it at full size._
+
+---
+
+### 03 · Review the exact revision
+
+Review votes bind the submitted revision and commit. Requesting changes and resubmitting clears earlier votes; settlement requires the configured approval quorum.
+
+[Inspect the one-of-two review example](https://bagley-ebon.vercel.app/#/work/tasks/5)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-review-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-review-chrome.jpg" alt="Council review: signed selection, the pinned commit and one of two required approvals" width="440" /></a>
+</p>
+
+_Council review: signed selection, the pinned commit and one of two required approvals. Select the image to inspect it at full size._
+
+---
+
+### 04 · Settlement Passport · the complete evidence trail
+
+Five checks connect funded terms, revision and decision quorum, completed allocation, atomic payout/publication, and the original independent Threads receipt. Download JSON, share it and re-import it without a wallet. Current GitHub observations remain separate from the historical settlement.
+
+[Inspect the fresh Adena settlement #7](https://bagley-ebon.vercel.app/#/work/tasks/7) · [Import a passport](https://bagley-ebon.vercel.app/#/work/verify)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-passport-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-passport-chrome.jpg" alt="Upgraded passport: public-record checks across the policy, decision, payment and external receipt" width="440" /></a>
+</p>
+
+_Upgraded passport: public-record checks across the policy, decision, payment and external receipt. Select the image to inspect it at full size._
+
+---
+
+### 05 · Disputes with an exact recovery path
+
+A separate arbiter council must agree on the same contributor allocation. The completed example pays 33.33% to the contributor; the unallocated shares remain claimable by the original backers, including integer rounding.
+
+[Inspect arbitration and refunds](https://bagley-ebon.vercel.app/#/work/tasks/2)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-arbitration-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-arbitration-chrome.jpg" alt="Arbitration: matching council decisions, contributor allocation and verified settlement" width="440" /></a>
+</p>
+
+_Arbitration: matching council decisions, contributor allocation and verified settlement. Select the image to inspect it at full size._
+
+---
+
+### 06 · A contribution history built from paid outcomes
+
+Profiles connect wallet-owned metadata with chain-derived earnings, paid contributions and linked work. Owner feedback is shown as opinion; a profile does not attest ownership of a GitHub identity.
+
+[Inspect the contributor profile](https://bagley-ebon.vercel.app/#/work/people/g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-profile-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-profile-chrome.jpg" alt="Contributor profile: paid-work history, earnings and owner feedback" width="440" /></a>
+</p>
+
+_Contributor profile: paid-work history, earnings and owner feedback. Select the image to inspect it at full size._
+
+---
+
+### 07 · Reciprocal Agreements and local rehearsal
+
+The original Agreements flow combines a funding transfer, a Bagley project role grant and publication. All required effects commit together or execution aborts. These earlier screenshots show the explicitly local rehearsal: it sends no blockchain transactions and moves no real funds.
+
+[Try the local rehearsal](https://bagley-ebon.vercel.app/#/rehearsal) · [Inspect the signed Onyx evidence](https://github.com/isharik/Bagley/blob/main/docs/evidence/onyx-1-demo.json)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-ready.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-ready.jpg" alt="Earlier local rehearsal: all three approvals and the reserved deposit are ready" width="240" /></a>
+</p>
+
+_Earlier local rehearsal: all three approvals and the reserved deposit are ready. Select the image to inspect it at full size._
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-rollback.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-rollback.jpg" alt="Earlier local rehearsal: a rejected final effect leaves the agreement unexecuted" width="240" /></a>
+</p>
+
+_Earlier local rehearsal: a rejected final effect leaves the agreement unexecuted. Select the image to inspect it at full size._
+
+---
+
+---
+
+## Developer access
+
+The same workflow has a free CLI and MCP interface for public reads and unsigned plans. Native Gno session credentials are restricted to funding within a fixed project/session budget; privileged actions require the master account. Session enforcement was tested locally on the pinned Gno toolchain.
+
+---
 
 ## Architecture
 
@@ -80,6 +187,8 @@ Public GitHub issue + exact PR revision
 ```
 
 Gno enforces caller roles, fixed terms, escrow conservation, vote quorums, session budgets and deadline transitions. React and TypeScript provide the interface; public GitHub metadata anchors the code revision; the independent Threads deployment supplies the external publication. There is no paid backend, database or API key.
+
+---
 
 ## Verification and honest boundaries
 
