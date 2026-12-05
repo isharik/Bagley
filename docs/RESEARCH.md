@@ -24,6 +24,19 @@ The hackathon explicitly accepts a useful realm, tool, or complete demo and weig
 
 The reusable terms package and documented realm interfaces offer an adoption path. The agreement permission effect updates Bagley's own Gno project-role registry. The newer milestone workflow uses GitHub public metadata to anchor the work and Gno Threads to keep an external, inspectable settlement record. The [milestone evidence](MILESTONES.md) records the live tests and the role of each integration.
 
+## Related Gnome Tavern submissions
+
+Reviewed the public summaries of all 209 entries listed on 5 December 2026 and the detailed TaskVault, Manyhands and TallyPact submissions. These are comparisons of public descriptions, not independent audits of competing implementations or a guarantee of global novelty. Private builds and later submissions remain outside the review.
+
+| Submission                                      | Shared use case                                                                         | Bagley's chosen distinction                                                                                                                                                                               |
+| ----------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [TaskVault](https://dorahacks.io/build/52417)   | Funded open-source milestones, PR review, revisions, payouts and contributor reputation | A portable Settlement Passport rechecks exact-revision acceptance, the native transfer and independent external publication; payout, Post and settlement events must appear in one successful transaction |
+| [Manyhands](https://dorahacks.io/build/53159)   | Funders, grantees and assigned reviewers coordinating milestone escrow                  | GitHub issue/PR evidence at a specific commit, with a downloadable settlement record and wallet-free verification                                                                                         |
+| [TallyPact](https://dorahacks.io/build/53218)   | Milestone escrow, deliverable hashes and atomic payouts                                 | A complete contribution-to-receipt trail plus transaction-level checks of an independently deployed Threads publication                                                                                   |
+| [PulseBounty](https://dorahacks.io/build/53200) | Bounty escrow, community co-funding and builder reputation, according to its listing    | Portable, recheckable evidence of a particular paid contribution rather than a reputation score alone                                                                                                     |
+
+Bagley does not claim feature parity with competitors' arbitration, quorum, co-funding or reputation systems. Its product emphasis is **verifiable contribution settlements**: the connection between what was funded, what the reviewer accepted, who was paid and what was published. These checks are embedded in the settled milestone's receipt workflow, with a separate read-only page so recipients can inspect a shared passport. [Specification and limitations](SETTLEMENT-PASSPORT.md).
+
 ## Inferences and validation still needed
 
 The sequencing problem is a product hypothesis inferred from reciprocal workflows. No customer interviews, organic adoption, external integrator, or retention outcome is claimed. A pilot should establish whether people prefer this explicit consent flow to a shared multisig or ordinary escrow. The differentiator is the combined application-authority model and its experience, not a claim of inventing atomic commitments.

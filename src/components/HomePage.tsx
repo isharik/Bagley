@@ -69,6 +69,9 @@ export default function HomePage({ config, onOpen }: Props) {
           <a href="#the-protocol" onClick={() => setShowMenu(false)}>
             The protocol
           </a>
+          <a href="#/passport/2" onClick={() => setShowMenu(false)}>
+            Settlement Passport
+          </a>
           <a href={source} target="_blank" rel="noreferrer">
             Source code
             <ExternalLink size={12} />
@@ -267,6 +270,40 @@ export default function HomePage({ config, onOpen }: Props) {
             <span>Every rule, readable on-chain.</span>
           </div>
         </div>
+        <section className="home-passport" aria-labelledby="passport-highlight">
+          <div>
+            <span className="section-label">NEW · SETTLEMENT PASSPORT</span>
+            <h2 id="passport-highlight">
+              The work ships.
+              <br />
+              The evidence travels.
+            </h2>
+            <p>
+              Take the approved commit, payment and independent receipt with you. A portable
+              passport checks them against public Onyx records—even the transfer and publication in
+              the same transaction. No wallet required.
+            </p>
+            <a className="home-button blue" href="#/passport/2">
+              Verify a real settlement <ExternalLink size={15} />
+            </a>
+          </div>
+          <div className="home-passport-record">
+            <span>ONYX MILESTONE 02 · PUBLIC EVIDENCE</span>
+            <strong>Accepted code. Accountable payment.</strong>
+            <ol>
+              <li>
+                <Code2 size={17} /> Exact commit and reviewer approval
+              </li>
+              <li>
+                <Coins size={17} /> 0.01 testnet GNOT · block 1,616,475
+              </li>
+              <li>
+                <FileText size={17} /> Independent Threads receipt #3
+              </li>
+            </ol>
+            <p>Inspect the live checks before trusting the evidence.</p>
+          </div>
+        </section>
         <section id="how-it-works" className="home-idea">
           <div className="section-label">
             <span className="label-line" />

@@ -8,6 +8,10 @@ For a potential vulnerability, use GitHub's private vulnerability reporting for 
 
 ## Security boundaries
 
+- Settlement Passport imports are limited to 64 KiB, accept only the supported schema and fixed deployment identities, and recompute both milestone digests and the file fingerprint. Files cannot supply executable calls or network destinations.
+- A file fingerprint is not authentication. Live verification compares the complete settled record and requires matching payout, external publication and settlement events in the same successful historical transaction. The original Threads post is checked separately; matching replies are insufficient.
+- Verification is read-only and does not connect Adena. Network failures remain unavailable, and GitHub's current state is separated from historical approval. The configured public RPC remains trusted; the verifier is not a consensus light client.
+
 - Every state-mutating entry point verifies the live `cur realm` frame.
 - User authorization derives from `cur.Previous()`, never a caller-supplied address or transaction-origin identity.
 - Native payment acceptance requires a direct `MsgCall` EOA and exactly one `ugnot` envelope with the exact amount. `unsafe.OriginSend()` appears only behind that guard.

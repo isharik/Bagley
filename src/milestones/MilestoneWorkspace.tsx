@@ -442,6 +442,13 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
                       {m.ReceiptHeight.toLocaleString()}.
                     </p>
                     {!local && (
+                      <p>
+                        <a className="mile-button outline" href={`#/passport/${m.ID}`}>
+                          Inspect Settlement Passport <ClipboardCheck size={16} />
+                        </a>
+                      </p>
+                    )}
+                    {!local && (
                       <a
                         href={realmLink(THREADS_REALM) + ':thread/' + m.Receipt}
                         target="_blank"

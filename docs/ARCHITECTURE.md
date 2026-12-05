@@ -1,5 +1,11 @@
 # Architecture
 
+## Portable contribution evidence
+
+The frontend adds a read-only Settlement Passport flow at `#/passport` and `#/passport/:id`. It uses the existing milestones v1 and external Threads deployments; contract permissions and signing flows are unchanged. A completed milestone exports its project and milestone JSON with a deterministic SHA-256 fingerprint. Imported data is bounded and validated locally, then compared with live chain records. Historical block events must place the exact payout, external Post and settlement in the same successful transaction result.
+
+`src/milestones/passport.ts` contains validation and verification. `PassportPage.tsx` presents separate check results and export/import controls. Routes are lazy-loaded, so the verification code is not part of the homepage's initial bundle. The public RPC remains a trust dependency. [Full specification](SETTLEMENT-PASSPORT.md).
+
 Bagley has two independent workflows on Onyx. Contributor milestones combine GitHub evidence, reviewer approval, native escrow, and Gno Threads publication. Reciprocal agreements coordinate funding, project roles, and collaboration records across Bagley's own realms.
 
 ## Contributor milestones

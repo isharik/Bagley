@@ -1,0 +1,131 @@
+{
+  "milestone": {
+    "ID": 2,
+    "Project": 1,
+    "Issue": 6570,
+    "Title": "Bagley Adena browser verification",
+    "Deliverable": "Bagley Onyx testnet browser verification using public records as sample evidence. No assignment or repository affiliation is implied.",
+    "Sponsor": "g1f0tpjvczh2r8u4kc9690ne6txjcp35rsgdrw58",
+    "Contributor": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+    "Amount": "10000",
+    "AcceptBy": 1796452200000,
+    "SubmitBy": 1796538600000,
+    "ReviewBy": 1796625000000,
+    "SettleBy": 1796711400000,
+    "Digest": "16131b7571f3d7e0e24195023e7b040dca3e36bb61f0e80a845ee980ae93ca54",
+    "Funded": true,
+    "Accepted": true,
+    "PR": 6569,
+    "Commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+    "Evidence": "950510f4a76c96fc6ba1c84d1d40f2c5217d58b072611ceebd60fd0df745a71b",
+    "Revision": 2,
+    "Review": "accepted",
+    "ReviewNote": "Accepted this exact revision for the Bagley testnet walkthrough.",
+    "SponsorCancel": false,
+    "ContributorCancel": false,
+    "Cancelled": false,
+    "Refunded": false,
+    "Receipt": 3,
+    "ReceiptHeight": 1616475
+  },
+  "project": {
+    "RepositoryID": "334215717",
+    "Repository": "gnolang/gno",
+    "Reviewer": "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp"
+  },
+  "block": {
+    "height": "1616475",
+    "results": {
+      "deliver_tx": [
+        {
+          "ResponseBase": {
+            "Error": null,
+            "Data": "Cgo=",
+            "Events": [
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g14p5u546759vd8sfwkh67gak8jm9tlqefpfvget",
+                "to": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+                "coins": "10000ugnot"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "Post",
+                "attrs": [
+                  {
+                    "key": "id",
+                    "value": "3"
+                  },
+                  {
+                    "key": "page",
+                    "value": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1/2"
+                  },
+                  {
+                    "key": "author",
+                    "value": "g14p5u546759vd8sfwkh67gak8jm9tlqefpfvget"
+                  }
+                ],
+                "pkg_path": "gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "MilestoneSettled",
+                "attrs": [
+                  {
+                    "key": "id",
+                    "value": "2"
+                  },
+                  {
+                    "key": "digest",
+                    "value": "16131b7571f3d7e0e24195023e7b040dca3e36bb61f0e80a845ee980ae93ca54"
+                  },
+                  {
+                    "key": "evidence",
+                    "value": "950510f4a76c96fc6ba1c84d1d40f2c5217d58b072611ceebd60fd0df745a71b"
+                  },
+                  {
+                    "key": "receipt",
+                    "value": "3"
+                  }
+                ],
+                "pkg_path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "4443",
+                "fee_delta": "444300ugnot",
+                "pkg_path": "gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0"
+              }
+            ],
+            "Log": "msg:0,success:true,log:,events:[]",
+            "Info": ""
+          },
+          "GasWanted": "13999099",
+          "GasUsed": "12727144"
+        }
+      ],
+      "end_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        },
+        "ValidatorUpdates": null,
+        "ConsensusParams": null,
+        "Events": null
+      },
+      "begin_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        }
+      }
+    }
+  },
+  "receipt": "# Thread #3\n\n> Bagley settled milestone 2\\. Evidence: https://github\\.com/gnolang/gno/pull/6569 at 2cbf227b7081b7806118b052eccaa9ffa6575db6\n\n\n*by `g14p5u54…vget` · on [gno\\.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1/2](/r/moul/x/social/threads/v0:page/gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1/2) · 0 earned*\n\n## Replies\n*Nobody has replied yet.*\n\n[💬 Reply](/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0$help&func=Reply&body=&threadID=3) · [📌 Boost](/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0$help&func=Boost&threadID=3)\n"
+}

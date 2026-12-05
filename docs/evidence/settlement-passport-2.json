@@ -1,0 +1,41 @@
+{
+  "schema": "bagley/settlement-passport/v1",
+  "chainId": "onyx-1",
+  "realm": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1",
+  "threadsRealm": "gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0",
+  "project": {
+    "RepositoryID": "334215717",
+    "Repository": "gnolang/gno",
+    "Reviewer": "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp"
+  },
+  "milestone": {
+    "ID": 2,
+    "Project": 1,
+    "Issue": 6570,
+    "Title": "Bagley Adena browser verification",
+    "Deliverable": "Bagley Onyx testnet browser verification using public records as sample evidence. No assignment or repository affiliation is implied.",
+    "Sponsor": "g1f0tpjvczh2r8u4kc9690ne6txjcp35rsgdrw58",
+    "Contributor": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+    "Amount": "10000",
+    "AcceptBy": 1796452200000,
+    "SubmitBy": 1796538600000,
+    "ReviewBy": 1796625000000,
+    "SettleBy": 1796711400000,
+    "Digest": "16131b7571f3d7e0e24195023e7b040dca3e36bb61f0e80a845ee980ae93ca54",
+    "Funded": true,
+    "Accepted": true,
+    "PR": 6569,
+    "Commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+    "Evidence": "950510f4a76c96fc6ba1c84d1d40f2c5217d58b072611ceebd60fd0df745a71b",
+    "Revision": 2,
+    "Review": "accepted",
+    "ReviewNote": "Accepted this exact revision for the Bagley testnet walkthrough.",
+    "SponsorCancel": false,
+    "ContributorCancel": false,
+    "Cancelled": false,
+    "Refunded": false,
+    "Receipt": 3,
+    "ReceiptHeight": 1616475
+  },
+  "fingerprint": "4cabff7045bf85e9b10cc2daf57dd2b177ab689dfdbcb4ea8a8fe63ebe1a1902"
+}

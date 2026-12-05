@@ -1,10 +1,14 @@
 # Contributor milestones
 
+## After settlement: portable evidence
+
+Select **Inspect Settlement Passport** on a settled milestone to check its accepted commit, payment and external receipt without signing. Download the JSON bundle or share the live verification link. Import a received bundle through `#/passport` to recheck it against public Onyx records. Checks include all three settlement events in the same successful transaction, and report unavailable historical data explicitly. [Usage, file format and trust boundaries](SETTLEMENT-PASSPORT.md).
+
 Bagley links a public GitHub issue to a funded contribution. A contributor accepts the funded terms and attaches a pull request at its exact head commit. The nominated reviewer requests changes or accepts the signed revision. Settlement sends the reserved GNOT and publishes a receipt to the independently deployed [Gno Threads realm](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0) within one transaction.
 
 ## Use the workspace
 
-1. Open the [public workspace](https://isharik.github.io/Bagley/#/milestones) and connect Adena on Onyx (`onyx-1`) to sign. The **Agreements** tab opens the reciprocal agreement workspace. Visitors can read milestone details without a wallet.
+1. Open the [public workspace](https://bagley-ebon.vercel.app/#/milestones) and connect Adena on Onyx (`onyx-1`) to sign. The **Agreements** tab opens the reciprocal agreement workspace. Visitors can read milestone details without a wallet.
 2. Open **New milestone** and pick a recently updated open issue from the list. To look in another public repository, enter its GitHub URL or `owner/repo` and click **Browse open issues**. You can also paste a direct issue URL. Importing reads GitHub metadata. Creating and funding the milestone are separate Onyx wallet actions.
 3. Choose a project space for the issue's repository. The reviewer registers a space using their wallet. Each space names its own reviewer and links the stable GitHub repository ID. Check the reviewer address with the people you are working with.
 4. The sponsor creates the milestone with a contributor address, deliverable, exact amount and four ordered deadlines, then reserves the deposit. The reviewer can also act as the sponsor. The contributor uses a separate account.

@@ -1,5 +1,17 @@
 # Verification record
 
+## Settlement Passport · 5 December 2026
+
+- The release adds passport export/import and read-only record verification without changing deployed contracts or the signing workflow.
+- TypeScript strict checking and the frontend suite pass: **55 tests**, including passport tampering, substituted commits and recipients, wrong deployments, oversized files, missing events, wrong event origins, duplicate attributes, failed transactions, cross-transaction event assembly, reply substitution, the actual browser-exported file and unavailable network/historical data.
+- An opt-in integration test read milestone #2, its live project, Onyx block **1,616,475**, and the independently deployed Threads receipt **#3**. All five required chain checks passed: terms, accepted revision, completed record, atomic transfer/publication events and original external receipt.
+- The historical transaction contains a **10,000 ugnot** transfer to the recorded contributor, the external Threads `Post` and Bagley's `MilestoneSettled` event in the same successful result. The public data used for deterministic regression tests is included in `src/milestones/__fixtures__/settlement-2.json`.
+- Current GitHub status is reported separately and does not replace or invalidate historical approval. No new wallet transaction, deposit or signature is needed for a passport.
+- The production build was served on localhost and checked in the browser. Downloading the real passport and importing that file returned all five verified chain checks. Importing an altered amount was rejected before live verification. Empty-verifier navigation and recovery to the live example were checked after fixing a routing issue. The narrow viewport measured 286 CSS pixels with no document overflow; the checked passport page emitted no browser warnings or errors.
+- [Full passport screenshot](images/settlement-passport.jpg), [transaction checks](images/settlement-atomic-checks.jpg), [tamper rejection](images/settlement-tamper-rejected.jpg), and the [actual browser-exported passport](evidence/settlement-passport-2.json) are included for review. The production build, formatting checks and production dependency audit passed; the audit reported no known production vulnerabilities at the time of this check.
+
+Reproduce using the commands in the [passport specification](SETTLEMENT-PASSPORT.md). Public RPC records are trusted observations, not validator-signature proofs. Earlier contract and wallet verification below describes the pre-existing deployed workflow.
+
 Observed on 4 December 2026 using Node 24.16.0, Gno v1.8.1, and the configured Onyx testnet. These results describe this release, not an independent security audit.
 
 ## Contracts and real transactions

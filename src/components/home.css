@@ -5,6 +5,81 @@
   overflow: hidden;
   font-family: 'DM Sans Variable', sans-serif;
 }
+.home-passport {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  max-width: 1180px;
+  margin: 4rem auto 1rem;
+  padding: 3rem;
+  border: 1px solid #dfe5ed;
+  border-radius: 16px;
+  background: #f3f5fc;
+}
+.home-passport h2 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  letter-spacing: -0.055em;
+  line-height: 1.12;
+  margin: 1rem 0;
+}
+.home-passport p {
+  color: #526478;
+  font-size: 0.9rem;
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
+}
+.home-passport-record {
+  padding: 1.75rem;
+  border: 1px solid #dfe5ed;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px #1b2a4a05;
+}
+.home-passport-record > span {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.09em;
+  color: #526478;
+}
+.home-passport-record > strong {
+  display: block;
+  font-size: 1.15rem;
+  letter-spacing: -0.03em;
+  margin-top: 0.8rem;
+}
+.home-passport-record ol {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+  display: grid;
+  gap: 1rem;
+}
+.home-passport-record li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+  font-size: 0.8rem;
+}
+.home-passport-record li svg {
+  color: #244bd8;
+  flex: 0 0 auto;
+}
+.home-passport-record p {
+  font-size: 0.75rem;
+  border-top: 1px solid #edf0f5;
+  padding-top: 1rem;
+  margin-bottom: 0;
+}
+@media (max-width: 800px) {
+  .home-passport {
+    margin: 2rem 1rem;
+    padding: 1.5rem;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
 .home-page h1,
 .home-page h2,
 .home-page h3 {

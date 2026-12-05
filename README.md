@@ -1,6 +1,6 @@
 # Bagley
 
-**Independent promises. One shared outcome.**
+**Exact-commit payments. Independently verifiable receipts.**
 
 Bagley helps open-source teams fund a public GitHub issue and review the work at an exact pull request commit. One transaction on Gno Onyx pays the contributor and publishes an independently inspectable Gno Threads receipt.
 
@@ -8,9 +8,36 @@ The Agreements workspace also coordinates three independently authorized changes
 
 Bagley is an independent testnet project.
 
+## Settlement Passport · The evidence travels with the work
+
+A completed milestone becomes a portable JSON passport connecting its funded terms, approved GitHub revision, contributor payment and independent Threads receipt. Open the [live passport for milestone #2](https://bagley-ebon.vercel.app/#/passport/2), inspect the checks, download it, and import the file again to recheck public records. No wallet, account, API key or subscription is required.
+
+The verifier checks the **exact ugnot transfer, external publication and milestone settlement event in the same successful Onyx transaction**. It also compares the passport with the live milestone and the original Threads post. A modified file fails validation; missing network or historical data is marked unavailable. GitHub's current PR status is a separate observation, so later changes cannot silently replace the approved commit.
+
+The SHA-256 fingerprint detects file changes; it is not a signature. Chain checks rely on the pinned public RPC rather than validator-signature verification. Read the [verification specification and trust boundaries](docs/SETTLEMENT-PASSPORT.md).
+
+![Settlement Passport showing the real Onyx settlement and its verification results](docs/images/settlement-passport.jpg)
+
+[Download the actual browser-exported example](docs/evidence/settlement-passport-2.json), then import it in the live verifier. [Transaction checks](docs/images/settlement-atomic-checks.jpg) · [Tampered-file rejection](docs/images/settlement-tamper-rejected.jpg).
+
+## Core use case and supporting capabilities
+
+**Core workflow:** import a GitHub issue → reserve funding → contributor submits a PR → reviewer approves the exact revision → pay and publish atomically.
+
+| Capability                  | Practical benefit                                                                            | Status                                     |
+| --------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------ |
+| Settlement Passport         | Share an inspectable record of paid work outside the original dashboard                      | Live Onyx reads + local JSON export/import |
+| Independent record checks   | Recheck funded terms, accepted revision, exact transfer and external receipt without signing | Live, read only                            |
+| Exact-revision approval     | Identify the particular code revision the reviewer accepted                                  | Deployed milestones v1                     |
+| Atomic external publication | A failed Threads publication aborts settlement effects                                       | Deployed; rollback tested on a local node  |
+| Reciprocal agreements       | Coordinate funding, a Bagley role grant and publication across separately authorized realms  | Deployed coordinator v3                    |
+| Agreements rehearsal        | Explore consent, revocation and failure recovery without a wallet                            | Explicitly local simulation                |
+
+The distinction is the connection between work, money and independently inspectable publication—not a claim that escrow or portable JSON is new. See [the comparison with related submissions](docs/RESEARCH.md#related-gnome-tavern-submissions).
+
 ## Try it
 
-- **Judge preview:** [Open the settled contributor milestone](https://isharik.github.io/Bagley/#/milestones/2)
+- **Judge preview:** [Verify Settlement Passport #2](https://bagley-ebon.vercel.app/#/passport/2) or [open the settled contributor milestone](https://bagley-ebon.vercel.app/#/milestones/2)
 - **Contributor milestones:** [Workflow and integrations](docs/MILESTONES.md) and [Adena replay evidence](docs/evidence/milestone-adena-2.json)
 - **Live Onyx records:** [Milestone #2](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:2), [Threads receipt #3](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3), and [agreements coordinator](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3)
 - **For developers and judges:** [Architecture](docs/ARCHITECTURE.md), [verification record](docs/VERIFICATION.md), [deployment guide](docs/DEPLOYMENT.md), and [submission links](docs/SUBMISSION.md)
@@ -107,11 +134,13 @@ src/hooks/useWorkspace.ts     Reads, wallet actions, and rehearsal control
 src/client.ts                 RPC decoding, manifest verification, wallet boundary
 src/domain.ts                 Exact amount parsing and lifecycle rules
 src/milestones/               GitHub evidence, contributor workspace, and digest checks
+src/milestones/passport.ts    Versioned passport validation and public-record verification
+src/milestones/PassportPage.tsx Read-only passport inspection, JSON import and export
 scripts/                      Deployment, demo, and source verification
 docs/                         Architecture, threat model, integration, submission
 ```
 
-The frontend release is `0.1.0`. The agreements coordinator is `v3`, and the contributor milestones realm is `v1`. Their deposits and consent records are separate. Agreement approvals bind the coordinator path and milestone evidence binds the terms and submission revision.
+The frontend release is `0.2.0`. The agreements coordinator is `v3`, and the contributor milestones realm is `v1`. Their deposits and consent records are separate. Agreement approvals bind the coordinator path and milestone evidence binds the terms and submission revision.
 
 ## Security and limits
 

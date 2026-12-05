@@ -3,6 +3,7 @@ import HomePage from './components/HomePage';
 import type { NetworkConfig } from './domain';
 const Workspace = lazy(() => import('./Workspace'));
 const MilestoneWorkspace = lazy(() => import('./milestones/MilestoneWorkspace'));
+const PassportPage = lazy(() => import('./milestones/PassportPage'));
 const fallback: NetworkConfig = {
   chainId: 'onyx-1',
   rpc: 'https://rpc.onyx.testnets.gno.land:443',
@@ -10,8 +11,9 @@ const fallback: NetworkConfig = {
   realm: '',
   deployed: false,
 };
-type Route = 'home' | 'live' | 'rehearsal' | 'milestones';
+type Route = 'home' | 'live' | 'rehearsal' | 'milestones' | 'passport';
 function route(): Route {
+  if (/^#\/passport(?:\/[1-9]\d{0,14})?$/.test(location.hash)) return 'passport';
   if (/^#\/milestones(?:\/[1-9]\d{0,14})?$/.test(location.hash)) return 'milestones';
   return ['#/agreements', '#/workspace'].includes(location.hash)
     ? 'live'
@@ -69,7 +71,9 @@ export default function App() {
         </div>
       }
     >
-      {page === 'milestones' ? (
+      {page === 'passport' ? (
+        <PassportPage />
+      ) : page === 'milestones' ? (
         <MilestoneWorkspace config={config} />
       ) : (
         <Workspace

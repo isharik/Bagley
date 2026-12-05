@@ -2,11 +2,15 @@
 
 ## Short description
 
-Bagley lets open-source teams fund a public GitHub issue, accept a contribution at an exact commit, and settle payment and a public Gno Threads receipt in one Onyx transaction. It combines contributor acceptance, signed milestone review, exact native-coin escrow, and an inspectable payout record.
+**Bagley — Verifiable contribution settlements.**
+
+Fund GitHub work, approve an exact commit, and settle payment with an external receipt. Export a Settlement Passport and verify the transfer, publication and approval against public Onyx records.
+
+The [full submission description](DORAHACKS.md) leads with the complete contribution-to-evidence workflow, not escrow alone. It includes architecture, the real settlement, supporting features and explicit verification boundaries.
 
 ## Links
 
-- [Judge preview](https://isharik.github.io/Bagley/#/milestones/2). Anyone can inspect the settled milestone without an account.
+- [Settlement Passport](https://bagley-ebon.vercel.app/#/passport/2) and [judge preview](https://bagley-ebon.vercel.app/#/milestones/2). Anyone can inspect the checks and settled milestone without an account.
 - [Onyx milestone](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1:2) and [external Threads receipt](https://onyx.testnets.gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0:thread/3).
 - [Public GitHub repository](https://github.com/isharik/Bagley).
 - [Adena replay transaction evidence](evidence/milestone-adena-2.json).
@@ -14,7 +18,7 @@ Bagley lets open-source teams fund a public GitHub issue, accept a contribution 
 
 ## What is original
 
-Bagley pairs exact-commit acceptance and native funding with an atomic write to an independently deployed Gno application. The on-chain reviewer controls acceptance and the transaction commits payment and the receipt together. The browser checks the displayed terms and evidence against their digests.
+Bagley pairs exact-commit acceptance and native funding with an atomic write to an independently deployed Gno application. The on-chain reviewer controls acceptance and the transaction commits payment and the receipt together. A portable Settlement Passport rechecks this outcome: terms, approval, exact transfer, matching external publication and settlement must agree, with the three events in one successful transaction. Current GitHub observations remain separate. Missing evidence stays unavailable, and RPC trust is explicit.
 
 Atomic execution, multisig approval, roles, and conditional trading intents are existing techniques. Bagley does not claim those primitives are new or that an exhaustive global novelty search has been completed. Public research and the comparison are documented in `RESEARCH.md`.
 
