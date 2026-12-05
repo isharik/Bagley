@@ -79,7 +79,13 @@ A sponsor scopes a GitHub-linked milestone, a contributor submits a PR revision,
   <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-funded.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-funded.jpg" alt="Original contributor workspace: a funded milestone awaiting its contributor" width="440" /></a>
 </p>
 
-_Original contributor workspace: a funded milestone awaiting its contributor. Select the image to inspect it at full size._
+_Original contributor workspace: a funded milestone awaiting its contributor. Select the image to inspect it at full size. Recorded 4 December 2026 · IST (UTC+05:30). Contributor release checkpoint: 14:48 IST._
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-review.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-review.jpg" alt="Original contributor workspace: one reviewer accepts the submitted revision" width="360" /></a>
+</p>
+
+_Original contributor workspace: the accepted PR revision is ready to settle. Recorded 4 December 2026 · IST (UTC+05:30). Contributor release checkpoint: 14:48 IST._
 
 ---
 
@@ -93,7 +99,7 @@ The upgraded workspace brings repository projects, independently funded mileston
   <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-overview-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-overview-chrome.jpg" alt="Current workspace: shared funding, project policy and visible milestone states" width="440" /></a>
 </p>
 
-_Current workspace: shared funding, project policy and visible milestone states. Select the image to inspect it at full size._
+_Current workspace: shared funding, project policy and visible milestone states. Select the image to inspect it at full size. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
 
 ---
 
@@ -107,7 +113,7 @@ Review votes bind the submitted revision and commit. Requesting changes and resu
   <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-review-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-review-chrome.jpg" alt="Council review: signed selection, the pinned commit and one of two required approvals" width="440" /></a>
 </p>
 
-_Council review: signed selection, the pinned commit and one of two required approvals. Select the image to inspect it at full size._
+_Council review: signed selection, the pinned commit and one of two required approvals. Select the image to inspect it at full size. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
 
 ---
 
@@ -121,7 +127,7 @@ Five checks connect funded terms, revision and decision quorum, completed alloca
   <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-passport-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-passport-chrome.jpg" alt="Upgraded passport: public-record checks across the policy, decision, payment and external receipt" width="440" /></a>
 </p>
 
-_Upgraded passport: public-record checks across the policy, decision, payment and external receipt. Select the image to inspect it at full size._
+_Upgraded passport: public-record checks across the policy, decision, payment and external receipt. Select the image to inspect it at full size. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
 
 ---
 
@@ -135,7 +141,7 @@ A separate arbiter council must agree on the same contributor allocation. The co
   <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-arbitration-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-arbitration-chrome.jpg" alt="Arbitration: matching council decisions, contributor allocation and verified settlement" width="440" /></a>
 </p>
 
-_Arbitration: matching council decisions, contributor allocation and verified settlement. Select the image to inspect it at full size._
+_Arbitration: matching council decisions, contributor allocation and verified settlement. Select the image to inspect it at full size. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
 
 ---
 
@@ -149,7 +155,7 @@ Profiles connect wallet-owned metadata with chain-derived earnings, paid contrib
   <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-profile-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-profile-chrome.jpg" alt="Contributor profile: paid-work history, earnings and owner feedback" width="440" /></a>
 </p>
 
-_Contributor profile: paid-work history, earnings and owner feedback. Select the image to inspect it at full size._
+_Contributor profile: paid-work history, earnings and owner feedback. Select the image to inspect it at full size. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
 
 ---
 
@@ -163,13 +169,13 @@ The original Agreements flow combines a funding transfer, a Bagley project role 
   <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-ready.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-ready.jpg" alt="Earlier local rehearsal: all three approvals and the reserved deposit are ready" width="240" /></a>
 </p>
 
-_Earlier local rehearsal: all three approvals and the reserved deposit are ready. Select the image to inspect it at full size._
+_Earlier local rehearsal: all three approvals and the reserved deposit are ready. Select the image to inspect it at full size. Recorded 4 December 2026 · IST (UTC+05:30)._
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-rollback.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-rollback.jpg" alt="Earlier local rehearsal: a rejected final effect leaves the agreement unexecuted" width="240" /></a>
 </p>
 
-_Earlier local rehearsal: a rejected final effect leaves the agreement unexecuted. Select the image to inspect it at full size._
+_Earlier local rehearsal: a rejected final effect leaves the agreement unexecuted. Select the image to inspect it at full size. Recorded 4 December 2026 · IST (UTC+05:30)._
 
 ---
 
