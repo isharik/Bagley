@@ -21,18 +21,18 @@ The highlight is the **Settlement Passport**: a portable, wallet-free check of t
 
 ## Capabilities embedded in the workflow
 
-| Capability | What actually works |
-| --- | --- |
-| Project spaces and milestone funding | Any wallet can register a repository space; up to 16 backers pool a milestone's exact target |
-| Contributor selection | Up to 16 signed applicants; assignment requires full funding and prior acceptance |
-| Revision-bound council review | Configurable 1–5 reviewer council and quorum; changes, resubmission and duplicate-vote rejection |
-| Separate arbitration | Configurable 1–5 arbiter council; matching allocation votes, 0–100% contributor share, exact backer refunds |
-| Durable contribution evidence | Passport compares policy, revision, decision, native transfer and independent publication |
-| Contributor profiles and standings | Wallet-owned name/bio; chain-derived earnings, paid-work count, feedback and recent history; standings scoped to loaded work |
-| Action inbox | Role-aware next steps from loaded milestones; public state refreshes every minute while visible |
-| Agent access | Zero-dependency CLI and MCP server for public reads and unsigned transaction plans; never signs or opens keys |
-| Bounded delegated funding | Native Gno session credentials may only fund within a fixed project/session budget; all privileged actions require the master account |
-| Reciprocal Agreements | Existing cross-realm funding, Bagley role grant and publication workflow; local rehearsal remains available |
+| Capability                           | What actually works                                                                                                                   |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Project spaces and milestone funding | Any wallet can register a repository space; up to 16 backers pool a milestone's exact target                                          |
+| Contributor selection                | Up to 16 signed applicants; assignment requires full funding and prior acceptance                                                     |
+| Revision-bound council review        | Configurable 1–5 reviewer council and quorum; changes, resubmission and duplicate-vote rejection                                      |
+| Separate arbitration                 | Configurable 1–5 arbiter council; matching allocation votes, 0–100% contributor share, exact backer refunds                           |
+| Durable contribution evidence        | Passport compares policy, revision, decision, native transfer and independent publication                                             |
+| Contributor profiles and standings   | Wallet-owned name/bio; chain-derived earnings, paid-work count, feedback and recent history; standings scoped to loaded work          |
+| Action inbox                         | Role-aware next steps from loaded milestones; public state refreshes every minute while visible                                       |
+| Agent access                         | Zero-dependency CLI and MCP server for public reads and unsigned transaction plans; never signs or opens keys                         |
+| Bounded delegated funding            | Native Gno session credentials may only fund within a fixed project/session budget; all privileged actions require the master account |
+| Reciprocal Agreements                | Existing cross-realm funding, Bagley role grant and publication workflow; local rehearsal remains available                           |
 
 These are working mechanisms, rather than separate decorative scores or disconnected dashboard widgets. [Workflow and limits](docs/WORKSPACE.md) · [Agent protocol](docs/AGENT.md) · [Related-build capability review](docs/RESEARCH.md#related-gnome-tavern-submissions).
 
@@ -40,6 +40,7 @@ These are working mechanisms, rather than separate decorative scores or disconne
 
 No wallet, account or API key is needed to inspect these records:
 
+- [Fresh Adena browser verification: settled milestone #7](https://bagley-ebon.vercel.app/#/work/tasks/7)
 - [Project policy and milestones](https://bagley-ebon.vercel.app/#/work/projects/1)
 - [Open shared funding and signed application](https://bagley-ebon.vercel.app/#/work/tasks/4)
 - [One of two required reviews](https://bagley-ebon.vercel.app/#/work/tasks/5)
@@ -77,7 +78,7 @@ flowchart LR
 
 The upgrade passed **44 signed Onyx checks**, including co-funding, signed selection, change requests, resubmission, two-reviewer approval, two-arbiter allocation, settlement replay rejection and exact refunds. The isolated local-node run additionally broadcasts a deliberately under-gassed settlement and proves rollback, exercises a real native session credential against its spending cap and privilege restrictions, and verifies deadline recovery. [Onyx evidence](docs/evidence/work-onyx-1-demo.json) · [Local evidence](docs/evidence/work-dev-demo.json) · [Source equality](docs/evidence/work-deployment.json).
 
-The browser suite covers mismatched terms, tampered files, decision quorums, refund rounding, changing post-settlement metadata, forged transaction events and missing services. The new passport was downloaded and re-imported successfully in Chrome. [Browser-exported example](docs/evidence/work-passport-1.json).
+The browser suite covers mismatched terms, tampered files, decision quorums, refund rounding, changing post-settlement metadata, forged transaction events and missing services. The new passport was downloaded and re-imported successfully in Chrome. A follow-up live run also signed project creation, issue-based milestone creation, backing, assignment, change request, final review and settlement through Adena; counterparties signed with dedicated test accounts. [Browser replay evidence](docs/evidence/work-adena-upgrade.json) · [Fresh passport #7](docs/evidence/work-passport-7.json). [Browser-exported example](docs/evidence/work-passport-1.json).
 
 Bagley is an independent **testnet** project, not an audited production escrow. Named councils are trusted human decision-makers; ratings are subjective owner feedback. Profiles do not prove ownership of a GitHub identity. The browser verifies public RPC observations rather than validator signatures; GitHub head checks happen in the client and are not an on-chain oracle. A SHA-256 file fingerprint detects modifications but is not a signature. No organic adoption or competitive ranking is claimed. [Threat model](docs/THREAT-MODEL.md).
 

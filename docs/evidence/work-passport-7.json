@@ -1,0 +1,73 @@
+{
+  "schema": "bagley/work-passport/v1",
+  "chainId": "onyx-1",
+  "realm": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1",
+  "threadsRealm": "gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0",
+  "project": {
+    "ID": 2,
+    "Owner": "g1f0tpjvczh2r8u4kc9690ne6txjcp35rsgdrw58",
+    "RepositoryID": "334215717",
+    "Repository": "gnolang/gno",
+    "Title": "Bagley · Adena browser verification",
+    "Digest": "46f3e7d4f3ad3d474ab0246ba51535a4fc9089c495d6c4bca173dcb8999945c6",
+    "Reviewers": [
+      "g1f0tpjvczh2r8u4kc9690ne6txjcp35rsgdrw58",
+      "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp"
+    ],
+    "Quorum": 2,
+    "Arbiters": [
+      "g13r540nse9tv3peg9wr24h48q3atlwswe20yhay"
+    ],
+    "ArbiterQuorum": 1,
+    "SessionCap": "0"
+  },
+  "settlement": {
+    "ID": 7,
+    "Project": 2,
+    "Issue": 6570,
+    "Title": "Adena verification · issue #6570",
+    "Deliverable": "Controlled Onyx workflow verification using issue #6570 and PR #6569: co-funding, signed selection, exact-commit council review, payout and external receipt. This is a protocol test, not a commissioned contribution to gnolang/gno.",
+    "Digest": "63d5a253ae9dcc3b4c67651797074b0e2519ef83d12a0ae80e57ed418ed10e81",
+    "Target": "10000",
+    "Funded": "10000",
+    "WorkBy": 1797066900000,
+    "ReviewBy": 1797326100000,
+    "ResolveBy": 1797671700000,
+    "Worker": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+    "State": "settled",
+    "PR": 6569,
+    "Revision": 2,
+    "Commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+    "Evidence": "8f7a962ef2de4080ed2f7bba9173970e52bdd36f4b8197c2086ca6073f3acf65",
+    "Dispute": "",
+    "Resolution": "",
+    "BasisPoints": 10000,
+    "Paid": "10000",
+    "Receipt": 6,
+    "ReceiptHeight": 1639780,
+    "Votes": [
+      {
+        "Who": "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp",
+        "Accept": true,
+        "Note": "Dedicated second reviewer accepts this exact testnet revision."
+      },
+      {
+        "Who": "g1f0tpjvczh2r8u4kc9690ne6txjcp35rsgdrw58",
+        "Accept": true,
+        "Note": "Browser reviewer accepts revision 2 at the displayed exact commit for this controlled test."
+      }
+    ],
+    "Decisions": [],
+    "Backers": [
+      {
+        "Who": "g1f0tpjvczh2r8u4kc9690ne6txjcp35rsgdrw58",
+        "Amount": "6000"
+      },
+      {
+        "Who": "g1c7l8clq5uf0v0g006r2a9lv4ep7anaf62jk2xa",
+        "Amount": "4000"
+      }
+    ]
+  },
+  "fingerprint": "5d7f657986e74c0b44577490b9e1561b9db3a808b2de6344a42bc03592a98467"
+}

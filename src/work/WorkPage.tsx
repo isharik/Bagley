@@ -1129,6 +1129,7 @@ export default function WorkPage() {
           imported={imported}
           issueUrl={issueUrl}
           chooseIssue={chooseIssue}
+          onReconnect={() => void run(async () => setActor(await connectWallet(network)))}
           onSubmit={submitForm}
           onIssueUrl={(url) => {
             setIssueUrl(url);

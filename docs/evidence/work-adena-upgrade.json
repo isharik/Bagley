@@ -1,0 +1,211 @@
+{
+  "events": [
+    {
+      "signer": "Adena in Chrome on the live Vercel deployment",
+      "fn": "CreateProject",
+      "hash": "08c64dae02c8050357bafa008a4c9e0027ae5e067e88674dc41638c49de3ec90",
+      "height": "1639474",
+      "gasUsed": "20639388"
+    },
+    {
+      "signer": "dedicated gnokey test account",
+      "fn": "Testnet gas/storage top-up",
+      "hash": "TF3EHiIfM1jrSUapS8Fk4PC0+T+Sj77agaHTrnGVSU8=",
+      "height": "1639484",
+      "gasUsed": "934542"
+    },
+    {
+      "signer": "Adena in Chrome on the live Vercel deployment",
+      "fn": "CreateMilestone",
+      "hash": "685bc8d24ca26bf576c1a9e81c3e0b66286c5d03ea4af1a49d667127729045a2",
+      "height": "1639610",
+      "gasUsed": "6629993"
+    },
+    {
+      "signer": "Adena in Chrome on the live Vercel deployment",
+      "fn": "Fund",
+      "hash": "88d7cce115e51cafb132f633fcbfa281bada098e331f14150585e7fbe90f381e",
+      "height": "1639629",
+      "gasUsed": "5918621"
+    },
+    {
+      "signer": "dedicated gnokey test account",
+      "fn": "Fund",
+      "hash": "iXrPzn/jahJqf7XHGLoY5MEzmU5gg57XiKxeAcpd+bI=",
+      "height": "1639636",
+      "gasUsed": "6188608"
+    },
+    {
+      "signer": "dedicated gnokey test account",
+      "fn": "Apply",
+      "hash": "A24u5ANHoCbt1LBFVJ8RpPkp1AIbcQYraqNo+CmN8Y4=",
+      "height": "1639638",
+      "gasUsed": "6089096"
+    },
+    {
+      "signer": "Adena in Chrome on the live Vercel deployment",
+      "fn": "Assign",
+      "hash": "2e0bc3c45799304819cdbcbccfb0f07bd11104f94aa1000cbfa9155d8b8064ae",
+      "height": "1639664",
+      "gasUsed": "5707004"
+    },
+    {
+      "signer": "dedicated gnokey test account",
+      "fn": "Submit",
+      "hash": "9dUieMJLhFpGOmqi45wlLQ0skt5cMdJW/jk67shahNI=",
+      "height": "1639678",
+      "gasUsed": "6390254"
+    },
+    {
+      "signer": "Adena in Chrome on the live Vercel deployment",
+      "fn": "ReviewChanges",
+      "hash": "a4b80228633bd1b869b0c1573528599e67c59655d1bc2405be10dff286034924",
+      "height": "1639693",
+      "gasUsed": "5857541"
+    },
+    {
+      "signer": "dedicated gnokey test account",
+      "fn": "Submit",
+      "hash": "rqI9k/lWDb73MkDN9g2xeQIjninhoFBt0HIVtV3FcQw=",
+      "height": "1639702",
+      "gasUsed": "6580339"
+    },
+    {
+      "signer": "dedicated gnokey test account",
+      "fn": "Review",
+      "hash": "JSLQCsMXUYeIEdB0Yf/+bya2nXydauTRUE94N28aEF8=",
+      "height": "1639705",
+      "gasUsed": "5636393"
+    },
+    {
+      "signer": "Adena in Chrome on the live Vercel deployment",
+      "fn": "ReviewAccept",
+      "hash": "38ed24a3f9d1157a30217e7af9bd8384bcfdfa4f90faf7faae86ed9851b04874",
+      "height": "1639729",
+      "gasUsed": "5753840"
+    },
+    {
+      "signer": "Adena in Chrome on the live Vercel deployment",
+      "fn": "Settle",
+      "hash": "d94ef94848ba8d969f96fd928f0a70bda70c03fb0f34736a068b070ab3872b2c",
+      "height": "1639780",
+      "gasUsed": "16711097"
+    }
+  ],
+  "chainId": "onyx-1",
+  "realm": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1",
+  "at": "2026-12-05T09:31:44.695Z",
+  "controlled": true,
+  "project": {
+    "ID": 2,
+    "Owner": "g1f0tpjvczh2r8u4kc9690ne6txjcp35rsgdrw58",
+    "RepositoryID": "334215717",
+    "Repository": "gnolang/gno",
+    "Title": "Bagley · Adena browser verification",
+    "Digest": "46f3e7d4f3ad3d474ab0246ba51535a4fc9089c495d6c4bca173dcb8999945c6",
+    "Reviewers": [
+      "g1f0tpjvczh2r8u4kc9690ne6txjcp35rsgdrw58",
+      "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp"
+    ],
+    "Quorum": 2,
+    "Arbiters": [
+      "g13r540nse9tv3peg9wr24h48q3atlwswe20yhay"
+    ],
+    "ArbiterQuorum": 1,
+    "SessionCap": "0",
+    "Tasks": [
+      7
+    ]
+  },
+  "tasks": [
+    {
+      "ID": 7,
+      "Project": 2,
+      "Issue": 6570,
+      "Title": "Adena verification · issue #6570",
+      "Deliverable": "Controlled Onyx workflow verification using issue #6570 and PR #6569: co-funding, signed selection, exact-commit council review, payout and external receipt. This is a protocol test, not a commissioned contribution to gnolang/gno.",
+      "Digest": "63d5a253ae9dcc3b4c67651797074b0e2519ef83d12a0ae80e57ed418ed10e81",
+      "Target": "10000",
+      "Funded": "10000",
+      "WorkBy": 1797066900000,
+      "ReviewBy": 1797326100000,
+      "ResolveBy": 1797671700000,
+      "Worker": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+      "Applications": [
+        {
+          "Who": "g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq",
+          "Pitch": "I accept these fixed testnet terms and will submit the public PR for protocol verification."
+        }
+      ],
+      "Backers": [
+        {
+          "Who": "g1f0tpjvczh2r8u4kc9690ne6txjcp35rsgdrw58",
+          "Amount": "6000",
+          "Claimed": false
+        },
+        {
+          "Who": "g1c7l8clq5uf0v0g006r2a9lv4ep7anaf62jk2xa",
+          "Amount": "4000",
+          "Claimed": false
+        }
+      ],
+      "Votes": [
+        {
+          "Who": "g1nxvp3cc6cly9d8xj6a0ukgn8lf86pa2sszzczp",
+          "Accept": true,
+          "Note": "Dedicated second reviewer accepts this exact testnet revision."
+        },
+        {
+          "Who": "g1f0tpjvczh2r8u4kc9690ne6txjcp35rsgdrw58",
+          "Accept": true,
+          "Note": "Browser reviewer accepts revision 2 at the displayed exact commit for this controlled test."
+        }
+      ],
+      "Decisions": [],
+      "Rating": 0,
+      "RatingNote": "",
+      "State": "settled",
+      "PR": 6569,
+      "Revision": 2,
+      "Commit": "2cbf227b7081b7806118b052eccaa9ffa6575db6",
+      "Evidence": "8f7a962ef2de4080ed2f7bba9173970e52bdd36f4b8197c2086ca6073f3acf65",
+      "Dispute": "",
+      "Resolution": "",
+      "BasisPoints": 10000,
+      "Paid": "10000",
+      "Refunded": "0",
+      "Receipt": 6,
+      "ReceiptHeight": 1639780,
+      "OwnerCancel": false,
+      "WorkerCancel": false
+    }
+  ],
+  "accounting": {
+    "Deposited": "482348",
+    "Paid": "143330",
+    "Refunded": "79018",
+    "Liability": "260000"
+  },
+  "scope": {
+    "browser": [
+      "CreateProject",
+      "CreateMilestone",
+      "Fund",
+      "Assign",
+      "ReviewChanges",
+      "ReviewAccept",
+      "Settle"
+    ],
+    "counterparties": "Dedicated gnokey test accounts signed the second backing, application, two submissions and second review.",
+    "checks": [
+      "Live GitHub issue picker imported #6570",
+      "Revision 1 requested changes",
+      "Revision 2 cleared earlier votes",
+      "One of two approvals did not expose settlement",
+      "Two approvals enabled settlement",
+      "Chrome exported and re-imported passport #7; five historical checks passed"
+    ],
+    "allRolesInAdena": false,
+    "independentAdoption": false
+  }
+}

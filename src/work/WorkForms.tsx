@@ -27,6 +27,7 @@ interface Props {
   confirmation?: { title: string; detail: string; fn: string; args: string[] };
   imported?: GitHubEvidence;
   issueUrl: string;
+  onReconnect: () => void;
   onClose: () => void;
   onConfirm: () => void;
   onSubmit: (event: FormEvent<HTMLFormElement>) => void;
@@ -44,6 +45,7 @@ export function WorkForms({
   confirmation,
   imported,
   issueUrl,
+  onReconnect,
   onClose,
   onConfirm,
   onSubmit,
@@ -67,10 +69,16 @@ export function WorkForms({
     new Date(Date.now() + days * 86400000 - new Date().getTimezoneOffset() * 60000)
       .toISOString()
       .slice(0, 16);
+  const reconnect = /wallet|adena|account|signing/i.test(error) && (
+    <button className="work-button subtle" type="button" disabled={busy} onClick={onReconnect}>
+      Reconnect Adena · keep this form
+    </button>
+  );
   return (
     <Modal title={labels[modal]} error={error} onClose={onClose}>
       {modal === 'confirm' ? (
-        <>
+        <div className="work-form">
+          {reconnect}
           <p>{confirmation?.detail}</p>
           <code className="work-hash">
             {confirmation?.fn} · {WORK_REALM}
@@ -78,9 +86,10 @@ export function WorkForms({
           <button className="work-button primary" disabled={busy} onClick={onConfirm}>
             {busy ? 'Waiting for wallet…' : 'Review in Adena'}
           </button>
-        </>
+        </div>
       ) : (
         <form className="work-form" onSubmit={onSubmit}>
+          {reconnect}
           {modal === 'project' && (
             <>
               <p>

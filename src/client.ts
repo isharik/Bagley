@@ -166,8 +166,12 @@ export async function connectWallet(config: NetworkConfig) {
 export async function transact(config: NetworkConfig, caller: string, calls: Call[]) {
   if (!window.adena) throw new Error('Adena is not connected.');
   const account = await window.adena.GetAccount();
+  if (account.status !== 'success' || !account.data?.address)
+    throw new Error(
+      'Adena could not read your wallet. Unlock Adena and reconnect before signing; your form has been kept.',
+    );
   const network = await window.adena.GetNetwork();
-  if (account.status !== 'success' || account.data?.address !== caller)
+  if (account.data.address !== caller)
     throw new Error('The wallet account changed. Reconnect before signing.');
   if (network.status !== 'success' || network.data?.chainId !== config.chainId)
     throw new Error(`Switch Adena to ${config.chainId}.`);

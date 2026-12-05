@@ -90,3 +90,24 @@ it('pairs local permission consent with whole-agreement approval', () => {
   expect(approvalCalls(config, a, 'curator')[0].path).toContain('/publications/');
   expect(approvalCalls(config, a, 'sponsor')).toHaveLength(1);
 });
+
+it('distinguishes a locked or unavailable wallet from a changed account and never requests a transaction', async () => {
+  const send = vi.fn(),
+    network = vi.fn();
+  vi.stubGlobal('window', {
+    adena: {
+      GetAccount: async () => ({ status: 'failure', type: 'WALLET_LOCKED' }),
+      GetNetwork: network,
+      DoContract: send,
+    },
+  });
+  await expect(
+    transact(
+      { chainId: 'onyx-1', realm: 'realm', rpc: 'rpc', web: '', deployed: true },
+      'expected-account',
+      [],
+    ),
+  ).rejects.toThrow('Unlock Adena and reconnect');
+  expect(send).not.toHaveBeenCalled();
+  expect(network).not.toHaveBeenCalled();
+});

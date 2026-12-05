@@ -13,6 +13,7 @@ Its highlight is the **Settlement Passport**: a portable record connecting the f
 ## Inspect the working product
 
 - [Open the contribution workspace](https://bagley-ebon.vercel.app/#/work)
+- [Fresh Adena browser verification and settled passport #7](https://bagley-ebon.vercel.app/#/work/tasks/7)
 - [Completed two-reviewer settlement and passport](https://bagley-ebon.vercel.app/#/work/tasks/1)
 - [Completed arbitration allocation and exact refunds](https://bagley-ebon.vercel.app/#/work/tasks/2)
 - [Open shared funding](https://bagley-ebon.vercel.app/#/work/tasks/4) · [Pending review](https://bagley-ebon.vercel.app/#/work/tasks/5) · [Pending arbitration](https://bagley-ebon.vercel.app/#/work/tasks/6)
@@ -82,9 +83,9 @@ Gno enforces caller roles, fixed terms, escrow conservation, vote quorums, sessi
 
 ## Verification and honest boundaries
 
-The upgrade passed **44 signed Onyx checks**, **65 isolated local-node work checks**, **68 application tests**, **six agent tests** and **16 Gno unit tests**. Signed scenarios cover co-funding, selection, revision changes, quorum enforcement, arbitration splits, exact refunds, replay protection and cancellation. Local checks additionally exercise a real native session cap, privileged-action rejection, deadline recovery and failed-settlement rollback. Eight source files across current and earlier modules match Onyx byte for byte.
+The upgrade passed **44 signed Onyx checks**, **65 isolated local-node work checks**, **70 application tests**, **six agent tests** and **16 Gno unit tests**. Signed scenarios cover co-funding, selection, revision changes, quorum enforcement, arbitration splits, exact refunds, replay protection and cancellation. Local checks additionally exercise a real native session cap, privileged-action rejection, deadline recovery and failed-settlement rollback. Eight source files across current and earlier modules match Onyx byte for byte.
 
-Chrome opened the production build on localhost, verified the new completed settlements, and successfully downloaded and re-imported a work passport. Screenshots above are captures of that working interface against public Onyx state.
+Chrome opened the production build on localhost, verified the new completed settlements, and successfully downloaded and re-imported a work passport. A follow-up live Vercel run signed project creation, milestone creation, backing, assignment, change request, final approval and settlement through Adena; dedicated test accounts supplied the other roles. Its milestone #7 paid 10,000 ugnot and created Threads receipt #6 at Onyx block 1,639,780. Its exported passport passed all five checks after re-import. Screenshots above are captures of that working interface against public Onyx state.
 
 Bagley is an independent testnet project, not an independently audited production escrow. Named councils are trusted decision-makers; ratings are owner opinions and profiles do not attest GitHub identity. Verification trusts the pinned public RPC rather than a consensus light client. GitHub checks are client-side observations, not an on-chain oracle. A file fingerprint detects changes but is not a signature. Native session enforcement was verified on the pinned local Gno toolchain. Testnet gas/storage use faucet GNOT; inspecting public records needs no wallet.
 
