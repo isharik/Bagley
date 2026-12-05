@@ -53,11 +53,14 @@ No wallet, account or API key is needed to inspect these records:
 
 **Started 28 November 2026.** Bagley developed from a focused contributor workflow into a shared-funding workspace with portable settlement evidence over the following week. All times are **Asia/Kolkata · IST (UTC+05:30)**.
 
-- **28 November 2026 · Project started.** Development began, as recorded by the maintainer.
+- **28 November 2026 · Project started.** Development began.
+- **30 November 2026 · Initial testing began.** Early implementation testing started; this start-of-testing date is supplied by the maintainer.
 - **4 December 2026 · 14:48 IST · Contributor workflow release.** GitHub-linked milestones, contribution review, escrow settlement and the external Threads receipt.
 - **5 December 2026 · 13:03 IST · Settlement Passport release.** Downloadable evidence and wallet-free public-record verification.
 - **5 December 2026 · 14:22 IST · Complete workflow upgrade.** Shared backing, signed applications, configurable review and separate arbitration councils, exact refund allocation, profiles and agent access.
 - **5 December 2026 · 15:08 IST · Browser verification recorded.** Adena owner-flow settlement and passport re-import evidence, alongside wallet recovery fixes.
+
+The start and initial-testing dates are maintainer-reported; the later release times are backed by repository history.
 
 **Release discipline:** deployment commits followed the relevant implementation tests and verification checks. The timeline uses recorded release commits; it does not imply that each feature was first written at its commit time. Screenshot captions below identify the recorded interface separately.
 
@@ -76,13 +79,13 @@ A sponsor scopes a GitHub-linked milestone, a contributor submits a PR revision,
 [Inspect the earlier settled contribution](https://bagley-ebon.vercel.app/#/milestones/2) · [Open its original passport](https://bagley-ebon.vercel.app/#/passport/2)
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-funded.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-funded.jpg" alt="Original contributor workspace: a funded milestone awaiting its contributor" width="440" /></a>
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-funded-clean.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/previews/contributor-original-funded.jpg" alt="Original contributor workspace: a funded milestone awaiting its contributor" width="520" /></a>
 </p>
 
-_Original contributor workspace: a funded milestone awaiting its contributor. Select the image to inspect it at full size. Recorded 4 December 2026 · IST (UTC+05:30). Contributor release checkpoint: 14:48 IST._
+_Original contributor workspace: a funded milestone awaiting its contributor. Compact detail preview; the full app capture is linked. Recorded 4 December 2026 · IST (UTC+05:30). Contributor release checkpoint: 14:48 IST._
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-review.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-review.jpg" alt="Original contributor workspace: one reviewer accepts the submitted revision" width="360" /></a>
+<a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/contributor-original-review-clean.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/previews/contributor-original-review.jpg" alt="Original contributor workspace: one reviewer accepts the submitted revision" width="520" /></a>
 </p>
 
 _Original contributor workspace: the accepted PR revision is ready to settle. Recorded 4 December 2026 · IST (UTC+05:30). Contributor release checkpoint: 14:48 IST._
@@ -96,10 +99,10 @@ The upgraded workspace brings repository projects, independently funded mileston
 [Explore the current workspace](https://bagley-ebon.vercel.app/#/work) · [Inspect open funding](https://bagley-ebon.vercel.app/#/work/tasks/4)
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-overview-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-overview-chrome.jpg" alt="Current workspace: shared funding, project policy and visible milestone states" width="440" /></a>
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-overview-chrome-clean.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/previews/work-overview-chrome.jpg" alt="Current workspace: shared funding, project policy and visible milestone states" width="520" /></a>
 </p>
 
-_Current workspace: shared funding, project policy and visible milestone states. Select the image to inspect it at full size. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
+_Current workspace: shared funding, project policy and visible milestone states. Compact detail preview; the full app capture is linked. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
 
 ---
 
@@ -110,10 +113,10 @@ Review votes bind the submitted revision and commit. Requesting changes and resu
 [Inspect the one-of-two review example](https://bagley-ebon.vercel.app/#/work/tasks/5)
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-review-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-review-chrome.jpg" alt="Council review: signed selection, the pinned commit and one of two required approvals" width="440" /></a>
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-review-chrome-clean.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/previews/work-review-chrome.jpg" alt="Council review: signed selection, the pinned commit and one of two required approvals" width="520" /></a>
 </p>
 
-_Council review: signed selection, the pinned commit and one of two required approvals. Select the image to inspect it at full size. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
+_Council review: signed selection, the pinned commit and one of two required approvals. Compact detail preview; the full app capture is linked. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
 
 ---
 
@@ -124,10 +127,10 @@ Five checks connect funded terms, revision and decision quorum, completed alloca
 [Inspect the fresh Adena settlement #7](https://bagley-ebon.vercel.app/#/work/tasks/7) · [Import a passport](https://bagley-ebon.vercel.app/#/work/verify)
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-passport-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-passport-chrome.jpg" alt="Upgraded passport: public-record checks across the policy, decision, payment and external receipt" width="440" /></a>
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-passport-chrome-clean.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/previews/work-passport-chrome.jpg" alt="Upgraded passport: public-record checks across the policy, decision, payment and external receipt" width="520" /></a>
 </p>
 
-_Upgraded passport: public-record checks across the policy, decision, payment and external receipt. Select the image to inspect it at full size. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
+_Upgraded passport: public-record checks across the policy, decision, payment and external receipt. Compact detail preview; the full app capture is linked. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
 
 ---
 
@@ -138,10 +141,10 @@ A separate arbiter council must agree on the same contributor allocation. The co
 [Inspect arbitration and refunds](https://bagley-ebon.vercel.app/#/work/tasks/2)
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-arbitration-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-arbitration-chrome.jpg" alt="Arbitration: matching council decisions, contributor allocation and verified settlement" width="440" /></a>
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-arbitration-chrome-clean.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/previews/work-arbitration-chrome.jpg" alt="Arbitration: matching council decisions, contributor allocation and verified settlement" width="520" /></a>
 </p>
 
-_Arbitration: matching council decisions, contributor allocation and verified settlement. Select the image to inspect it at full size. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
+_Arbitration: matching council decisions, contributor allocation and verified settlement. Compact detail preview; the full app capture is linked. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
 
 ---
 
@@ -152,10 +155,10 @@ Profiles connect wallet-owned metadata with chain-derived earnings, paid contrib
 [Inspect the contributor profile](https://bagley-ebon.vercel.app/#/work/people/g159xvrqxrcd5umkj48u02d60k3ngjepha7ll8lq)
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-profile-chrome.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-profile-chrome.jpg" alt="Contributor profile: paid-work history, earnings and owner feedback" width="440" /></a>
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/work-profile-chrome-clean.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/previews/work-profile-chrome.jpg" alt="Contributor profile: paid-work history, earnings and owner feedback" width="520" /></a>
 </p>
 
-_Contributor profile: paid-work history, earnings and owner feedback. Select the image to inspect it at full size. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
+_Contributor profile: paid-work history, earnings and owner feedback. Compact detail preview; the full app capture is linked. Recorded 5 December 2026 · IST (UTC+05:30). Complete workflow release checkpoint: 14:22 IST._
 
 ---
 
@@ -166,16 +169,16 @@ The original Agreements flow combines a funding transfer, a Bagley project role 
 [Try the local rehearsal](https://bagley-ebon.vercel.app/#/rehearsal) · [Inspect the signed Onyx evidence](https://github.com/isharik/Bagley/blob/main/docs/evidence/onyx-1-demo.json)
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-ready.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-ready.jpg" alt="Earlier local rehearsal: all three approvals and the reserved deposit are ready" width="240" /></a>
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-ready-clean.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/previews/agreement-ready.jpg" alt="Earlier local rehearsal: all three approvals and the reserved deposit are ready" width="520" /></a>
 </p>
 
-_Earlier local rehearsal: all three approvals and the reserved deposit are ready. Select the image to inspect it at full size. Recorded 4 December 2026 · IST (UTC+05:30)._
+_Earlier local rehearsal: all three approvals and the reserved deposit are ready. Compact detail preview; the full app capture is linked. Recorded 4 December 2026 · IST (UTC+05:30)._
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-rollback.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-rollback.jpg" alt="Earlier local rehearsal: a rejected final effect leaves the agreement unexecuted" width="240" /></a>
+  <a href="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/agreement-rollback-clean.jpg"><img src="https://raw.githubusercontent.com/isharik/Bagley/main/docs/images/previews/agreement-rollback.jpg" alt="Earlier local rehearsal: a rejected final effect leaves the agreement unexecuted" width="520" /></a>
 </p>
 
-_Earlier local rehearsal: a rejected final effect leaves the agreement unexecuted. Select the image to inspect it at full size. Recorded 4 December 2026 · IST (UTC+05:30)._
+_Earlier local rehearsal: a rejected final effect leaves the agreement unexecuted. Compact detail preview; the full app capture is linked. Recorded 4 December 2026 · IST (UTC+05:30)._
 
 ---
 
