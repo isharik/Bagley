@@ -16,7 +16,9 @@ The verifier checks the **exact ugnot transfer, external publication and milesto
 
 The SHA-256 fingerprint detects file changes; it is not a signature. Chain checks rely on the pinned public RPC rather than validator-signature verification. Read the [verification specification and trust boundaries](docs/SETTLEMENT-PASSPORT.md).
 
-![Settlement Passport showing the real Onyx settlement and its verification results](docs/images/settlement-passport.jpg)
+![Settlement Passport in Chrome showing the real Onyx settlement](docs/images/passport-chrome-overview.png)
+
+![Live checks of the payout, publication and approved revision](docs/images/passport-chrome-checks.png)
 
 [Download the actual browser-exported example](docs/evidence/settlement-passport-2.json), then import it in the live verifier. [Transaction checks](docs/images/settlement-atomic-checks.jpg) · [Tampered-file rejection](docs/images/settlement-tamper-rejected.jpg).
 
