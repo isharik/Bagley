@@ -44,6 +44,7 @@ import {
   type WorkProfile,
 } from './model';
 import { WorkReceipt } from './WorkReceipt';
+import { ArchivedSettlements } from './ArchivedSettlements';
 import { Contributors } from './Contributors';
 import './work.css';
 type Route = {
@@ -186,6 +187,13 @@ export default function WorkPage() {
     } catch (e) {
       if (request !== generation.current) return;
       setActive(false);
+      setAccounting(undefined);
+      setProjects([]);
+      setTasks([]);
+      setSelected(undefined);
+      setSelectedProject(undefined);
+      setProfile(undefined);
+      setMore(false);
       setError(e instanceof Error ? e.message : 'Could not read the selected network.');
     } finally {
       if (request === generation.current) setLoading(false);
@@ -434,7 +442,11 @@ export default function WorkPage() {
         <div className="work-topline">
           <span>
             <i /> {selectedNetwork.label.toUpperCase()} ·{' '}
-            {active ? 'LIVE CHAIN RECORDS' : 'CHECKING DEPLOYMENT'}
+            {active
+              ? 'LIVE CHAIN RECORDS'
+              : loading
+                ? 'CHECKING DEPLOYMENT'
+                : 'LIVE CONNECTION UNAVAILABLE'}
           </span>
           <button className="work-text-button" disabled={loading} onClick={() => void load(page)}>
             <RotateCw size={14} /> {loading ? 'Refreshing…' : 'Refresh'} · updates every minute
@@ -447,11 +459,14 @@ export default function WorkPage() {
               <span>
                 {' '}
                 Live actions are paused until public state can be verified.{' '}
-                <a href="?network=onyx#/work/tasks/7">Inspect a verified Onyx settlement</a>.
+                {isMainnet
+                  ? 'Mainnet deployment and activation must be verified before signing.'
+                  : 'Historical Onyx exports are available below; they do not enable signing.'}
               </span>
             )}
           </div>
         )}
+        {!active && !loading && !isMainnet && <ArchivedSettlements />}
         {notice && (
           <div className="work-notice" role="status">
             {notice}

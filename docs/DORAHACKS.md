@@ -1,5 +1,7 @@
 # Bagley
 
+**Deployment update · 12 December 2026:** Onyx is the deployed network. Mainnet deployment is awaiting funding at the original testnet deployer address; no mainnet deployment URL is claimed yet.
+
 <p align="center"><img src="https://cdn.dorahacks.io/static/files/1a240cedabc88881b5e0bb343a7b15a3.png" alt="Bagley — Commit together" width="520" /></p>
 
 **Back the work. Review the exact revision. Carry the proof.**
@@ -13,13 +15,27 @@ Its highlight is the **Settlement Passport**: a portable record connecting the f
 ## Inspect the working product
 
 - [Open the contribution workspace](https://bagley-ebon.vercel.app/#/work)
-- [Fresh Adena browser verification and settled passport #7](https://bagley-ebon.vercel.app/#/work/tasks/7)
+- [Recorded Adena browser settlement and passport #7](https://bagley-ebon.vercel.app/?network=onyx#/work/tasks/7)
 - [Completed two-reviewer settlement and passport](https://bagley-ebon.vercel.app/#/work/tasks/1)
 - [Completed arbitration allocation and exact refunds](https://bagley-ebon.vercel.app/#/work/tasks/2)
 - [Open shared funding](https://bagley-ebon.vercel.app/#/work/tasks/4) · [Pending review](https://bagley-ebon.vercel.app/#/work/tasks/5) · [Pending arbitration](https://bagley-ebon.vercel.app/#/work/tasks/6)
 - [Onyx work realm](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1) · [Reusable allocation and validation package](https://onyx.testnets.gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/workrules/v1)
 
 These are real signed **testnet verification records** with maintainer-controlled roles. Public GitHub metadata exercises the integration; the examples do not claim independent adoption or a commissioned contribution to that repository.
+
+## Release readiness · mainnet preparation
+
+- **Network isolation:** explicit Onyx/mainnet selection, chain-bound terms and passports, and signing disabled until the selected deployment is live. The public default remains Onyx.
+- **Verified dependency port:** the mainnet source bundle uses the live mainnet Threads realm, with 55 hash-pinned files across 19 dependencies. Its complete work workflow passed 66 signed checks on an isolated local dev chain. These are local tests, not mainnet transactions.
+- **Public package checks:** all eight Onyx modules have public GPAS “passed” verdicts in the dated preflight. This is package-verification evidence; it does not establish the organizers’ private screening or funding decision.
+- **Deployment safeguards:** original deployer identity, source hashes, live dependency status, funding envelopes and package activation are checked before commands are prepared. Signing remains a separate reviewed step.
+- **Resilient inspection:** during an Onyx node outage, the workspace offers the recorded #7 and #1 passports as clearly labelled historical exports, validated locally. Stale balances are cleared and live actions remain paused. Fresh chain verification resumes only when the public node is reachable.
+
+**Still to complete:** receive deployment GNOT, publish from the original deployer, confirm all modules are live after mainnet package approval, verify the funded mainnet workflow, and add the actual mainnet gnoweb URL and realm path at the top of these Details.
+
+[Mainnet deployment runbook](https://github.com/isharik/Bagley/blob/main/docs/MAINNET.md) · [Dated preflight and GPAS results](https://github.com/isharik/Bagley/blob/main/docs/evidence/mainnet-preflight.json) · [Signed local rehearsal](https://github.com/isharik/Bagley/blob/main/docs/evidence/mainnet-local-rehearsal.json)
+
+---
 
 ## How it works
 
@@ -40,6 +56,7 @@ These are real signed **testnet verification records** with maintainer-controlle
 - **5 December 2026 · 13:03 IST · Settlement Passport release.** Downloadable evidence and wallet-free public-record verification.
 - **5 December 2026 · 14:22 IST · Complete workflow upgrade.** Shared backing, signed applications, configurable review and separate arbitration councils, exact refund allocation, profiles and agent access.
 - **5 December 2026 · 15:08 IST · Browser verification recorded.** Adena owner-flow settlement and passport re-import evidence, alongside wallet recovery fixes.
+- **12 December 2026 · Mainnet preparation and reliability.** Isolated mainnet sources, pinned live dependencies, signed local rehearsal, network-aware UI, deployment preflight and read-only outage evidence. Mainnet funding and deployment remain pending.
 
 The start and initial-testing dates are maintainer-reported; the later release times are backed by repository history.
 
@@ -219,7 +236,7 @@ Gno enforces caller roles, fixed terms, escrow conservation, vote quorums, sessi
 
 ## Verification and honest boundaries
 
-The upgrade passed **44 signed Onyx checks**, **65 isolated local-node work checks**, **70 application tests**, **six agent tests** and **16 Gno unit tests**. Signed scenarios cover co-funding, selection, revision changes, quorum enforcement, arbitration splits, exact refunds, replay protection and cancellation. Local checks additionally exercise a real native session cap, privileged-action rejection, deadline recovery and failed-settlement rollback. Eight source files across current and earlier modules match Onyx byte for byte.
+The original upgrade passed **44 signed Onyx checks** and **65 isolated local-node work checks**. Current validation passes **78 application tests**, **seven agent tests**, **five deployment-tool tests** and **16 Gno unit tests**; the prepared mainnet-source workflow passes **66 signed local checks**. Signed scenarios cover co-funding, selection, revision changes, quorum enforcement, arbitration splits, exact refunds, replay protection and cancellation. Local checks additionally exercise a real native session cap, privileged-action rejection, deadline recovery and failed-settlement rollback. Earlier source verification matched eight source files across current and earlier modules to Onyx byte for byte; a new live source read remains unavailable while the Onyx RPC is down.
 
 Chrome opened the production build on localhost, verified the new completed settlements, and successfully downloaded and re-imported a work passport. A follow-up live Vercel run signed project creation, milestone creation, backing, assignment, change request, final approval and settlement through Adena; dedicated test accounts supplied the other roles. Its milestone #7 paid 10,000 ugnot and created Threads receipt #6 at Onyx block 1,639,780. Its exported passport passed all five checks after re-import. Screenshots above are captures of that working interface against public Onyx state.
 

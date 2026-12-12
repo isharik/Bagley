@@ -1,5 +1,31 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { dependencyFile, removePinnedFlatFiletest } from './dependency-layout.mjs';
+import { mkdtemp, writeFile, readFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { createHash } from 'node:crypto';
+
+test('on-chain filetests use canonical disk layout and only pinned duplicates are removed', async () => {
+  assert.equal(dependencyFile('sample_filetest.gno'), join('filetests', 'sample_filetest.gno'));
+  assert.equal(dependencyFile('main.gno'), 'main.gno');
+  const dir = await mkdtemp(join(tmpdir(), 'bagley-layout-'));
+  try {
+    const file = join(dir, 'sample_filetest.gno');
+    await writeFile(file, 'pinned source');
+    await removePinnedFlatFiletest(
+      dir,
+      'sample_filetest.gno',
+      createHash('sha256').update('pinned source').digest('hex'),
+    );
+    await assert.rejects(readFile(file), { code: 'ENOENT' });
+    await writeFile(file, 'modified source');
+    await assert.rejects(removePinnedFlatFiletest(dir, 'sample_filetest.gno', 'bad'), /modified/);
+    assert.equal(await readFile(file, 'utf8'), 'modified source');
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
 import {
   mainnetSource,
   deploymentArgs,

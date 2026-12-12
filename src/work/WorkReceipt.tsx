@@ -18,7 +18,15 @@ import {
   type WorkPassport,
 } from './proof';
 import type { Verification } from '../milestones/passport';
-export function WorkReceipt({ task, project }: { task?: WorkTask; project?: WorkProject }) {
+export function WorkReceipt({
+  task,
+  project,
+  archived,
+}: {
+  task?: WorkTask;
+  project?: WorkProject;
+  archived?: WorkPassport;
+}) {
   const [passport, setPassport] = useState<WorkPassport>(),
     [report, setReport] = useState<Verification>(),
     [busy, setBusy] = useState(false),
@@ -47,11 +55,14 @@ export function WorkReceipt({ task, project }: { task?: WorkTask; project?: Work
     }
   }
   useEffect(() => {
-    if (task && project) void inspect(() => createWorkPassport(task, project));
+    if (archived) {
+      setPassport(archived);
+      setReport(undefined);
+    } else if (task && project) void inspect(() => createWorkPassport(task, project));
     return () => {
       generation.current++;
     };
-  }, [task, project]);
+  }, [task, project, archived]);
   async function importFile(e: ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0];
     e.target.value = '';
@@ -80,7 +91,9 @@ export function WorkReceipt({ task, project }: { task?: WorkTask; project?: Work
     : error
       ? 'Evidence could not be verified.'
       : !report
-        ? 'A contribution record you can take with you.'
+        ? archived
+          ? 'Archived settlement evidence.'
+          : 'A contribution record you can take with you.'
         : report.checks.some((c) => c.state === 'mismatch')
           ? 'The evidence does not match.'
           : report.checks.some((c) => c.name !== 'GitHub now' && c.state === 'unavailable')

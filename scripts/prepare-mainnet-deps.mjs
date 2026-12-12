@@ -1,5 +1,6 @@
 // Download and hash actual live mainnet dependencies; never publish or sign.
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
+import { dependencyFile, removePinnedFlatFiletest } from './dependency-layout.mjs';
 import { resolve, join, dirname } from 'node:path';
 import { MAINNET_RPC, MAINNET_THREADS, BUNDLE, query, metadata, hash } from './mainnet-lib.mjs';
 
@@ -42,12 +43,18 @@ async function download(path) {
     if (previous && previous[key] !== digest)
       throw Error('Pinned mainnet dependency changed: ' + key);
     files[key] = digest;
-    const target = join(BUNDLE, 'dependencies', key);
+    // Gno serializes filetests flat on chain but expects them under filetests/
+    // on disk. A flat copy alongside an upstream filetests/ directory collides.
+    const relativeName = dependencyFile(name);
+    const target = join(BUNDLE, 'dependencies', path, relativeName);
+    await removePinnedFlatFiletest(join(BUNDLE, 'dependencies', path), name, digest);
     await mkdir(dirname(target), { recursive: true });
     await writeFile(target, name === 'gnomod.toml' ? source.split('[addpkg]')[0] : source);
     if (process.argv.includes('--stage')) {
       if (!process.env.GNOROOT) throw Error('Set GNOROOT to the dedicated pinned toolchain.');
-      const local = join(resolve(process.env.GNOROOT), 'examples', key);
+      const pkgDir = join(resolve(process.env.GNOROOT), 'examples', path);
+      const local = join(pkgDir, relativeName);
+      await removePinnedFlatFiletest(pkgDir, name, digest);
       await mkdir(dirname(local), { recursive: true });
       await writeFile(local, name === 'gnomod.toml' ? source.split('[addpkg]')[0] : source);
     }

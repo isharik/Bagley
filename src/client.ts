@@ -38,15 +38,23 @@ export async function rpc(
   params: unknown,
   signal?: AbortSignal,
 ) {
-  const response = await fetch(config.rpc, {
-    method: 'POST',
-    cache: 'no-store',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ jsonrpc: '2.0', id: Date.now(), method, params }),
-    signal: signal
-      ? AbortSignal.any([signal, AbortSignal.timeout(15000)])
-      : AbortSignal.timeout(15000),
-  });
+  let response: Response;
+  try {
+    response = await fetch(config.rpc, {
+      method: 'POST',
+      cache: 'no-store',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ jsonrpc: '2.0', id: Date.now(), method, params }),
+      signal: signal
+        ? AbortSignal.any([signal, AbortSignal.timeout(15000)])
+        : AbortSignal.timeout(15000),
+    });
+  } catch (error) {
+    if (signal?.aborted) throw error;
+    throw new Error(
+      `The ${config.chainId} public node is unreachable. Retry when the network is available. Wallet actions remain paused.`,
+    );
+  }
   if (!response.ok) throw new Error(`The network returned HTTP ${response.status}. Please retry.`);
   const body = await response.json();
   if (body.error) throw new Error(body.error.message ?? 'Network request failed.');

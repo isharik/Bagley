@@ -41,7 +41,7 @@ npm run check
 npm run build
 ```
 
-`prepare-mainnet-deps` requires public mainnet reads, checks every package is live, verifies the dependency lock and stages the sources for local compilation. It never deploys dependencies. Normal Onyx local tests use the hash-checked snapshot in `testdata/threads-onyx.json`, so a testnet RPC outage does not prevent CI compilation. `node scripts/stage-threads.mjs --live` performs a fresh upstream read instead. Snapshots retain original package paths and attribution and are test inputs, not newly authored Bagley deployments.
+`prepare-mainnet-deps` requires public mainnet reads, checks every package is live, verifies the dependency lock and stages the sources for local compilation. On-chain filetests are restored under the canonical `filetests/` directory, preserving source hashes and avoiding duplicate filenames in a fresh toolchain. It never deploys dependencies. Normal Onyx local tests use the hash-checked snapshot in `testdata/threads-onyx.json`, so a testnet RPC outage does not prevent CI compilation. `node scripts/stage-threads.mjs --live` performs a fresh upstream read instead. Snapshots retain original package paths and attribution and are test inputs, not newly authored Bagley deployments.
 
 For the isolated mainnet-source work rehearsal, set these environment values before running `npm run test:chain`:
 

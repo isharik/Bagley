@@ -1,8 +1,27 @@
 import { it, expect, vi, afterEach } from 'vitest';
-import { decodeQuery, approvalCalls, connectWallet, verifyAgreement, transact } from './client';
+import {
+  rpc,
+  decodeQuery,
+  approvalCalls,
+  connectWallet,
+  verifyAgreement,
+  transact,
+} from './client';
 import evidence from '../docs/evidence/dev-demo.json';
 import type { ChainAgreement } from './client';
 afterEach(() => vi.unstubAllGlobals());
+it('explains node transport failure without retrying or enabling signing', async () => {
+  const fetcher = vi.fn().mockRejectedValue(new TypeError('Failed to fetch'));
+  vi.stubGlobal('fetch', fetcher);
+  await expect(
+    rpc(
+      { chainId: 'onyx-1', realm: '', rpc: 'https://rpc.example', web: '', deployed: true },
+      'status',
+      {},
+    ),
+  ).rejects.toThrow('onyx-1 public node is unreachable');
+  expect(fetcher).toHaveBeenCalledTimes(1);
+});
 it('reconnects an authorized Adena origin and still checks the network', async () => {
   const address = evidence.agreement.sponsor;
   const GetNetwork = vi.fn(async () => ({ status: 'success', data: { chainId: 'onyx-1' } }));
