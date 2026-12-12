@@ -8,6 +8,10 @@ Pool funding for GitHub work, select contributors and review exact commits with 
 
 The [full submission description](DORAHACKS.md) leads with the complete contribution-to-evidence workflow, not escrow alone. It includes architecture, the real settlement, supporting features and explicit verification boundaries.
 
+## Mainnet requirement update
+
+The organizer message supplied on 12 December requires a **live mainnet deployment** before 18 December 2026, 01:00 UTC / 06:30 IST. Mainnet preparation and 66 local signed checks are complete, but funding and deployment are pending. Do not submit the Onyx link as satisfying this requirement. [Deployment runbook](MAINNET.md) · [Preflight](evidence/mainnet-preflight.json).
+
 ## Current release
 
 [Contribution workspace](https://bagley-ebon.vercel.app/#/work) · [Project policy](https://bagley-ebon.vercel.app/#/work/projects/1) · [Two-reviewer settlement](https://bagley-ebon.vercel.app/#/work/tasks/1) · [Arbitration settlement](https://bagley-ebon.vercel.app/#/work/tasks/2) · [Onyx work realm](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1)
@@ -41,6 +45,6 @@ Atomic execution, multisig approval, roles, and conditional trading intents are 
 
 Submit before **18 December 2026, 01:00 UTC / 06:30 IST**, subject to organizer changes. Verify the official listing before submission. Bagley does not use the prohibited Gno prefix and does not imply official endorsement.
 
-The [DoraHacks listing](https://dorahacks.io/hackathon/gnome-tavern/detail) requires a public repository, a working Onyx deployment, and a demo video. Add the new video to the submission form before submitting.
+The [DoraHacks listing](https://dorahacks.io/hackathon/gnome-tavern/detail) historically required a public repository, an Onyx deployment and a demo video. The supplied December 12 organizer update additionally requires mainnet deployment for judging and prizes. Add the new video to the submission form before submitting.
 
 Eligibility, organizer KYC, legal acceptance, DoraHacks submission, and subsequent retention checkpoints are actions or future outcomes for the entrant, not completed software features. No users, external integrations, followers, or retention metrics are fabricated.

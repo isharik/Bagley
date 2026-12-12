@@ -187,7 +187,9 @@ export function AgreementDetail({
               <div>
                 <dt>Execution scope</dt>
                 <dd>
-                  {mode === 'rehearsal' ? 'Local rehearsal' : `Onyx testnet · ${config.chainId}`}
+                  {mode === 'rehearsal'
+                    ? 'Local rehearsal'
+                    : `${config.chainId === 'gnoland-1' ? 'Gno mainnet' : 'Onyx testnet'} · ${config.chainId}`}
                 </dd>
               </div>
             </dl>

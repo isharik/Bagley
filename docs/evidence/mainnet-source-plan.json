@@ -1,0 +1,176 @@
+{
+  "chainId": "gnoland-1",
+  "rpc": "https://rpc.gno.land:443",
+  "deployer": "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+  "threadsRealm": "gno.land/r/moul/x/social/threads/v0",
+  "modules": [
+    {
+      "dir": "p/terms",
+      "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/terms/v3",
+      "files": [
+        {
+          "name": "gnomod.toml",
+          "bytes": 91,
+          "sha256": "202661c7bf359a59c17b3f83b9f711f363ffbac13bf0df45b1907925ae21dd71",
+          "originalSHA256": "202661c7bf359a59c17b3f83b9f711f363ffbac13bf0df45b1907925ae21dd71"
+        },
+        {
+          "name": "terms.gno",
+          "bytes": 1856,
+          "sha256": "6073b2983eb1729f3f521c73e29ad655e050c615c058fbbaa160fd5b8ebaf962",
+          "originalSHA256": "6073b2983eb1729f3f521c73e29ad655e050c615c058fbbaa160fd5b8ebaf962"
+        }
+      ],
+      "gasWanted": 100000000,
+      "gasFeeUgnot": "100000",
+      "maxDepositUgnot": "1584100"
+    },
+    {
+      "dir": "r/escrow",
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/escrow/v3",
+      "files": [
+        {
+          "name": "escrow.gno",
+          "bytes": 4279,
+          "sha256": "1eaa195f242d190d40415c20f2140a2944fd4d4e117dbd4b68fcb4de7ba45afd",
+          "originalSHA256": "1eaa195f242d190d40415c20f2140a2944fd4d4e117dbd4b68fcb4de7ba45afd"
+        },
+        {
+          "name": "gnomod.toml",
+          "bytes": 92,
+          "sha256": "0f2c7e4cbce0c14711f79ea04f9a054f18756babbb5ea2abd2e03c1c68545c29",
+          "originalSHA256": "0f2c7e4cbce0c14711f79ea04f9a054f18756babbb5ea2abd2e03c1c68545c29"
+        }
+      ],
+      "gasWanted": 100000000,
+      "gasFeeUgnot": "100000",
+      "maxDepositUgnot": "2311300"
+    },
+    {
+      "dir": "r/roles",
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/roles/v3",
+      "files": [
+        {
+          "name": "gnomod.toml",
+          "bytes": 91,
+          "sha256": "bb70f5fec8b3cc5151277957453bf49cb17e98782c42ffa309a4630380fa38bc",
+          "originalSHA256": "bb70f5fec8b3cc5151277957453bf49cb17e98782c42ffa309a4630380fa38bc"
+        },
+        {
+          "name": "roles.gno",
+          "bytes": 3798,
+          "sha256": "0673fcfa57f76a4d75fd20a3420620cb19a5226011fa0f229d4be6017751cc07",
+          "originalSHA256": "0673fcfa57f76a4d75fd20a3420620cb19a5226011fa0f229d4be6017751cc07"
+        }
+      ],
+      "gasWanted": 100000000,
+      "gasFeeUgnot": "100000",
+      "maxDepositUgnot": "2166700"
+    },
+    {
+      "dir": "r/publications",
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/publications/v3",
+      "files": [
+        {
+          "name": "gnomod.toml",
+          "bytes": 98,
+          "sha256": "dbc2a8095b1899a79ae36b6dc242f6e2a4cb2927400458d432a9434c7b6dfb16",
+          "originalSHA256": "dbc2a8095b1899a79ae36b6dc242f6e2a4cb2927400458d432a9434c7b6dfb16"
+        },
+        {
+          "name": "publications.gno",
+          "bytes": 2853,
+          "sha256": "0592fdc89cd2e176218292e97958dcb81fc0543cd4acb1801d46a595658fb29d",
+          "originalSHA256": "0592fdc89cd2e176218292e97958dcb81fc0543cd4acb1801d46a595658fb29d"
+        }
+      ],
+      "gasWanted": 100000000,
+      "gasFeeUgnot": "100000",
+      "maxDepositUgnot": "1885300"
+    },
+    {
+      "dir": "r/coordinator",
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3",
+      "files": [
+        {
+          "name": "coordinator.gno",
+          "bytes": 9237,
+          "sha256": "5b37ce3a7f84c9e18de42077a8e558ccdf0c39a396ee4dc816e127e07c81623f",
+          "originalSHA256": "5b37ce3a7f84c9e18de42077a8e558ccdf0c39a396ee4dc816e127e07c81623f"
+        },
+        {
+          "name": "gnomod.toml",
+          "bytes": 97,
+          "sha256": "0b750986db7149f7f5bceb64b96857fb1ae3d85528b2822a9aef4b6c32d4b7f5",
+          "originalSHA256": "0b750986db7149f7f5bceb64b96857fb1ae3d85528b2822a9aef4b6c32d4b7f5"
+        }
+      ],
+      "gasWanted": 100000000,
+      "gasFeeUgnot": "100000",
+      "maxDepositUgnot": "3800200"
+    },
+    {
+      "dir": "r/milestones",
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1",
+      "files": [
+        {
+          "name": "gnomod.toml",
+          "bytes": 96,
+          "sha256": "d34b3b11a3ee3d867c1180bae0e511c97f18a091ab5041009299869291f33261",
+          "originalSHA256": "d34b3b11a3ee3d867c1180bae0e511c97f18a091ab5041009299869291f33261"
+        },
+        {
+          "name": "milestones.gno",
+          "bytes": 11312,
+          "sha256": "98d8554d807a59225ca291a8c082dc502be9b970f08967b602233c2bf8c3a739",
+          "originalSHA256": "aad2c6e80dd1759bbd3a9ed698c992b5a592ccc80baf51463fe537974bbe5fba"
+        }
+      ],
+      "gasWanted": 100000000,
+      "gasFeeUgnot": "100000",
+      "maxDepositUgnot": "4422400"
+    },
+    {
+      "dir": "p/workrules",
+      "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/workrules/v1",
+      "files": [
+        {
+          "name": "gnomod.toml",
+          "bytes": 95,
+          "sha256": "2554d0af68aad00507abc5e9fc3e1309165916f6de8873e3f305460d69cd2e6f",
+          "originalSHA256": "2554d0af68aad00507abc5e9fc3e1309165916f6de8873e3f305460d69cd2e6f"
+        },
+        {
+          "name": "rules.gno",
+          "bytes": 918,
+          "sha256": "ae929c6abac0c662b972cb92db33ba2aaad22bfc23220792e2bc43b1c1340e2c",
+          "originalSHA256": "ae929c6abac0c662b972cb92db33ba2aaad22bfc23220792e2bc43b1c1340e2c"
+        }
+      ],
+      "gasWanted": 100000000,
+      "gasFeeUgnot": "100000",
+      "maxDepositUgnot": "1303900"
+    },
+    {
+      "dir": "r/work",
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1",
+      "files": [
+        {
+          "name": "gnomod.toml",
+          "bytes": 90,
+          "sha256": "b71d9c0c82ac7af22f5a349b0cc5b3fa94446544d302295cd11da285719e35a5",
+          "originalSHA256": "b71d9c0c82ac7af22f5a349b0cc5b3fa94446544d302295cd11da285719e35a5"
+        },
+        {
+          "name": "work.gno",
+          "bytes": 21995,
+          "sha256": "e7a0db849324938e0bdd3cc0cf2ad8edc827947ae76a4a285f3bbb60b642f6b1",
+          "originalSHA256": "7d585631cee7fcdf3f1b66d732f4814b016aed81e4ec164e190aa67b27e72d64"
+        }
+      ],
+      "gasWanted": 100000000,
+      "gasFeeUgnot": "100000",
+      "maxDepositUgnot": "7625500"
+    }
+  ]
+}

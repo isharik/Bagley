@@ -1,3 +1,4 @@
+import { network } from './client';
 import { useEffect, useRef, useState, type ChangeEvent } from 'react';
 import {
   ArrowUpRight,
@@ -116,6 +117,10 @@ export function WorkReceipt({ task, project }: { task?: WorkTask; project?: Work
               onClick={() => {
                 const url = new URL(location.href);
                 url.search = '';
+                url.searchParams.set(
+                  'network',
+                  network.chainId === 'gnoland-1' ? 'mainnet' : 'onyx',
+                );
                 url.hash = `/work/tasks/${passport.settlement.ID}`;
                 void navigator.clipboard
                   .writeText(url.href)
@@ -156,7 +161,7 @@ export function WorkReceipt({ task, project }: { task?: WorkTask; project?: Work
             Revision {passport.settlement.Revision} · {passport.settlement.Commit}
           </p>
           <a
-            href={`https://onyx.testnets.gno.land/${passport.threadsRealm.replace('gno.land/', '')}:thread/${passport.settlement.Receipt}`}
+            href={`${network.web}/${passport.threadsRealm.replace('gno.land/', '')}:thread/${passport.settlement.Receipt}`}
             target="_blank"
             rel="noreferrer"
           >

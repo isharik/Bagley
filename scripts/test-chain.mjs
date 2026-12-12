@@ -12,6 +12,11 @@ const home = join(temporary, 'keys');
 const password = randomBytes(24).toString('hex');
 const bin = process.env.GNOKEY_BIN ?? 'gnokey';
 const nodeBin = process.env.GNODEV_BIN ?? 'gnodev';
+if (
+  process.env.BAGLEY_MAINNET_REHEARSAL === '1' &&
+  process.env.BAGLEY_CONTRACTS_ROOT !== '.bagley/mainnet/contracts'
+)
+  throw Error('Mainnet rehearsal requires the prepared source bundle.');
 const env = {
   ...process.env,
   BAGLEY_KEY_HOME: home,
@@ -60,10 +65,14 @@ try {
     env[`BAGLEY_${role.toUpperCase()}`] = name;
     env[`BAGLEY_${role.toUpperCase()}_ADDRESS`] = address;
   }
-  await cp(resolve('contracts'), join(temporary, 'contracts'), {
-    recursive: true,
-    filter: (source) => basename(source) !== 'gnowork.toml',
-  });
+  await cp(
+    resolve(process.env.BAGLEY_CONTRACTS_ROOT ?? 'contracts'),
+    join(temporary, 'contracts'),
+    {
+      recursive: true,
+      filter: (source) => basename(source) !== 'gnowork.toml',
+    },
+  );
   await writeFile(join(temporary, 'gnowork.toml'), '# Isolated test workspace\n');
   const args = [
     'local',

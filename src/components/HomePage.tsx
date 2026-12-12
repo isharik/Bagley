@@ -1,3 +1,5 @@
+import { selectedNetwork, isMainnet } from '../networks';
+import { NetworkSelector } from './NetworkSelector';
 import { useState } from 'react';
 import {
   Check,
@@ -78,9 +80,10 @@ export default function HomePage({ config, onOpen }: Props) {
           </a>
         </nav>
         <div className="home-nav-right">
+          <NetworkSelector />
           <span className="home-network">
             <span />
-            Onyx testnet
+            {selectedNetwork.label}
           </span>
           <button className="home-button dark compact" onClick={() => onOpen('live')}>
             Open contributor workspace
@@ -130,7 +133,7 @@ export default function HomePage({ config, onOpen }: Props) {
               <i />
               <span>Gno-native</span>
               <i />
-              <span>Testnet only</span>
+              <span>{isMainnet ? 'Mainnet selected' : 'Testnet only'}</span>
             </div>
           </div>
           <div className="hero-object">
@@ -279,10 +282,10 @@ export default function HomePage({ config, onOpen }: Props) {
             </h2>
             <p>
               Take the approved commit, payment and independent receipt with you. A portable
-              passport checks them against public Onyx records—even the transfer and publication in
+              passport checks them against public chain records—even the transfer and publication in
               the same transaction. No wallet required.
             </p>
-            <a className="home-button blue" href="#/work/tasks/1">
+            <a className="home-button blue" href="?network=onyx#/work/tasks/1">
               Verify a real settlement <ExternalLink size={15} />
             </a>
           </div>
@@ -500,7 +503,7 @@ export default function HomePage({ config, onOpen }: Props) {
             <br />
             agreement a shared outcome.
           </h2>
-          <p>Start on Onyx, or try every step without a wallet.</p>
+          <p>Choose your network, or explore the local rehearsal without a wallet.</p>
           <div className="hero-actions">
             <button className="home-button blue" onClick={() => onOpen('live')}>
               Open Bagley

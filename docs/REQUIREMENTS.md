@@ -2,12 +2,15 @@
 
 This checklist distinguishes product implementation from submission actions and future program outcomes.
 
+**Organizer update supplied 12 December 2026:** mainnet deployment is now required for judging/prizes. Bagley is prepared and locally tested, but not yet deployed there; see [MAINNET.md](MAINNET.md). Testnet completion does not satisfy this updated requirement.
+
 | Requirement                            | Implementation or evidence                                                                                                 | State                                                                          |
 | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
 | Research before development            | `RESEARCH.md`; approved concept in the project conversation                                                                | Complete                                                                       |
 | Original, useful ecosystem capability  | Commit-bound contribution review, atomic payout and external receipt, and reciprocal agreement execution                   | Implemented                                                                    |
 | Genuine Gno component                  | Terms and workrules packages; agreement, milestone and complete-work realms                                                | Deployed                                                                       |
 | Working public testnet deployment      | Onyx deployment links, source evidence, and signed runs in `SUBMISSION.md` and `VERIFICATION.md`                           | Deployed on Onyx                                                               |
+| Mainnet deployment for judging         | Prepared source bundle, mainnet dependency lock and network-bound UI; original deployer currently unfunded                 | Pending funding, deployment, activation and live mainnet workflow verification |
 | Correct security boundaries            | `SECURITY.md`; `THREAT-MODEL.md`; contract and browser tests                                                               | Tested, not independently audited                                              |
 | Complete application                   | Co-funding, signed selection, council review/arbitration, split settlement/refunds, profiles, agent plans, plus Agreements | Implemented                                                                    |
 | Real external integrations             | GitHub issue and PR reads, Adena signatures, and an independent Gno Threads publication                                    | Verified on Onyx                                                               |

@@ -1,3 +1,5 @@
+import { NetworkSelector } from '../components/NetworkSelector';
+import { selectedNetwork, isMainnet } from '../networks';
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import {
   ArrowLeft,
@@ -184,7 +186,7 @@ export default function WorkPage() {
     } catch (e) {
       if (request !== generation.current) return;
       setActive(false);
-      setError(e instanceof Error ? e.message : 'Could not read Onyx.');
+      setError(e instanceof Error ? e.message : 'Could not read the selected network.');
     } finally {
       if (request === generation.current) setLoading(false);
     }
@@ -247,7 +249,8 @@ export default function WorkPage() {
     }
   }
   async function sign(fn: string, args: (string | number | boolean)[], send?: string) {
-    if (!active || !actor) throw Error('Connect a wallet on Onyx after the workspace is verified.');
+    if (!active || !actor)
+      throw Error('Connect a wallet on the selected network after the workspace is verified.');
     const hash = await transact(network, actor, [
       { path: WORK_REALM, func: fn, args: args.map(String), send },
     ]);
@@ -417,6 +420,7 @@ export default function WorkPage() {
           <a href="#/work/verify">Verify passport</a>
           <a href="#/agreements">Agreements</a>
         </nav>
+        <NetworkSelector />
         <button
           className="work-button"
           disabled={busy || !active}
@@ -429,7 +433,8 @@ export default function WorkPage() {
       <main id="work-main" className="work-main" tabIndex={-1}>
         <div className="work-topline">
           <span>
-            <i /> ONYX TESTNET · LIVE CHAIN RECORDS
+            <i /> {selectedNetwork.label.toUpperCase()} ·{' '}
+            {active ? 'LIVE CHAIN RECORDS' : 'CHECKING DEPLOYMENT'}
           </span>
           <button className="work-text-button" disabled={loading} onClick={() => void load(page)}>
             <RotateCw size={14} /> {loading ? 'Refreshing…' : 'Refresh'} · updates every minute
@@ -442,7 +447,7 @@ export default function WorkPage() {
               <span>
                 {' '}
                 Live actions are paused until public state can be verified.{' '}
-                <a href="#/milestones/2">Inspect an existing settlement</a>.
+                <a href="?network=onyx#/work/tasks/7">Inspect a verified Onyx settlement</a>.
               </span>
             )}
           </div>
@@ -1089,7 +1094,7 @@ export default function WorkPage() {
                   <p>
                     {actor
                       ? 'Create a project space or open a milestone to back, apply and follow its progress.'
-                      : 'Read the public records freely. Connect Adena on Onyx when you want to create, back or contribute.'}
+                      : 'Read the public records freely. Connect Adena on the selected network when you want to create, back or contribute.'}
                   </p>
                 </div>
               )}
@@ -1109,11 +1114,11 @@ export default function WorkPage() {
           <Contributors addresses={tasks.map((t) => t.Worker).filter(Boolean)} />
         )}
         <footer className="work-footer">
-          <span>Bagley · Testnet GNOT · No platform fee</span>
+          <span>Bagley · {isMainnet ? 'Mainnet GNOT' : 'Testnet GNOT'} · No platform fee</span>
           <a href="https://github.com/isharik/Bagley" target="_blank" rel="noreferrer">
             Source, agent tools & verification ↗
           </a>
-          <a href="#/milestones/2">Earlier milestone records ↗</a>
+          <a href="?network=onyx#/milestones/2">Earlier Onyx milestone records ↗</a>
         </footer>
       </main>
       {modal && (

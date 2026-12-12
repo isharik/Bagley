@@ -1,3 +1,4 @@
+import { selectedNetwork, isMainnet } from '../networks';
 import { useEffect, useRef, useState, type ChangeEvent } from 'react';
 import {
   ArrowLeft,
@@ -140,7 +141,7 @@ export default function PassportPage() {
             Settlement Passport
           </a>
         </nav>
-        <span className="network-tag">Onyx · Read only</span>
+        <span className="network-tag">{selectedNetwork.label} · Read only</span>
       </header>
       <main className="passport-main" id="passport-main" tabIndex={-1}>
         <a className="passport-back" href={m ? `#/milestones/${m.ID}` : '#/milestones'}>
@@ -217,7 +218,7 @@ export default function PassportPage() {
           {notice && <p className="passport-notice">{notice}</p>}
           {busy && (
             <p className="passport-notice">
-              Checking Onyx state, transaction events and the original Threads post…
+              Checking selected network state, transaction events and the original Threads post…
             </p>
           )}
         </div>
@@ -240,7 +241,7 @@ export default function PassportPage() {
                 <strong>
                   {formatGnot(m.Amount)} <small>GNOT</small>
                 </strong>
-                <span>Recorded testnet settlement</span>
+                <span>Recorded {isMainnet ? 'mainnet' : 'testnet'} settlement</span>
               </div>
               <dl className="passport-facts">
                 <div>
@@ -275,7 +276,7 @@ export default function PassportPage() {
                   <dt>External receipt</dt>
                   <dd>
                     <a
-                      href={`https://onyx.testnets.gno.land/${passport.threadsRealm.replace('gno.land/', '')}:thread/${m.Receipt}`}
+                      href={`${selectedNetwork.web}/${passport.threadsRealm.replace('gno.land/', '')}:thread/${m.Receipt}`}
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -333,8 +334,8 @@ export default function PassportPage() {
             <h2>One file. A checkable history.</h2>
             <p>
               Import an existing passport or inspect milestone #2. Files are parsed locally;
-              verification queries the fixed public Onyx RPC and GitHub API. The file itself is
-              never uploaded.
+              verification queries the fixed public RPC for the selected network and GitHub API. The
+              file itself is never uploaded.
             </p>
           </div>
         )}

@@ -1,0 +1,16 @@
+{
+  "onyx": {
+    "chainId": "onyx-1",
+    "rpc": "https://rpc.onyx.testnets.gno.land:443",
+    "web": "https://onyx.testnets.gno.land",
+    "label": "Onyx testnet",
+    "threadsRealm": "gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0"
+  },
+  "mainnet": {
+    "chainId": "gnoland-1",
+    "rpc": "https://rpc.gno.land:443",
+    "web": "https://gno.land",
+    "label": "Gno mainnet",
+    "threadsRealm": "gno.land/r/moul/x/social/threads/v0"
+  }
+}

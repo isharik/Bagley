@@ -2,6 +2,8 @@
 
 **Back the work. Review the exact revision. Carry the proof.**
 
+**Mainnet preparation — 12 December 2026:** all eight Onyx modules have public GPAS “passed” verdicts. Mainnet sources, network-aware UI and deployment checks are prepared; deployment is awaiting GNOT at the original deployer address. The default remains Onyx. [Mainnet readiness and deployment guide](docs/MAINNET.md) · [Dated preflight](docs/evidence/mainnet-preflight.json).
+
 Bagley is a contribution workspace on Gno Onyx. Teams create project spaces, pool funding for public GitHub work, select a contributor from signed applications, and review the exact submitted commit. Review councils and separate arbitration councils follow the policy everyone accepted before funding. Settlement pays the agreed allocation and publishes an external Gno Threads receipt in one transaction.
 
 The highlight is the **Settlement Passport**: a portable, wallet-free check of the complete outcome—project policy, backing shares, accepted revision, decision quorum, payout and original external publication. Shared funding and dispute resolution are part of that same evidence trail.

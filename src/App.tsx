@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
+import { selectedNetwork, isMainnet, COORDINATOR_REALM, networkError } from './networks';
 import HomePage from './components/HomePage';
 import type { NetworkConfig } from './domain';
 const Workspace = lazy(() => import('./Workspace'));
@@ -6,10 +7,8 @@ const MilestoneWorkspace = lazy(() => import('./milestones/MilestoneWorkspace'))
 const PassportPage = lazy(() => import('./milestones/PassportPage'));
 const WorkPage = lazy(() => import('./work/WorkPage'));
 const fallback: NetworkConfig = {
-  chainId: 'onyx-1',
-  rpc: 'https://rpc.onyx.testnets.gno.land:443',
-  web: 'https://onyx.testnets.gno.land',
-  realm: '',
+  ...selectedNetwork,
+  realm: COORDINATOR_REALM,
   deployed: false,
 };
 type Route = 'home' | 'live' | 'rehearsal' | 'milestones' | 'passport' | 'work';
@@ -34,18 +33,27 @@ export default function App() {
   const [page, setPage] = useState<Route>(route);
   useEffect(() => {
     const controller = new AbortController();
-    fetch(`${import.meta.env.BASE_URL}deployment.json`, { signal: controller.signal })
+    fetch(
+      `${import.meta.env.BASE_URL}${isMainnet ? 'mainnet-deployment.json' : 'deployment.json'}`,
+      { signal: controller.signal },
+    )
       .then((r) => {
         if (!r.ok) throw new Error('Missing deployment configuration');
         return r.json();
       })
       .then((c) => {
         if (
-          c.chainId !== 'onyx-1' ||
-          c.rpc !== 'https://rpc.onyx.testnets.gno.land:443' ||
+          c.chainId !== selectedNetwork.chainId ||
+          c.rpc !== selectedNetwork.rpc ||
           !/^gno\.land\/r\/g1[a-z0-9]{38}\/bagley\/coordinator\/v[1-9]\d*$/.test(c.realm)
         )
           throw new Error('Invalid deployment configuration');
+        if (
+          c.web !== selectedNetwork.web ||
+          c.realm !== COORDINATOR_REALM ||
+          typeof c.deployed !== 'boolean'
+        )
+          throw Error('Invalid deployment target');
         setConfig(c);
       })
       .catch(() => {})
@@ -63,6 +71,16 @@ export default function App() {
   function open(next: 'live' | 'rehearsal') {
     location.hash = next === 'live' ? '/work' : '/rehearsal';
   }
+  if (networkError)
+    return (
+      <main className="work-main">
+        <h1>Choose your network</h1>
+        <p role="alert">{networkError}</p>
+        <a href="?network=onyx#/work">Onyx testnet</a>
+        {' · '}
+        <a href="?network=mainnet#/work">Gno mainnet</a>
+      </main>
+    );
   if (page === 'home') return <HomePage config={config} onOpen={open} />;
   if (!loaded)
     return (

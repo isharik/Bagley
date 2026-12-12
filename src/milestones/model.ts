@@ -1,9 +1,9 @@
+import { selectedNetwork } from '../networks';
 import { validAddress } from '../domain';
 
 export const MILESTONE_REALM =
   'gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1';
-export const THREADS_REALM =
-  'gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0';
+export const THREADS_REALM = selectedNetwork.threadsRealm;
 
 export interface Project {
   RepositoryID: string;
@@ -75,7 +75,7 @@ export async function digest(fields: (string | number)[]) {
 export async function verifyMilestone(
   value: unknown,
   p: Project,
-  chainId = 'onyx-1',
+  chainId = selectedNetwork.chainId,
 ): Promise<Milestone> {
   const m = value as Milestone | null;
   if (

@@ -172,7 +172,9 @@ export default function Workspace({
                 value={mode}
                 onChange={(e) => switchMode(e.target.value as Mode)}
               >
-                <option value="live">Onyx testnet</option>
+                <option value="live">
+                  {config.chainId === 'gnoland-1' ? 'Gno mainnet' : 'Onyx testnet'}
+                </option>
                 <option value="rehearsal">Rehearsal</option>
               </select>
               <ChevronDown size={12} />
@@ -222,7 +224,7 @@ export default function Workspace({
               <strong>Rehearsal workspace</strong> · Local sample data. No real funds or blockchain
               transactions.
             </span>
-            <button onClick={() => switchMode('live')}>View Onyx</button>
+            <button onClick={() => switchMode('live')}>View selected network</button>
           </div>
         )}
         <main id="main-content">
@@ -295,8 +297,8 @@ export default function Workspace({
               <>
                 <span className={`network-dot ${!c.block ? 'offline' : ''}`} />
                 {c.block
-                  ? `Onyx · Block ${Number(c.block).toLocaleString()}`
-                  : 'Onyx · Not connected'}
+                  ? `${config.chainId} · Block ${Number(c.block).toLocaleString()}`
+                  : `${config.chainId} · Not connected`}
               </>
             )}
           </span>

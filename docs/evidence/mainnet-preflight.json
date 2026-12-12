@@ -1,0 +1,175 @@
+{
+  "checkedAt": "2026-12-12T07:05:47.895Z",
+  "deployer": "g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz",
+  "chainId": "gnoland-1",
+  "sourceBundleVerified": true,
+  "modules": [
+    {
+      "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/terms/v3",
+      "mainnet": {
+        "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/terms/v3",
+        "status": "absent"
+      },
+      "onyx": {
+        "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/terms/v3",
+        "status": "unavailable"
+      },
+      "onyxSourcesMatch": null,
+      "gpas": {
+        "passed": true,
+        "checkerDegraded": true,
+        "url": "https://gpas.onyx.testnets.gno.land/?path=gno.land%2Fp%2Fg1qda3d56kss7sz4ue6jl878td2ahng3r24daujz%2Fbagley%2Fterms%2Fv3"
+      }
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/escrow/v3",
+      "mainnet": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/escrow/v3",
+        "status": "absent"
+      },
+      "onyx": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/escrow/v3",
+        "status": "unavailable"
+      },
+      "onyxSourcesMatch": null,
+      "gpas": {
+        "passed": true,
+        "checkerDegraded": true,
+        "url": "https://gpas.onyx.testnets.gno.land/?path=gno.land%2Fr%2Fg1qda3d56kss7sz4ue6jl878td2ahng3r24daujz%2Fbagley%2Fescrow%2Fv3"
+      }
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/roles/v3",
+      "mainnet": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/roles/v3",
+        "status": "absent"
+      },
+      "onyx": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/roles/v3",
+        "status": "unavailable"
+      },
+      "onyxSourcesMatch": null,
+      "gpas": {
+        "passed": true,
+        "checkerDegraded": true,
+        "url": "https://gpas.onyx.testnets.gno.land/?path=gno.land%2Fr%2Fg1qda3d56kss7sz4ue6jl878td2ahng3r24daujz%2Fbagley%2Froles%2Fv3"
+      }
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/publications/v3",
+      "mainnet": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/publications/v3",
+        "status": "absent"
+      },
+      "onyx": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/publications/v3",
+        "status": "unavailable"
+      },
+      "onyxSourcesMatch": null,
+      "gpas": {
+        "passed": true,
+        "checkerDegraded": true,
+        "url": "https://gpas.onyx.testnets.gno.land/?path=gno.land%2Fr%2Fg1qda3d56kss7sz4ue6jl878td2ahng3r24daujz%2Fbagley%2Fpublications%2Fv3"
+      }
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3",
+      "mainnet": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3",
+        "status": "absent"
+      },
+      "onyx": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3",
+        "status": "unavailable"
+      },
+      "onyxSourcesMatch": null,
+      "gpas": {
+        "passed": true,
+        "checkerDegraded": true,
+        "url": "https://gpas.onyx.testnets.gno.land/?path=gno.land%2Fr%2Fg1qda3d56kss7sz4ue6jl878td2ahng3r24daujz%2Fbagley%2Fcoordinator%2Fv3"
+      }
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1",
+      "mainnet": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1",
+        "status": "absent"
+      },
+      "onyx": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1",
+        "status": "unavailable"
+      },
+      "onyxSourcesMatch": null,
+      "gpas": {
+        "passed": true,
+        "checkerDegraded": true,
+        "url": "https://gpas.onyx.testnets.gno.land/?path=gno.land%2Fr%2Fg1qda3d56kss7sz4ue6jl878td2ahng3r24daujz%2Fbagley%2Fmilestones%2Fv1"
+      }
+    },
+    {
+      "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/workrules/v1",
+      "mainnet": {
+        "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/workrules/v1",
+        "status": "absent"
+      },
+      "onyx": {
+        "path": "gno.land/p/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/workrules/v1",
+        "status": "unavailable"
+      },
+      "onyxSourcesMatch": null,
+      "gpas": {
+        "passed": true,
+        "checkerDegraded": true,
+        "url": "https://gpas.onyx.testnets.gno.land/?path=gno.land%2Fp%2Fg1qda3d56kss7sz4ue6jl878td2ahng3r24daujz%2Fbagley%2Fworkrules%2Fv1"
+      }
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1",
+      "mainnet": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1",
+        "status": "absent"
+      },
+      "onyx": {
+        "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1",
+        "status": "unavailable"
+      },
+      "onyxSourcesMatch": null,
+      "gpas": {
+        "passed": true,
+        "checkerDegraded": true,
+        "url": "https://gpas.onyx.testnets.gno.land/?path=gno.land%2Fr%2Fg1qda3d56kss7sz4ue6jl878td2ahng3r24daujz%2Fbagley%2Fwork%2Fv1"
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "gno.land/r/moul/x/social/threads/v0",
+      "status": "live",
+      "creator": "g1manfred47kzduec920z88wfr64ylksmdcedlf5",
+      "height": 592216,
+      "max_deposit": "12000000ugnot"
+    }
+  ],
+  "warnings": [
+    "Onyx public RPC is unavailable. Current Onyx source/liveness could not be rechecked; inspect prior source-verification.json and GPAS verdicts separately.",
+    "Reserve is the sum of explicit fee/storage ceilings for all modules, not an estimated actual charge; user workflows need additional gas/storage funding.",
+    "No organizer scoring or eligibility decision is inferred from GPAS or wallet balance."
+  ],
+  "blockers": [
+    "Deployment address does not yet cover the configured deployment reserve."
+  ],
+  "onyxRPCAvailable": false,
+  "mainnetBlock": "2224798",
+  "toolchain": "v1.8.1",
+  "codeSubmissionPolicy": "inert",
+  "gasPrice": {
+    "gas": "1000",
+    "price": "1ugnot"
+  },
+  "storagePrice": "100ugnot",
+  "inertSubmissionCharge": "0ugnot",
+  "balance": "",
+  "minimumCeilingReserveUgnot": "25899400",
+  "localRehearsalVerified": true,
+  "allMainnetModulesLive": false
+}

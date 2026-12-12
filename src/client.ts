@@ -90,7 +90,7 @@ export async function listAgreements(
 ): Promise<ChainAgreement[]> {
   if (!config.deployed)
     throw new Error(
-      'The testnet deployment has not been configured. Use Rehearsal to explore the workflow.',
+      'The selected network deployment has not been activated. Use Rehearsal to explore the workflow.',
     );
   const result = JSON.parse(await query(config, `${config.realm}.ListJSON(${offset},20)`, signal));
   if (!Array.isArray(result) || result.length > 20)
@@ -150,7 +150,7 @@ export async function verifyAgreement(
 export async function connectWallet(config: NetworkConfig) {
   if (!window.adena)
     throw new Error(
-      'Install the Adena browser extension to sign on Onyx. You can explore Rehearsal without a wallet.',
+      'Install the Adena browser extension to sign on the selected network. You can explore Rehearsal without a wallet.',
     );
   const establish = await window.adena.AddEstablish('Bagley');
   if (establish.status !== 'success' && establish.type !== 'ALREADY_CONNECTED')

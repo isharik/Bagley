@@ -1,6 +1,10 @@
+import profiles from '../public/networks.json' with { type: 'json' };
+const selected = process.env.BAGLEY_NETWORK ?? 'onyx';
+if (!['onyx', 'mainnet'].includes(selected)) throw Error('Unsupported network.');
+const profile = profiles[selected];
 // Fixed-destination public reads and unsigned call plans. This module never signs.
 export const REALM = 'gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1';
-const RPC = 'https://rpc.onyx.testnets.gno.land:443';
+const RPC = profile.rpc;
 const idSchema = { type: 'integer', minimum: 1, maximum: 999999999999999 };
 const schema = (properties = {}, required = []) => ({
   type: 'object',
@@ -125,7 +129,7 @@ export async function executeTool(name, input = {}) {
   )
     throw Error('Unsupported arguments.');
   const status = await rpc('status', {});
-  if (status?.node_info?.network !== 'onyx-1') throw Error('Unexpected network.');
+  if (status?.node_info?.network !== profile.chainId) throw Error('Unexpected network.');
   if (name === 'list_projects')
     return query(`ProjectsJSON(${input.before === undefined ? 0 : positive(input.before)})`);
   if (name === 'list_milestones')
@@ -210,7 +214,7 @@ export async function executeTool(name, input = {}) {
     '-remote',
     RPC,
     '-chainid',
-    'onyx-1',
+    profile.chainId,
     '-pkgpath',
     REALM,
     '-func',
@@ -223,7 +227,7 @@ export async function executeTool(name, input = {}) {
   ];
   for (const arg of args) cliArgs.push('-args', arg);
   if (send) cliArgs.push('-send', send);
-  cliArgs.push('<your-dedicated-testnet-key>');
+  cliArgs.push('<your-selected-network-key>');
   return {
     unsigned: true,
     broadcast: false,

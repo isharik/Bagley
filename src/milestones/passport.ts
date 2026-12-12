@@ -1,3 +1,4 @@
+import { selectedNetwork } from '../networks';
 import { query, rpc } from '../client';
 import type { NetworkConfig } from '../domain';
 import { fetchEvidence } from './github';
@@ -13,15 +14,13 @@ import {
 export const PASSPORT_SCHEMA = 'bagley/settlement-passport/v1';
 export const MAX_PASSPORT_BYTES = 65536;
 export const PASSPORT_NETWORK: NetworkConfig = {
-  chainId: 'onyx-1',
-  rpc: 'https://rpc.onyx.testnets.gno.land:443',
-  web: 'https://onyx.testnets.gno.land',
+  ...selectedNetwork,
   realm: MILESTONE_REALM,
   deployed: true,
 };
 export interface Passport {
   schema: typeof PASSPORT_SCHEMA;
-  chainId: 'onyx-1';
+  chainId: string;
   realm: typeof MILESTONE_REALM;
   threadsRealm: typeof THREADS_REALM;
   project: Project;
@@ -107,7 +106,9 @@ function requireSettlement(m: Milestone) {
     m.Refunded ||
     !/^[1-9]\d{0,14}$/.test(String(m.ID))
   )
-    throw new Error('Only completed, approved Onyx settlements can have a passport.');
+    throw new Error(
+      'Only completed, approved settlements on the selected network can have a passport.',
+    );
 }
 export async function createPassport(milestone: Milestone, project: Project): Promise<Passport> {
   exactKeys(project, ['RepositoryID', 'Repository', 'Reviewer']);
@@ -117,7 +118,7 @@ export async function createPassport(milestone: Milestone, project: Project): Pr
   requireSettlement(milestone);
   const payload: Omit<Passport, 'fingerprint'> = {
     schema: PASSPORT_SCHEMA,
-    chainId: 'onyx-1',
+    chainId: selectedNetwork.chainId,
     realm: MILESTONE_REALM,
     threadsRealm: THREADS_REALM,
     project: { ...project },
@@ -145,11 +146,11 @@ export async function parsePassport(text: string): Promise<Passport> {
   ]);
   if (
     value.schema !== PASSPORT_SCHEMA ||
-    value.chainId !== 'onyx-1' ||
+    value.chainId !== selectedNetwork.chainId ||
     value.realm !== MILESTONE_REALM ||
     value.threadsRealm !== THREADS_REALM
   )
-    throw new Error('This passport is not for the supported Bagley Onyx deployment.');
+    throw new Error('This passport is not for the selected Bagley network and deployment.');
   const checked = await createPassport(value.milestone, value.project);
   if (value.fingerprint !== checked.fingerprint)
     throw new Error('Passport fingerprint mismatch. The file has changed.');
@@ -159,7 +160,7 @@ export async function loadPassport(id: number, signal?: AbortSignal): Promise<Pa
   if (!Number.isSafeInteger(id) || !/^[1-9]\d{0,14}$/.test(String(id)))
     throw new Error('Invalid milestone number.');
   const status = await rpc(PASSPORT_NETWORK, 'status', {}, signal);
-  if (status.node_info?.network !== 'onyx-1')
+  if (status.node_info?.network !== selectedNetwork.chainId)
     throw new Error('The public RPC returned a different network.');
   const m = JSON.parse(await query(PASSPORT_NETWORK, `${MILESTONE_REALM}.GetJSON(${id})`, signal));
   if (m?.ID !== id || !Number.isSafeInteger(m.Project) || m.Project < 1)
@@ -297,7 +298,8 @@ export async function verifyPassport(
       checks.push({
         name,
         state: 'unavailable',
-        detail: 'Could not validate the live Onyx record. No verification is assumed.',
+        detail:
+          'Could not validate the live record on the selected network. No verification is assumed.',
       });
   }
   // Do not trust block heights or receipt IDs supplied only by an imported file.
@@ -367,6 +369,7 @@ export async function verifyPassport(
 export function passportUrl(id: number) {
   const url = new URL(location.href);
   url.search = '';
+  url.searchParams.set('network', selectedNetwork.chainId === 'gnoland-1' ? 'mainnet' : 'onyx');
   url.hash = `/passport/${id}`;
   return url.href;
 }

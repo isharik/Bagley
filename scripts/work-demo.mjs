@@ -1,4 +1,4 @@
-import { writeFile } from 'node:fs/promises';
+import { writeFile, readFile } from 'node:fs/promises';
 import { call, chainId, evidence, json, query, key, remote, parseString } from './chain.mjs';
 const realm = 'gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1';
 const role = (name) => ({
@@ -311,7 +311,10 @@ const result = {
   receipt: parseString(
     (
       await query(
-        'gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0.Render("thread/' +
+        (process.env.BAGLEY_MAINNET_REHEARSAL === '1'
+          ? 'gno.land/r/moul/x/social/threads/v0'
+          : 'gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0') +
+          '.Render("thread/' +
           settled.Receipt +
           '")',
       )
@@ -333,6 +336,27 @@ const result = {
     return value.result;
   })(),
 };
+if (process.env.BAGLEY_MAINNET_REHEARSAL === '1') {
+  if (chainId !== 'dev' || remote !== 'http://127.0.0.1:26661')
+    throw Error('Mainnet source rehearsal must remain local.');
+  const { createHash } = await import('node:crypto');
+  const manifest = await readFile('.bagley/mainnet/manifest.json');
+  await writeFile(
+    '.bagley/mainnet/rehearsal.json',
+    JSON.stringify(
+      {
+        ...result,
+        scope:
+          'Isolated dev chain using the prepared mainnet source bundle and pinned mainnet Threads dependencies. No mainnet transactions.',
+        mainnetTransactions: false,
+        sourceManifestSHA256: createHash('sha256').update(manifest).digest('hex'),
+        checks: events.length,
+      },
+      null,
+      2,
+    ) + '\n',
+  );
+}
 if (process.env.BAGLEY_DEMO_NO_WRITE !== '1')
   await writeFile(
     'docs/evidence/work-' + chainId + '-demo.json',

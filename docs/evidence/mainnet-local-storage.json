@@ -1,0 +1,37 @@
+{
+  "scope": "Initial storage on an isolated local dev genesis with mainnet sources. Not a mainnet fee simulation.",
+  "results": [
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/escrow/v3",
+      "initialStorage": "storage: 12117, deposit: 1211700",
+      "maxDepositUgnot": "2311300"
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/roles/v3",
+      "initialStorage": "storage: 13710, deposit: 1371000",
+      "maxDepositUgnot": "2166700"
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/publications/v3",
+      "initialStorage": "storage: 12535, deposit: 1253500",
+      "maxDepositUgnot": "1885300"
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/coordinator/v3",
+      "initialStorage": "storage: 23132, deposit: 2313200",
+      "maxDepositUgnot": "3800200"
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1",
+      "initialStorage": "storage: 32411, deposit: 3241100",
+      "maxDepositUgnot": "4422400"
+    },
+    {
+      "path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1",
+      "initialStorage": "storage: 51212, deposit: 5121200",
+      "maxDepositUgnot": "7625500"
+    }
+  ],
+  "sourceManifestSHA256": "dbdb0fd9ba3bfaa180decdbed81cc10a5832a3e9d4d2df93c3d28bb42b2e20d8",
+  "allRealmCeilingsCoverInitialLocalDeposit": true
+}

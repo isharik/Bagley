@@ -1,0 +1,644 @@
+{
+  "chainId": "dev",
+  "realm": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1",
+  "project": {
+    "ID": 1,
+    "Owner": "g10ax3kahnwrvfk7wy709nc9rk9l90d02yn9cyyz",
+    "RepositoryID": "1",
+    "Repository": "isharik/Bagley",
+    "Title": "Bagley protocol verification",
+    "Digest": "cac92240955083b66473950070ef177715ba949badc11a5c67d284802af5cb1c",
+    "Reviewers": [
+      "g1x0lxa6xa34sf84m8g75vc49y032jla6ga3s4cg",
+      "g1rsk0ukvz79lgyfysgzt58wge4tve0sdcegqmn7"
+    ],
+    "Quorum": 2,
+    "Arbiters": [
+      "g1z8pf2s845eavm37aax39485558m5jpz3fhhkvl",
+      "g1tpn3sgyeyq55jugeqln63ysaw3amnte8rlrfee"
+    ],
+    "ArbiterQuorum": 2,
+    "SessionCap": "10000",
+    "Tasks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "settled": {
+    "ID": 1,
+    "Project": 1,
+    "Issue": 1,
+    "Title": "Two-backer milestone with revision review",
+    "Deliverable": "Implement the agreed change and submit a relevant public PR. This record is a controlled protocol verification, not independent adoption.",
+    "Digest": "0928f0a55bc13fc2b709b8e487319f85e1c54372f2032261ec8ef319d94c09a1",
+    "Target": "100000",
+    "Funded": "100000",
+    "WorkBy": 1797144906345,
+    "ReviewBy": 1797231306345,
+    "ResolveBy": 1797317706345,
+    "Worker": "g1qfmtzf0m5y8jkyxp97enp0l5u83dfvvlj3d5g6",
+    "Applications": [
+      {
+        "Who": "g1qfmtzf0m5y8jkyxp97enp0l5u83dfvvlj3d5g6",
+        "Pitch": "I accept the terms and will deliver the pinned revision."
+      }
+    ],
+    "Backers": [
+      {
+        "Who": "g10ax3kahnwrvfk7wy709nc9rk9l90d02yn9cyyz",
+        "Amount": "60000",
+        "Claimed": false
+      },
+      {
+        "Who": "g1ns60ws8cjcelsrwjlhnqvr764kv63fm57zmvx6",
+        "Amount": "40000",
+        "Claimed": false
+      }
+    ],
+    "Votes": [
+      {
+        "Who": "g1x0lxa6xa34sf84m8g75vc49y032jla6ga3s4cg",
+        "Accept": true,
+        "Note": "Accepted the exact revision."
+      },
+      {
+        "Who": "g1rsk0ukvz79lgyfysgzt58wge4tve0sdcegqmn7",
+        "Accept": true,
+        "Note": "Second review accepted."
+      }
+    ],
+    "Decisions": [],
+    "Rating": 5,
+    "RatingNote": "Delivered the reviewed revision.",
+    "State": "settled",
+    "PR": 1,
+    "Revision": 2,
+    "Commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "Evidence": "b1a57b8c2bb2cd23a4a39ce4f3a2ee82793eeee86405651232f6ffaeac7b59f2",
+    "Dispute": "",
+    "Resolution": "",
+    "BasisPoints": 10000,
+    "Paid": "100000",
+    "Refunded": "0",
+    "Receipt": 1,
+    "ReceiptHeight": 27,
+    "OwnerCancel": false,
+    "WorkerCancel": false
+  },
+  "split": {
+    "ID": 2,
+    "Project": 1,
+    "Issue": 1,
+    "Title": "Dispute split with exact backer refunds",
+    "Deliverable": "Implement the agreed change and submit a relevant public PR. This record is a controlled protocol verification, not independent adoption.",
+    "Digest": "57f1bff60694dcc0de63fcaabbc2650e50dc357983e4a8322fe297238102e42f",
+    "Target": "100003",
+    "Funded": "100003",
+    "WorkBy": 1797144917685,
+    "ReviewBy": 1797231317685,
+    "ResolveBy": 1797317717685,
+    "Worker": "g1qfmtzf0m5y8jkyxp97enp0l5u83dfvvlj3d5g6",
+    "Applications": [
+      {
+        "Who": "g1qfmtzf0m5y8jkyxp97enp0l5u83dfvvlj3d5g6",
+        "Pitch": "I accept the terms and will deliver the pinned revision."
+      }
+    ],
+    "Backers": [
+      {
+        "Who": "g10ax3kahnwrvfk7wy709nc9rk9l90d02yn9cyyz",
+        "Amount": "60001",
+        "Claimed": true
+      },
+      {
+        "Who": "g1ns60ws8cjcelsrwjlhnqvr764kv63fm57zmvx6",
+        "Amount": "40002",
+        "Claimed": true
+      }
+    ],
+    "Votes": [],
+    "Decisions": [
+      {
+        "Who": "g1z8pf2s845eavm37aax39485558m5jpz3fhhkvl",
+        "BasisPoints": 3333,
+        "Note": "Partial delivery: 33.33% allocated to the contributor, remainder returned to each backer."
+      },
+      {
+        "Who": "g1tpn3sgyeyq55jugeqln63ysaw3amnte8rlrfee",
+        "BasisPoints": 3333,
+        "Note": "Agree with the partial-delivery allocation."
+      }
+    ],
+    "Rating": 0,
+    "RatingNote": "",
+    "State": "settled",
+    "PR": 1,
+    "Revision": 1,
+    "Commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "Evidence": "8e7951828e9906ce433355f8fa8fe4b9c713c6a3ca844de0e300a73633218bea",
+    "Dispute": "The delivered scope is disputed; requesting the declared arbiter.",
+    "Resolution": "Agree with the partial-delivery allocation.",
+    "BasisPoints": 3333,
+    "Paid": "33330",
+    "Refunded": "66673",
+    "Receipt": 2,
+    "ReceiptHeight": 49,
+    "OwnerCancel": false,
+    "WorkerCancel": false
+  },
+  "accounting": {
+    "Deposited": "222348",
+    "Paid": "133330",
+    "Refunded": "89018",
+    "Liability": "0"
+  },
+  "profile": {
+    "Address": "g1qfmtzf0m5y8jkyxp97enp0l5u83dfvvlj3d5g6",
+    "Name": "Protocol contributor",
+    "Bio": "Controlled testnet scenario; profile statistics represent signed test transactions.",
+    "Earned": "133330",
+    "Contributions": 2,
+    "Funded": "0",
+    "Refunds": "0",
+    "RatingTotal": 5,
+    "RatingCount": 1,
+    "Recent": [
+      2,
+      1
+    ]
+  },
+  "events": [
+    {
+      "rejected": "CreateProject",
+      "reason": "name distinct, separate arbiters"
+    },
+    {
+      "rejected": "CreateProject",
+      "reason": "choose one to five reviewers"
+    },
+    {
+      "rejected": "SetProfile",
+      "reason": "this action accepts no coins"
+    },
+    {
+      "fn": "CreateProject",
+      "hash": "6fDJ8Ea1v1GfJysJ6brTicnqCKIFT1rP3lq60wB4IQc=",
+      "height": "3",
+      "gasUsed": "26780961"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "PfAd0c9kfFVED4gY8tlE74DJgFhBEAkFgWKLw0nCDUU=",
+      "height": "5",
+      "gasUsed": "3741833"
+    },
+    {
+      "fn": "CreateMilestone",
+      "hash": "3QdBUXi3haGS3y6zHrBEYn489slKPZtR7Hoq6yPIqWs=",
+      "height": "7",
+      "gasUsed": "6439455"
+    },
+    {
+      "rejected": "Fund",
+      "reason": "send the exact ugnot contribution"
+    },
+    {
+      "fn": "Fund",
+      "hash": "Fbxfv3t0gOS88ReKL9IPozfb2vBDXJ8Z6hUADp4xM+M=",
+      "height": "9",
+      "gasUsed": "6065046"
+    },
+    {
+      "fn": "Fund",
+      "hash": "yXtPs/qO7Nk6s+ZaUTAgDC2KeqK4DKiGDPnlGt7aYVg=",
+      "height": "11",
+      "gasUsed": "5758264"
+    },
+    {
+      "fn": "Apply",
+      "hash": "6VOtEmrUdmLQ2cq5leoHZh6ro24vHhdV7UWzV5Tbpqk=",
+      "height": "13",
+      "gasUsed": "5801170"
+    },
+    {
+      "fn": "Assign",
+      "hash": "hl/R4E0qzYQSysWxeZB3+gvG/s5IaNzET0XOppTc+rU=",
+      "height": "15",
+      "gasUsed": "5505172"
+    },
+    {
+      "fn": "Submit",
+      "hash": "ZOON81di6bqKEo6ptaluxxoeIcgBg13TlIjgfYXkzBo=",
+      "height": "17",
+      "gasUsed": "6152549"
+    },
+    {
+      "rejected": "Fund",
+      "reason": "funding is closed"
+    },
+    {
+      "rejected": "Review",
+      "reason": "review unavailable"
+    },
+    {
+      "fn": "Review",
+      "hash": "ZeGy2rxk+nSY7FTSBr1NRO/Y9hU0dSvT2cSL71WEk1o=",
+      "height": "19",
+      "gasUsed": "5486898"
+    },
+    {
+      "fn": "Submit",
+      "hash": "qh3RXwMryDEbonziH4sWZTmId2EjiiVBn5FFguXkrTY=",
+      "height": "21",
+      "gasUsed": "6355579"
+    },
+    {
+      "rejected": "Review",
+      "reason": "revision changed"
+    },
+    {
+      "fn": "Review",
+      "hash": "K5DkAFUWgl/cI7LGva1vxYXVR8QDn682vKzp+xN9GGw=",
+      "height": "23",
+      "gasUsed": "5481398"
+    },
+    {
+      "rejected": "Settle",
+      "reason": "settlement unavailable"
+    },
+    {
+      "rejected": "Review",
+      "reason": "already reviewed"
+    },
+    {
+      "fn": "Review",
+      "hash": "H2rS79+GQFO/XkB2K22EowAjR66AIhBWZpEo24/jJWM=",
+      "height": "25",
+      "gasUsed": "5396362"
+    },
+    {
+      "check": "failed broadcast preserves funds, approval and absent receipt"
+    },
+    {
+      "fn": "Settle",
+      "hash": "sCioi/6SJbyrr/QdS5T81z+nJ7tKfS99qpzPSulKIgU=",
+      "height": "27",
+      "gasUsed": "14372635"
+    },
+    {
+      "fn": "Rate",
+      "hash": "WjIoK12nRordCAM1VF0Dw/s91bQAVoVOqwxxdK7tKhY=",
+      "height": "29",
+      "gasUsed": "4721724"
+    },
+    {
+      "rejected": "Settle",
+      "reason": "settlement unavailable"
+    },
+    {
+      "fn": "CreateMilestone",
+      "hash": "J+iRkvmHfiPsLGWk0UqudPAbwQoEBDP0n1JKjXDJfGA=",
+      "height": "31",
+      "gasUsed": "6825524"
+    },
+    {
+      "fn": "Fund",
+      "hash": "tHRKp481b0TAFmhhKZtGeObuR20bF5QxZAxzyL1E2QQ=",
+      "height": "33",
+      "gasUsed": "5823361"
+    },
+    {
+      "fn": "Fund",
+      "hash": "m+VMvKEvtMPnEaPjb0qnTK4elLGOnY8RrtKFHMQVJLE=",
+      "height": "35",
+      "gasUsed": "6040566"
+    },
+    {
+      "fn": "Apply",
+      "hash": "O/8LXngBEsqdEyZNQ5Al62tJoqT6wyJMNa25Qeb8rMI=",
+      "height": "37",
+      "gasUsed": "5940287"
+    },
+    {
+      "fn": "Assign",
+      "hash": "HmWXvOtew4vc5e0EZFGTYqxBkr8txv8tqOjlLaySALw=",
+      "height": "39",
+      "gasUsed": "5555141"
+    },
+    {
+      "fn": "Submit",
+      "hash": "TZE6vZl3HEeL3+Q34v7KiLTMTmFibzAkahkN5ZFdRHU=",
+      "height": "41",
+      "gasUsed": "6202289"
+    },
+    {
+      "fn": "Dispute",
+      "hash": "yYxpN4Diss5jX3vXgy1LCC+s9uRC7G5clCMNbOozLVM=",
+      "height": "43",
+      "gasUsed": "5405758"
+    },
+    {
+      "rejected": "Resolve",
+      "reason": "only a named arbiter"
+    },
+    {
+      "fn": "Resolve",
+      "hash": "deMQcH7xIL8Q05qMdc4ipGXTelAn/vxSjaMFMO2SBnY=",
+      "height": "45",
+      "gasUsed": "4933369"
+    },
+    {
+      "rejected": "Settle",
+      "reason": "settlement unavailable"
+    },
+    {
+      "fn": "Resolve",
+      "hash": "QTZx7/Lvb1zXeNSO0uJ3IYsqcaiGqscywPfx7GiCyFo=",
+      "height": "47",
+      "gasUsed": "5162882"
+    },
+    {
+      "fn": "Settle",
+      "hash": "8hCyivp2I2e1PU3KxQbsG4ZGDBZXKYy8KfdRFg8M/PM=",
+      "height": "49",
+      "gasUsed": "14669738"
+    },
+    {
+      "fn": "Refund",
+      "hash": "A60KINB0xlTfDH2uCH9P3uyGJmR8y5G1SCKBqU95bn8=",
+      "height": "51",
+      "gasUsed": "5532808"
+    },
+    {
+      "fn": "Refund",
+      "hash": "EmmwVeOS5/QngRMUSONBTQ0rHysggPIUr5yLhsKzfbo=",
+      "height": "53",
+      "gasUsed": "5600888"
+    },
+    {
+      "rejected": "Refund",
+      "reason": "already claimed"
+    },
+    {
+      "fn": "CreateMilestone",
+      "hash": "GO0iUePBDTrg0qN6DSmPrNIeB8Tfd1ZXkYzlYX1ObzQ=",
+      "height": "55",
+      "gasUsed": "6874583"
+    },
+    {
+      "fn": "Fund",
+      "hash": "MlvkgLU/LM5hzYV3C3qEmsZtEa1BojqJd6PNEE4EbXE=",
+      "height": "57",
+      "gasUsed": "5870553"
+    },
+    {
+      "rejected": "Cancel",
+      "reason": "cancellation unavailable"
+    },
+    {
+      "fn": "Cancel",
+      "hash": "/bi7aKbIE8QL/V+rlon2uEOx+jnX+XW6041CEEvECpc=",
+      "height": "59",
+      "gasUsed": "4171538"
+    },
+    {
+      "fn": "Refund",
+      "hash": "/mE/H6DF+XxrzrK8qIdNLsc/b+lgywXRz18eFEZy5rs=",
+      "height": "61",
+      "gasUsed": "5132233"
+    },
+    {
+      "fn": "CreateMilestone",
+      "hash": "Qy3SFTz1A0Zu+84Xrcvc1DA3Tba3BTQHNwNMpFxzg+E=",
+      "height": "65",
+      "gasUsed": "6899100"
+    },
+    {
+      "fn": "Fund",
+      "hash": "yBq78+kNFkNEBp0rfWAdx5Qc0IL4VCe1VdjbAXooMsk=",
+      "height": "67",
+      "gasUsed": "6655449"
+    },
+    {
+      "fn": "Fund",
+      "hash": "z6ZOR6COKjiqDljVLzeyPRHfXJNo+E7nY0CVAL18UbE=",
+      "height": "69",
+      "gasUsed": "6789143"
+    },
+    {
+      "rejected": "Fund",
+      "reason": "delegated funding cap exceeded"
+    },
+    {
+      "rejected": "SetProfile",
+      "reason": "session keys cannot perform privileged actions"
+    },
+    {
+      "fn": "Cancel",
+      "hash": "qoZ6UJ92p+yL0IyRTwhsDx3fgl7vI/JPSNFo5DK1tZs=",
+      "height": "71",
+      "gasUsed": "4183112"
+    },
+    {
+      "fn": "Refund",
+      "hash": "LWhNIPHEXG2R2TZ4aHywo7qKm/+a+AwzpDx3PY176Zk=",
+      "height": "73",
+      "gasUsed": "4809017"
+    },
+    {
+      "fn": "CreateMilestone",
+      "hash": "0dP8o5Vu73Xq5usmUEB78yHYSEL+v7TxhBfkBI3gyqE=",
+      "height": "75",
+      "gasUsed": "6889871"
+    },
+    {
+      "rejected": "Expire",
+      "reason": "deadline has not elapsed"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "RTnLTNh5KaNnXZkcZ8FxXLIqGIa3F9zVH3xPljB1Cfo=",
+      "height": "77",
+      "gasUsed": "3972928"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "N0f01wljAFoQvM6KJYmdPnnR+Toi1jhUjKVWTxjaG4Y=",
+      "height": "79",
+      "gasUsed": "3640058"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "FpkFBi+4Z7USJI4FosZtPITWnuDs7CXzET2ecHm7CcE=",
+      "height": "81",
+      "gasUsed": "3640058"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "xkpBLl8NV9wJ2bt6/y04uE6ynlc4w5KM6Ps/CYfSKuU=",
+      "height": "83",
+      "gasUsed": "3640058"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "kJT7wNYx2EX1aCwOiaLSOTtG9CDfdCuVcd7WmFxjVn4=",
+      "height": "85",
+      "gasUsed": "3640058"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "fMh6+YJhKLbaAY8eQ3ij1kDFY+sqOzk4bW28336tiPQ=",
+      "height": "87",
+      "gasUsed": "3640058"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "RbxonvAsKOHlyiUVLH/3uyqc1VmZnSrLDK/9DoWXbK4=",
+      "height": "89",
+      "gasUsed": "3640058"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "eFjc79Ww8Jz/cix0PNNk8zKWJHLKc0H61ZaFpZT0dFY=",
+      "height": "91",
+      "gasUsed": "3640058"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "q2+PYBzbOQ4nOsE1cyBxxIpiWKVElAuEvrXVNCEAbkQ=",
+      "height": "93",
+      "gasUsed": "3640058"
+    },
+    {
+      "fn": "SetProfile",
+      "hash": "hUvpT8JPV1n0YEp3oh5wu41Q8/ZNUXvPrfLOWNDTNms=",
+      "height": "95",
+      "gasUsed": "3640058"
+    },
+    {
+      "fn": "Expire",
+      "hash": "yBMa6qH5Gdrg7H3kbffwuFZC7zZRk2xY+rtu0ofo2zM=",
+      "height": "97",
+      "gasUsed": "4118415"
+    },
+    {
+      "check": "native delegated credential budget and privileged-action restrictions, signed expiry recovery"
+    }
+  ],
+  "receipt": "# Thread #1\n\n> Bagley work 1\\. Commit: https://github\\.com/isharik/Bagley/commit/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\\. Payout: 100000ugnot\\. Outcome: 10000bps\\.\n\n\n*by `g12nezp0…p40v` · on [gno\\.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1/1](/r/moul/x/social/threads/v0:page/gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1/1) · 0 earned*\n\n## Replies\n*Nobody has replied yet.*\n\n[💬 Reply](/r/moul/x/social/threads/v0$help&func=Reply&body=&threadID=1) · [📌 Boost](/r/moul/x/social/threads/v0$help&func=Boost&threadID=1)\n",
+  "block": {
+    "height": "27",
+    "results": {
+      "deliver_tx": [
+        {
+          "ResponseBase": {
+            "Error": null,
+            "Data": "Cgo=",
+            "Events": [
+              {
+                "@type": "/bank.TransferEvent",
+                "from": "g12nezp025wdpet7k7g8su42k99zqey3yc6gp40v",
+                "to": "g1qfmtzf0m5y8jkyxp97enp0l5u83dfvvlj3d5g6",
+                "coins": "100000ugnot"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "Post",
+                "attrs": [
+                  {
+                    "key": "id",
+                    "value": "1"
+                  },
+                  {
+                    "key": "page",
+                    "value": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1/1"
+                  },
+                  {
+                    "key": "author",
+                    "value": "g12nezp025wdpet7k7g8su42k99zqey3yc6gp40v"
+                  }
+                ],
+                "pkg_path": "gno.land/r/moul/x/social/threads/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "WorkSettled",
+                "attrs": [
+                  {
+                    "key": "id",
+                    "value": "1"
+                  },
+                  {
+                    "key": "digest",
+                    "value": "0928f0a55bc13fc2b709b8e487319f85e1c54372f2032261ec8ef319d94c09a1"
+                  },
+                  {
+                    "key": "evidence",
+                    "value": "b1a57b8c2bb2cd23a4a39ce4f3a2ee82793eeee86405651232f6ffaeac7b59f2"
+                  },
+                  {
+                    "key": "receipt",
+                    "value": "1"
+                  },
+                  {
+                    "key": "paid",
+                    "value": "100000"
+                  },
+                  {
+                    "key": "bps",
+                    "value": "10000"
+                  }
+                ],
+                "pkg_path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "6",
+                "fee_delta": "600ugnot",
+                "pkg_path": "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1"
+              },
+              {
+                "@type": "/tm.StorageDepositEvent",
+                "bytes_delta": "3338",
+                "fee_delta": "333800ugnot",
+                "pkg_path": "gno.land/r/moul/x/social/threads/v0"
+              }
+            ],
+            "Log": "msg:0,success:true,log:,events:[]",
+            "Info": ""
+          },
+          "GasWanted": "150000000",
+          "GasUsed": "14372635"
+        }
+      ],
+      "end_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        },
+        "ValidatorUpdates": null,
+        "ConsensusParams": null,
+        "Events": null
+      },
+      "begin_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        }
+      }
+    }
+  },
+  "scope": "Isolated dev chain using the prepared mainnet source bundle and pinned mainnet Threads dependencies. No mainnet transactions.",
+  "mainnetTransactions": false,
+  "sourceManifestSHA256": "dbdb0fd9ba3bfaa180decdbed81cc10a5832a3e9d4d2df93c3d28bb42b2e20d8",
+  "checks": 66
+}

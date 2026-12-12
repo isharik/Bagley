@@ -1,10 +1,9 @@
+import { selectedNetwork } from '../networks';
 import { query, rpc } from '../client';
 import type { NetworkConfig } from '../domain';
 import { WORK_REALM, profileFrom, verifyProject, verifyTask, type WorkProject } from './model';
 export const network: NetworkConfig = {
-  chainId: 'onyx-1',
-  rpc: 'https://rpc.onyx.testnets.gno.land:443',
-  web: 'https://onyx.testnets.gno.land',
+  ...selectedNetwork,
   realm: WORK_REALM,
   deployed: true,
 };
@@ -14,6 +13,20 @@ export async function checkNetwork(signal?: AbortSignal) {
   const status = await rpc(network, 'status', {}, signal);
   if (status.node_info?.network !== network.chainId)
     throw Error('The RPC returned a different network.');
+  const meta = await rpc(
+    network,
+    'abci_query',
+    { path: 'vm/qpkgmeta_json', data: btoa(WORK_REALM) },
+    signal,
+  );
+  const base = meta.response?.ResponseBase;
+  if (base?.Error || !base?.Data)
+    throw Error('Cannot verify package activation. Signing is paused.');
+  const state = JSON.parse(atob(base.Data));
+  if (state.status !== 'live' || state.pending)
+    throw Error(
+      `${selectedNetwork.label}: Bagley is ${state.status ?? 'unavailable'}; signing is paused until activation is verified.`,
+    );
 }
 export async function project(id: number, signal?: AbortSignal) {
   if (!Number.isSafeInteger(id) || id < 1) throw Error('Invalid project.');

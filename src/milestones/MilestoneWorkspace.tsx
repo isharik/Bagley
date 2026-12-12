@@ -1,3 +1,4 @@
+import { selectedNetwork, isMainnet } from '../networks';
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import {
   Boxes,
@@ -31,7 +32,7 @@ import './milestones.css';
 type Item = { milestone: Milestone; project: Project };
 type View = 'All work' | 'My actions' | 'In review' | 'Settled';
 const filters: View[] = ['All work', 'My actions', 'In review', 'Settled'];
-const testnet = 'https://onyx.testnets.gno.land';
+const testnet = selectedNetwork.web;
 const realmLink = (realm: string) => testnet + '/' + realm.replace('gno.land/', '');
 const date = (value: number) =>
   new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' }).format(value);
@@ -142,7 +143,7 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
         setError('');
       } catch (e) {
         if (generation.current !== request) return;
-        const message = e instanceof Error ? e.message : 'Could not read Onyx.';
+        const message = e instanceof Error ? e.message : 'Could not read the selected network.';
         setAvailability(
           /package not found|invalid package path|not available/i.test(message)
             ? 'pending'
@@ -193,7 +194,7 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
   async function sign(call: Call) {
     if (availability !== 'active')
       throw new Error('The milestone realm must be active before signing.');
-    if (!actor) throw new Error('Connect an Onyx wallet first.');
+    if (!actor) throw new Error('Connect a wallet on the selected network first.');
     const hash = await transact(chain.current, actor, [call]);
     setNotice(
       hash
@@ -326,7 +327,9 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
           <a href="#/agreements">Agreements</a>
         </nav>
         <div className="milestone-header-right">
-          <span className="network-tag">{local ? 'Local review chain' : 'Onyx testnet'}</span>
+          <span className="network-tag">
+            {local ? 'Local review chain' : selectedNetwork.label}
+          </span>
           <button
             className="mile-button outline"
             disabled={busy || availability !== 'active'}
@@ -367,23 +370,19 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
             <div>
               <strong>
                 {availability === 'pending'
-                  ? 'Awaiting Onyx activation'
+                  ? 'Awaiting package activation'
                   : availability === 'checking'
-                    ? 'Checking Onyx'
-                    : 'Onyx reads are unavailable'}
+                    ? 'Checking package activation'
+                    : 'Public reads are unavailable'}
               </strong>
               <p>
                 {availability === 'pending'
-                  ? 'Onyx requires a package approver to activate this milestone realm. The external payout and publication proof is live.'
+                  ? 'This network requires package activation before wallet actions. Existing Onyx evidence remains available separately.'
                   : 'Wallet actions are available after the realm is verified.'}
               </p>
             </div>
-            <a
-              href={realmLink(MILESTONE_REALM.replace('/milestones/v1', '/proof/v1'))}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Inspect the live proof <ExternalLink size={14} />
+            <a href="?network=onyx#/work/tasks/7" target="_blank" rel="noreferrer">
+              Inspect verified Onyx evidence <ExternalLink size={14} />
             </a>
           </aside>
         )}
@@ -438,7 +437,7 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
                     <h3>Settlement receipt</h3>
                     <p>
                       {formatGnot(m.Amount)} GNOT paid to {shortAddress(m.Contributor)}. Gno Threads
-                      receipt #{m.Receipt}, {local ? 'local' : 'Onyx'} block{' '}
+                      receipt #{m.Receipt}, {local ? 'local' : selectedNetwork.label} block{' '}
                       {m.ReceiptHeight.toLocaleString()}.
                     </p>
                     {!local && (
@@ -480,7 +479,7 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
                         onClick={() =>
                           confirm(
                             'Reserve the deposit',
-                            `Reserve ${formatGnot(m.Amount)} testnet GNOT for this milestone.`,
+                            `Reserve ${formatGnot(m.Amount)} ${isMainnet ? 'mainnet' : 'testnet'} GNOT for this milestone.`,
                             'Fund',
                             signedArgs,
                             m.Amount + 'ugnot',
@@ -521,7 +520,7 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
                         onClick={() =>
                           confirm(
                             'Settle contribution',
-                            `Pay ${formatGnot(m.Amount)} testnet GNOT to ${m.Contributor} and publish the exact commit to Gno Threads.`,
+                            `Pay ${formatGnot(m.Amount)} ${isMainnet ? 'mainnet' : 'testnet'} GNOT to ${m.Contributor} and publish the exact commit to Gno Threads.`,
                             'Settle',
                             [...signedArgs, m.Evidence],
                           )
@@ -827,7 +826,7 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
                   <input name="contributor" placeholder="g1…" required />
                 </label>
                 <label>
-                  Testnet GNOT
+                  {isMainnet ? 'Mainnet GNOT' : 'Testnet GNOT'}
                   <input name="amount" inputMode="decimal" required />
                 </label>
                 <div className="mile-form-dates">

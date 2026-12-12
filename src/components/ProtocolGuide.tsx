@@ -105,7 +105,7 @@ export function ProtocolGuide({
           <dl>
             <div>
               <dt>Network</dt>
-              <dd>Onyx · {config.chainId}</dd>
+              <dd>Network · {config.chainId}</dd>
             </div>
             <div>
               <dt>Coordinator</dt>

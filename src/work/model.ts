@@ -1,3 +1,4 @@
+import { selectedNetwork } from '../networks';
 import { validAddress } from '../domain';
 import { digest, repoPattern, commitPattern } from '../milestones/model';
 export const WORK_REALM = 'gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1';
@@ -105,7 +106,10 @@ const addresses = (v: unknown): v is string[] =>
 function requireValue(ok: unknown, message = 'The public record is invalid.'): asserts ok {
   if (!ok) throw Error(message);
 }
-export async function verifyProject(raw: unknown, chainId = 'onyx-1'): Promise<WorkProject> {
+export async function verifyProject(
+  raw: unknown,
+  chainId = selectedNetwork.chainId,
+): Promise<WorkProject> {
   const p = raw as WorkProject;
   requireValue(
     p &&
@@ -160,7 +164,7 @@ export async function verifyProject(raw: unknown, chainId = 'onyx-1'): Promise<W
 export async function verifyTask(
   raw: unknown,
   p: WorkProject,
-  chainId = 'onyx-1',
+  chainId = selectedNetwork.chainId,
 ): Promise<WorkTask> {
   const t = raw as WorkTask;
   requireValue(

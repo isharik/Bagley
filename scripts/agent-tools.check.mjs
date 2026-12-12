@@ -100,3 +100,20 @@ test('a failed tool is returned as MCP tool content, without leaking credentials
   assert.equal(r.result.isError, true);
   assert.match(r.result.content[0].text, /allocation/);
 });
+
+test('mainnet mode prepares only unsigned gnoland-1 plans at the pinned RPC', async () => {
+  const { spawnSync } = await import('node:child_process');
+  const code = `import {executeTool} from './scripts/agent-tools.mjs'; globalThis.fetch=async(_url,options)=>{const req=JSON.parse(options.body);const result=req.method==='status'?{node_info:{network:'gnoland-1'}}:{response:{ResponseBase:{Error:null,Data:Buffer.from('('+JSON.stringify(JSON.stringify({ID:1,Project:1,Digest:'a'.repeat(64),Evidence:'b'.repeat(64)}))+' string)').toString('base64')}}};return {ok:true,json:async()=>({result})};};console.log(JSON.stringify(await executeTool('prepare_action',{action:'Fund',id:1,amount:'1000'})));`;
+  const result = spawnSync(process.execPath, ['--input-type=module', '-e', code], {
+    env: { ...process.env, BAGLEY_NETWORK: 'mainnet' },
+    encoding: 'utf8',
+    windowsHide: true,
+  });
+  assert.equal(result.status, 0, result.stderr);
+  const plan = JSON.parse(result.stdout);
+  assert.equal(plan.broadcast, false);
+  assert.equal(plan.unsigned, true);
+  assert.ok(plan.cli.args.includes('gnoland-1'));
+  assert.ok(plan.cli.args.includes('https://rpc.gno.land:443'));
+  assert.ok(!plan.cli.args.includes('onyx-1'));
+});

@@ -1,5 +1,7 @@
 # Deployment and repeatable demo
 
+For the new mainnet requirement, use [MAINNET.md](MAINNET.md). The historical helpers below intentionally remain restricted to dev/Onyx. Do not weaken those guards or use their faucet-funded demo settings for mainnet. The mainnet tool prepares an isolated source bundle, verifies dependencies and prints simulation-first commands; it does not sign or broadcast.
+
 ## Complete work release
 
 Work v1 is deployed at gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1 with its pure workrules v1 package. [Source/deployment record](evidence/work-deployment.json). The static frontend requires no environment variables or API keys: Vercel preset **Vite**, root **./**, build **npm run build**, output **dist**. Node 24.16+ in the Node 24 line is recommended. New GitHub main pushes rebuild the connected Vercel project. Confirm its deployment status independently after a push.

@@ -1,5 +1,11 @@
 # Verification record
 
+## Mainnet preparation · 12 December 2026
+
+Mainnet deployment is pending funding. The prepared source bundle passed 16 Gno unit tests and 66 signed checks on an isolated **local dev chain**, using 55 hash-pinned source files from 19 live mainnet dependencies. No mainnet transaction was sent. All 76 application tests, seven agent tests and four deployment-tool checks pass; the production build, formatting and production dependency audit pass. The original Agreements/milestone/work regression scenario also passed using the offline test dependency snapshot. Frontend checks cover chain-bound digests/passports, rejection of cross-network imports, matching actual local mainnet-Threads payout/Post events, and inactive signing for absent/inert packages.
+
+The final read-only preflight reports all eight Onyx GPAS verdicts as passed and a zero mainnet deployer balance. The Onyx RPC became unavailable during final checks, so the report marks fresh Onyx liveness/source checks unavailable; older source verification remains historical. The mainnet browser preview correctly disabled Connect/New project while the work realm was absent. Switching to Onyx preserved the network label but its RPC read failed; no browser settlement replay is claimed for this preparation run. [Runbook](MAINNET.md) · [Local rehearsal](evidence/mainnet-local-rehearsal.json) · [Mainnet source plan](evidence/mainnet-source-plan.json) · [Preflight](evidence/mainnet-preflight.json).
+
 ## Complete contribution workflow · 5 December 2026
 
 - Strict TypeScript, **70 frontend/domain tests** and **six Node agent tests** pass. One opt-in historical integration test is skipped in the offline default; live verification was separately exercised in Chrome.

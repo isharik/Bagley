@@ -7,6 +7,11 @@ if (!process.env.GNOROOT) throw new Error('Set GNOROOT to a dedicated Gno v1.8.1
 const examples = resolve(process.env.GNOROOT, 'examples');
 const lock = JSON.parse(await readFile('docs/evidence/threads-source-hashes.json', 'utf8'));
 const verified = [];
+const snapshot = process.argv.includes('--live')
+  ? undefined
+  : JSON.parse(await readFile('testdata/threads-onyx.json', 'utf8'));
+if (snapshot && Object.keys(snapshot.files).sort().join(',') !== Object.keys(lock).sort().join(','))
+  throw Error('Test dependency graph differs from the source lock.');
 for (const [path, hash] of Object.entries(lock)) {
   if (
     !/^gno\.land\/[pr]\/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv\/(?:[a-z0-9_]+\/)+(?:gnomod\.toml|[a-z0-9_]+\.gno)$/.test(
@@ -14,6 +19,20 @@ for (const [path, hash] of Object.entries(lock)) {
     )
   ) {
     throw new Error('Unexpected locked dependency path ' + path);
+  }
+  if (snapshot) {
+    const cached = snapshot.files[path];
+    const sha = createHash('sha256').update(cached.source).digest('hex');
+    if (
+      sha !== cached.sha256 ||
+      (path.endsWith('.gno') && sha !== hash) ||
+      (path.endsWith('/gnomod.toml') &&
+        (!cached.source.includes(path.slice(0, -'/gnomod.toml'.length)) ||
+          cached.source.includes('[addpkg]')))
+    )
+      throw Error('Invalid cached test dependency: ' + path);
+    verified.push([path, cached.source]);
+    continue;
   }
   const response = await fetch('https://rpc.onyx.testnets.gno.land:443', {
     method: 'POST',

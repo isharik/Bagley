@@ -23,7 +23,7 @@ jobs:
       - run: npm run build
   contracts:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
@@ -45,9 +45,20 @@ jobs:
           CGO_ENABLED=0 go build -o "$RUNNER_TEMP/gno-bin/gnodev" .
           echo "$RUNNER_TEMP/gno-bin" >> "$GITHUB_PATH"
           echo "GNOROOT=$RUNNER_TEMP/gno" >> "$GITHUB_ENV"
-      - name: Stage verified Threads sources for the local node
+      - name: Stage hash-checked Threads snapshot for the local node
         run: node scripts/stage-threads.mjs
       - name: Contract unit tests
         run: gno test -p 1 -v ./contracts/p/terms ./contracts/p/workrules ./contracts/r/coordinator ./contracts/r/escrow ./contracts/r/publications ./contracts/r/roles
       - name: Broadcast scenario on an isolated local node
         run: node scripts/test-chain.mjs
+
+      - name: Prepare isolated mainnet sources and live dependency pins
+        run: |
+          npm run mainnet:prepare
+          node scripts/prepare-mainnet-deps.mjs --stage
+      - name: Mainnet-source workflow on local dev chain only
+        env:
+          BAGLEY_MAINNET_REHEARSAL: '1'
+          BAGLEY_CONTRACTS_ROOT: .bagley/mainnet/contracts
+          BAGLEY_WORK_ONLY: '1'
+        run: npm run test:chain

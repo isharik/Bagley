@@ -1095,3 +1095,9 @@
     grid-column: 1/-1;
   }
 }
+
+@media (max-width: 600px) {
+  .work-header {
+    flex-wrap: wrap;
+  }
+}

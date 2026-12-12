@@ -9,13 +9,19 @@
     "preview": "vite preview --configLoader native --host 127.0.0.1",
     "test": "vitest run --configLoader native",
     "test:watch": "vitest --configLoader native",
-    "check": "tsc -b && vitest run --configLoader native && node --test scripts/agent-tools.check.mjs",
+    "check": "tsc -b && vitest run --configLoader native && node --test scripts/agent-tools.check.mjs && node --test scripts/mainnet.check.mjs",
     "verify:deployment": "node scripts/verify-deployment.mjs",
     "format": "prettier --write src scripts docs *.json *.ts index.html",
     "format:check": "prettier --check src scripts docs *.json *.ts index.html",
     "test:chain": "node scripts/test-chain.mjs",
     "agent": "node scripts/work-agent.mjs",
-    "test:agent": "node --test scripts/agent-tools.check.mjs"
+    "test:agent": "node --test scripts/agent-tools.check.mjs",
+    "mainnet:prepare": "node scripts/mainnet.mjs prepare",
+    "mainnet:deps": "node scripts/prepare-mainnet-deps.mjs",
+    "mainnet:check": "node scripts/mainnet.mjs check",
+    "mainnet:next": "node scripts/mainnet.mjs next",
+    "test:mainnet": "node --test scripts/mainnet.check.mjs",
+    "mainnet:activate": "node scripts/mainnet.mjs activate"
   },
   "dependencies": {
     "react": "^19.2.0",

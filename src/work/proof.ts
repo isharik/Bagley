@@ -56,7 +56,7 @@ function snapshot(t: WorkTask, p: WorkProject) {
   ] as const);
   return {
     schema: 'bagley/work-passport/v1' as const,
-    chainId: 'onyx-1' as const,
+    chainId: network.chainId,
     realm: WORK_REALM,
     threadsRealm: THREADS_REALM,
     project: policy,
@@ -67,7 +67,8 @@ export type WorkPassport = ReturnType<typeof snapshot> & { fingerprint: string }
 export async function createWorkPassport(t: WorkTask, p: WorkProject): Promise<WorkPassport> {
   await verifyProject(p);
   await verifyTask(t, p);
-  if (t.State !== 'settled') throw Error('A passport requires a completed Onyx settlement.');
+  if (t.State !== 'settled')
+    throw Error('A passport requires a completed settlement on the selected network.');
   const data = snapshot(t, p);
   return { ...data, fingerprint: await fingerprint(data) };
 }
@@ -82,11 +83,13 @@ export async function parseWorkPassport(source: string): Promise<WorkPassport> {
   if (
     !raw ||
     raw.schema !== 'bagley/work-passport/v1' ||
-    raw.chainId !== 'onyx-1' ||
+    raw.chainId !== network.chainId ||
     raw.realm !== WORK_REALM ||
     raw.threadsRealm !== THREADS_REALM
   )
-    throw Error('This is not a supported Bagley contribution passport.');
+    throw Error(
+      'This passport belongs to a different network or unsupported Bagley deployment. Select its network before importing.',
+    );
   const p = await verifyProject({ ...raw.project, Tasks: [] });
   if (!Array.isArray(raw.settlement?.Backers)) throw Error('Missing backing ledger.');
   const t = await verifyTask(
@@ -213,7 +216,8 @@ export async function verifyWorkPassport(p: WorkPassport): Promise<Verification>
       checks.push({
         name,
         state: 'unavailable',
-        detail: 'Could not validate the current Onyx record. No success is assumed.',
+        detail:
+          'Could not validate the current record on the selected network. No success is assumed.',
       });
   }
   if (matches) {
