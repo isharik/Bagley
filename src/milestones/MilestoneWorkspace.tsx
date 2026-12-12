@@ -332,7 +332,7 @@ export default function MilestoneWorkspace({ config }: { config: NetworkConfig }
           </span>
           <button
             className="mile-button outline"
-            disabled={busy || availability !== 'active'}
+            disabled={busy}
             onClick={() => void run(async () => setActor(await connectWallet(chain.current)))}
           >
             <Wallet size={16} />

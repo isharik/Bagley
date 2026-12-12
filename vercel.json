@@ -17,7 +17,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://rpc.onyx.testnets.gno.land https://rpc.onyx.testnets.gno.land:443 https://rpc.gno.land https://rpc.gno.land:443 https://api.github.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://rpc.onyx.testnets.gno.land https://rpc.onyx.testnets.gno.land:443 https://onyx.rpc.onbloc.xyz https://rpc.gno.land https://rpc.gno.land:443 https://api.github.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"
         }
       ]
     },

@@ -1,4 +1,5 @@
 import { onchainDigest, validAddress, type Agreement, type NetworkConfig } from './domain';
+import { readRpc, currentRpc } from './rpcTransport';
 export interface ChainAgreement extends Agreement {
   projectVersion: number;
   curatorEpoch: number;
@@ -38,27 +39,7 @@ export async function rpc(
   params: unknown,
   signal?: AbortSignal,
 ) {
-  let response: Response;
-  try {
-    response = await fetch(config.rpc, {
-      method: 'POST',
-      cache: 'no-store',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ jsonrpc: '2.0', id: Date.now(), method, params }),
-      signal: signal
-        ? AbortSignal.any([signal, AbortSignal.timeout(15000)])
-        : AbortSignal.timeout(15000),
-    });
-  } catch (error) {
-    if (signal?.aborted) throw error;
-    throw new Error(
-      `The ${config.chainId} public node is unreachable. Retry when the network is available. Wallet actions remain paused.`,
-    );
-  }
-  if (!response.ok) throw new Error(`The network returned HTTP ${response.status}. Please retry.`);
-  const body = await response.json();
-  if (body.error) throw new Error(body.error.message ?? 'Network request failed.');
-  return body.result;
+  return readRpc(config, method, params, signal);
 }
 export function decodeQuery(result: unknown): string {
   const response = (
@@ -185,7 +166,7 @@ export async function transact(config: NetworkConfig, caller: string, calls: Cal
     throw new Error(`Switch Adena to ${config.chainId}.`);
   const result = await window.adena.DoContract({
     memo: ('Bagley · ' + calls.map((c) => c.func).join(' + ')).slice(0, 160),
-    networkInfo: { chainId: config.chainId, rpcUrl: config.rpc },
+    networkInfo: { chainId: config.chainId, rpcUrl: currentRpc(config) },
     messages: calls.map((c) => ({
       type: '/vm.m_call',
       value: { caller, send: c.send ?? '', pkg_path: c.path, func: c.func, args: c.args },

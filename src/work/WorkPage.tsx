@@ -431,7 +431,7 @@ export default function WorkPage() {
         <NetworkSelector />
         <button
           className="work-button"
-          disabled={busy || !active}
+          disabled={busy}
           onClick={() => void run(async () => setActor(await connectWallet(network)))}
         >
           <Wallet size={16} />
@@ -441,7 +441,7 @@ export default function WorkPage() {
       <main id="work-main" className="work-main" tabIndex={-1}>
         <div className="work-topline">
           <span>
-            <i /> {selectedNetwork.label.toUpperCase()} ·{' '}
+            <i data-live={active} /> {selectedNetwork.label.toUpperCase()} ·{' '}
             {active
               ? 'LIVE CHAIN RECORDS'
               : loading

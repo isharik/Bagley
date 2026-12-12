@@ -1,5 +1,15 @@
 # Verification record
 
+## Browser connection recovery · 12 December 2026
+
+The primary Onyx endpoint responded to server-side POST queries but its browser CORS preflight timed out during investigation. The Adena-configured Onbloc endpoint responded to preflight with `Access-Control-Allow-Origin: *`, allowed POST and `content-type`, reported `onyx-1`, and returned the original work realm as live with the expected creator.
+
+Browser reads now use bounded transport failover to `https://onyx.rpc.onbloc.xyz`, verifying the backup chain before realm reads. Vercel and static-host CSP allow that exact additional origin. Application errors, aborted requests and transaction broadcasts are not retried; arbitrary configured endpoints and mainnet cannot use the Onyx fallback. Wallet requests use the verified active route. Connecting Adena no longer depends on index availability; live contribution and milestone actions retain their activation/verified-state guards. The connection indicator turns gray when live reads are unavailable.
+
+**84 application tests**, seven agent tests and five deployment-tool tests pass. New cases cover transport recovery, wrong-chain backup rejection, mainnet isolation, untrusted endpoints, application errors, cancellation, no broadcast retry and one wallet request using the verified recovery route. No contract source changed.
+
+Chrome loaded the built application on localhost with live project spaces, all eight current milestones and reconciled accounting. Adena initially required local unlocking and then correctly rejected a mainnet/Onyx mismatch. After selecting the existing Onyx network, the workspace showed the deployment account connected and enabled New project. No signing or value transfer was requested.
+
 ## Mainnet preparation · 12 December 2026
 
 Mainnet deployment is pending funding. The prepared source bundle passed 16 Gno unit tests and 66 signed checks on an isolated **local dev chain**, using 55 hash-pinned source files from 19 live mainnet dependencies. No mainnet transaction was sent. All 78 application tests, seven agent tests and five deployment-tool checks pass; the production build, formatting and production dependency audit pass. The original Agreements/milestone/work regression scenario also passed using the offline test dependency snapshot. Frontend checks cover chain-bound digests/passports, rejection of cross-network imports, matching actual local mainnet-Threads payout/Post events, and inactive signing for absent/inert packages.

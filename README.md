@@ -12,7 +12,9 @@ g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz
 
 Under the organizers' announced funding procedure, deployment GNOT is sent to the original testnet deployer on **Gno mainnet (`gnoland-1`)**. This is Bagley's original deployer address, also visible in its [Onyx work realm path](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1). Listing this public address does not confirm grant approval or receipt; it is not a donation request or a change to any prize-payout address.
 
-**Resilient review:** if the Onyx public node is unavailable, the workspace offers locally validated, read-only settlement exports recorded on 5 December. It labels them as historical, clears stale live balances and disables wallet actions. Recheck uses the public node when it returns; archived evidence never substitutes for current chain verification.
+**Resilient review:** if the Onyx public nodes are unavailable, the workspace offers locally validated, read-only settlement exports recorded on 5 December. It labels them as historical, clears stale live balances and disables live transactions. Recheck uses the public nodes when they return; archived evidence never substitutes for current chain verification.
+
+**Connection recovery:** public Onyx reads automatically try the pinned Onbloc endpoint if the primary transport fails. The backup must report `onyx-1` before any realm read; mainnet never falls back to Onyx. Adena connection remains available during an outage, while funded actions still require verified live state. Wallet requests use the verified active RPC and are never automatically rebroadcast.
 
 Bagley is a contribution workspace on Gno Onyx. Teams create project spaces, pool funding for public GitHub work, select a contributor from signed applications, and review the exact submitted commit. Review councils and separate arbitration councils follow the policy everyone accepted before funding. Settlement pays the agreed allocation and publishes an external Gno Threads receipt in one transaction.
 

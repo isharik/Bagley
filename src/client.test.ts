@@ -19,7 +19,7 @@ it('explains node transport failure without retrying or enabling signing', async
       'status',
       {},
     ),
-  ).rejects.toThrow('onyx-1 public node is unreachable');
+  ).rejects.toThrow('onyx-1 public nodes are unreachable');
   expect(fetcher).toHaveBeenCalledTimes(1);
 });
 it('reconnects an authorized Adena origin and still checks the network', async () => {

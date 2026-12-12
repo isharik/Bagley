@@ -51,6 +51,9 @@
   border-radius: 50%;
   background: #428569;
 }
+.work-topline i[data-live='false'] {
+  background: #87909c;
+}
 .work-button,
 .work-text-button {
   display: inline-flex;
