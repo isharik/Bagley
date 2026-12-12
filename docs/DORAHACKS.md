@@ -2,6 +2,14 @@
 
 **Deployment update · 12 December 2026:** Onyx is the deployed network. Mainnet deployment is awaiting funding at the original testnet deployer address; no mainnet deployment URL is claimed yet.
 
+**Original testnet deployer · organizer deployment-funding destination**
+
+```text
+g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz
+```
+
+Under the organizers' announced procedure, deployment GNOT is sent to the original testnet deployer on **Gno mainnet (`gnoland-1`)**. This is Bagley's original deployer address, visible in the [Onyx work realm path](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1). This public reference does not confirm grant approval or receipt, request donations, or change the prize-payout address supplied separately.
+
 <p align="center"><img src="https://cdn.dorahacks.io/static/files/1a240cedabc88881b5e0bb343a7b15a3.png" alt="Bagley — Commit together" width="520" /></p>
 
 **Back the work. Review the exact revision. Carry the proof.**

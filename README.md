@@ -4,6 +4,14 @@
 
 **Mainnet preparation — 12 December 2026:** all eight Onyx modules have public GPAS “passed” verdicts. Mainnet sources, network-aware UI and deployment checks are prepared; deployment is awaiting GNOT at the original deployer address. The default remains Onyx. [Mainnet readiness and deployment guide](docs/MAINNET.md) · [Dated preflight](docs/evidence/mainnet-preflight.json).
 
+**Original testnet deployer · organizer deployment-funding destination**
+
+```text
+g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz
+```
+
+Under the organizers' announced funding procedure, deployment GNOT is sent to the original testnet deployer on **Gno mainnet (`gnoland-1`)**. This is Bagley's original deployer address, also visible in its [Onyx work realm path](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1). Listing this public address does not confirm grant approval or receipt; it is not a donation request or a change to any prize-payout address.
+
 **Resilient review:** if the Onyx public node is unavailable, the workspace offers locally validated, read-only settlement exports recorded on 5 December. It labels them as historical, clears stale live balances and disables wallet actions. Recheck uses the public node when it returns; archived evidence never substitutes for current chain verification.
 
 Bagley is a contribution workspace on Gno Onyx. Teams create project spaces, pool funding for public GitHub work, select a contributor from signed applications, and review the exact submitted commit. Review councils and separate arbitration councils follow the policy everyone accepted before funding. Settlement pays the agreed allocation and publishes an external Gno Threads receipt in one transaction.

@@ -10,6 +10,14 @@ The work realm was confirmed live on Onyx earlier during the December 12 investi
 
 ## Deployment identity and target
 
+**For organizers: original testnet deployer and mainnet deployment-funding destination**
+
+```text
+g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz
+```
+
+The announced deployment-funding procedure sends GNOT on **Gno mainnet (`gnoland-1`)** to the address that deployed the testnet build. This is that address for Bagley; its namespace is visible in the [deployed Onyx work realm](https://onyx.testnets.gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1). Publishing the address does not establish a grant decision or receipt and does not replace a separately supplied prize-payout address.
+
 | Setting                        | Value                                                                |
 | ------------------------------ | -------------------------------------------------------------------- |
 | Chain                          | `gnoland-1`                                                          |
